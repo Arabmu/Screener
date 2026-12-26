@@ -168,6 +168,26 @@ baris('Searah trend H4',semua.filter(searah)),baris('Melawan trend H4',semua.fil
 '## 30 sinyal terakhir yang selesai','','| Sinyal (WITA) | Coin | Arah | Hasil |','|---|---|---|---|',
 ...riwayat.slice(-30).reverse().map(x=>`| ${jam(x.waktu)} | ${x.sym} | ${x.arah} | ${x.hasil==='TP2'?'TP2':x.tp1Kena?'TP1 lalu SL':'SL'} |`),''].join('\n');
 fs.writeFileSync('DASHBOARD.md',md)}
+// ===== PERINTAH /report DI TELEGRAM =====
+function ringkasan(st){
+const riwayat=st.riwayat||[],semua=[...riwayat,...st.posisi.filter(p=>p.tp1Kena)];
+const untung=x=>(x.arah==='BUY'?1:-1)*((x.tp1Kena?x.tp1:x.sl)/x.p-1)*100;
+const baris=(nama,a)=>{if(!a.length)return`${nama}: belum ada data`;const w=a.filter(x=>x.tp1Kena).length,r=a.reduce((t,x)=>t+untung(x),0)/a.length;
+  return`${nama}: ${(w/a.length*100).toFixed(1)}% (${w} berhasil, ${a.length-w} gagal) | rata-rata ${r>=0?'+':''}${r.toFixed(2)}%`};
+const searah=x=>(x.arah==='BUY')===(x.trend==='UPTREND');
+return['📊 REPORT SINYAL','',baris('Semua',semua),baris('BUY',semua.filter(x=>x.arah==='BUY')),baris('SELL',semua.filter(x=>x.arah==='SELL')),
+  baris('Searah trend H4',semua.filter(searah)),baris('Melawan trend H4',semua.filter(x=>!searah(x))),'',
+  `Lanjut sampai TP2: ${riwayat.filter(x=>x.hasil==='TP2').length}`,`Masih dipantau: ${st.posisi.length}`,
+  ...st.posisi.slice(-15).map(p=>`• ${p.arah} ${p.sym} @ ${n(p.p)} (${p.tp1Kena?'sudah TP1':'berjalan'})`),
+  '',`Dashboard: https://github.com/${process.env.GITHUB_REPOSITORY}/blob/main/DASHBOARD.md`].join('\n')}
+async function perintah(st){
+try{const u=await get(`https://api.telegram.org/bot${process.env.TG_TOKEN}/getUpdates?offset=${st.offset||0}`);
+  let minta=false;
+  for(const x of u.result){st.offset=x.update_id+1;const m=x.message;
+    // hanya melayani chat Anda sendiri
+    if(m&&String(m.chat.id)===String(process.env.TG_CHAT_ID)&&/^\/report\b/i.test(m.text||''))minta=true}
+  if(minta)await kirim(ringkasan(st))
+}catch(e){console.log('Perintah: '+e.message)}}
 async function pantau(st){
 for(const p of[...st.posisi]){try{
   const s=p.arah==='BUY'?1:-1;let selesai=null;
@@ -190,6 +210,7 @@ if(!process.env.TG_TOKEN||!process.env.TG_CHAT_ID)throw new Error('TG_TOKEN / TG
 if(process.env.TES==='true')await kirim('Tes: screener di server sudah tersambung.');
 const st=baca('posisi.json',{posisi:[],rekap:{tp1:0,tp2:0,sl:0},slot:0});
 await pantau(st);
+await perintah(st);
 // script dijalankan tiap 5 menit, tetapi scan coin cukup sekali per 15 menit
 const slot=Math.floor(Date.now()/9e5);
 if(process.env.TES!=='true'&&st.slot===slot){simpan('posisi.json',st);tulisDashboard(st);console.log('Hanya pantau, posisi terbuka: '+st.posisi.length);return}
