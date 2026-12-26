@@ -1,6 +1,6 @@
 // Screener channel trendline: trend & garis dari H4, sentuhan di M15, konfirmasi di M5.
 // Rahasia dibaca dari TG_TOKEN dan TG_CHAT_ID.
-const fs=require('fs');
+const fs=require('fs'),zlib=require('zlib');
 
 // ===== PARAMETER (silakan diubah) =====
 const TF_KONF='5m';          // timeframe konfirmasi: '5m' atau '15m'
@@ -83,16 +83,42 @@ return[...await get(u+1),...await get(u+2)]}catch{
 const d=await get('https://api.coinpaprika.com/v1/tickers?limit=500');
 return d.map(c=>({symbol:c.symbol.toLowerCase(),current_price:c.quotes.USD.price,total_volume:c.quotes.USD.volume_24h}))}}
 const n=x=>+x.toPrecision(5);
-async function grafik(r){const d=r.m15.slice(-96),n6=x=>+x.toPrecision(6);
-const garis=(label,data,warna,putus)=>({label,data:data.map(n6),borderColor:warna,borderWidth:2,pointRadius:0,fill:false,...(putus&&{borderDash:[6,4]})});
-const rata=v=>d.map(()=>v);
-const chart={type:'line',data:{labels:d.map(()=>''),datasets:[garis('Harga',d.map(x=>x.c),'#111'),garis('Trendline atas',d.map(x=>nilai(r.ch.atas,x.t)),'#b45309'),garis('Trendline bawah',d.map(x=>nilai(r.ch.bawah,x.t)),'#d97706'),garis('SL',rata(r.sl),'#dc2626',1),garis('TP1',rata(r.tp1),'#16a34a',1)]},options:{title:{display:true,text:`${r.sym}/USDT M15 - ${r.arah} (${r.ch.trend} H4)`}}};
-const res=await fetch('https://quickchart.io/chart',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({chart,width:800,height:450,backgroundColor:'white',format:'png'}),signal:AbortSignal.timeout(20000)});
-if(!res.ok)throw new Error('grafik HTTP '+res.status);return res.arrayBuffer()}
+// gambar candlestick PNG sendiri (tanpa layanan luar)
+const HURUF={0:'75557',1:'26227',2:'71747',3:'71717',4:'55711',5:'74717',6:'74757',7:'71111',8:'75757',9:'75717',
+A:'25755',B:'65656',C:'34443',D:'65556',E:'74647',F:'74644',G:'34553',H:'55755',I:'72227',J:'11152',K:'55655',L:'44447',M:'57755',N:'65555',O:'25552',P:'65644',Q:'25563',R:'65655',S:'34216',T:'72222',U:'55557',V:'55552',W:'55577',X:'55255',Y:'55222',Z:'71247',
+'.':'00002',':':'02020','-':'00700','/':'11244','(':'24442',')':'21112'};
+function png(w,h,rgb){const crc=b=>{let c=~0;for(const x of b){c^=x;for(let i=0;i<8;i++)c=c>>>1^(0xedb88320&-(c&1))}return~c>>>0};
+const u32=n=>{const b=Buffer.alloc(4);b.writeUInt32BE(n);return b};
+const blok=(t,d)=>{const x=Buffer.concat([Buffer.from(t),d]);return Buffer.concat([u32(d.length),x,u32(crc(x))])};
+const raw=Buffer.alloc(h*(w*3+1));for(let y=0;y<h;y++)rgb.copy(raw,y*(w*3+1)+1,y*w*3,(y+1)*w*3);
+return Buffer.concat([Buffer.from([137,80,78,71,13,10,26,10]),blok('IHDR',Buffer.concat([u32(w),u32(h),Buffer.from([8,2,0,0,0])])),blok('IDAT',zlib.deflateSync(raw)),blok('IEND',Buffer.alloc(0))])}
+function grafik(r){
+const d=r.m15.slice(-90),W=1200,H=750,L=20,R=1040,A=80,B=690,img=Buffer.alloc(W*H*3);
+const kotak=(x,y,w,h,c)=>{for(let j=Math.max(0,Math.round(y));j<Math.min(H,Math.round(y+h));j++)for(let i=Math.max(0,Math.round(x));i<Math.min(W,Math.round(x+w));i++)img.writeUIntBE(c,(j*W+i)*3,3)};
+const teks=(s,x,y,c,z=3)=>{for(const ch of String(s).toUpperCase()){const g=HURUF[ch];if(g)for(let j=0;j<5;j++)for(let i=0;i<3;i++)if(+g[j]&(4>>i))kotak(x+i*z,y+j*z,z,z,c);x+=4*z}};
+// skala mengikuti candle, SL dan TP1; garis yang di luar layar dipotong
+const nilaiY=[...d.flatMap(x=>[x.h,x.l]),r.sl,r.tp1],mn0=Math.min(...nilaiY),mx0=Math.max(...nilaiY),pad=(mx0-mn0)*0.07,mn=mn0-pad,mx=mx0+pad;
+const Y=v=>B-(v-mn)/(mx-mn)*(B-A),lebar=(R-L)/d.length,X=i=>L+(i+0.5)*lebar;
+const harga=v=>v.toFixed(Math.max(0,4-Math.floor(Math.log10(v))));
+kotak(0,0,W,H,0x000000);
+for(let k=0;k<=5;k++){const v=mn+(mx-mn)*(k+0.5)/6;for(let x=L;x<R;x+=8)kotak(x,Y(v),2,2,0x333333);teks(harga(v),R+15,Y(v)-7,0xb2b5be)}
+for(let i=10;i<d.length;i+=20){for(let y=A;y<B;y+=8)kotak(X(i),y,2,2,0x262626);
+  const jam=new Date(d[i].t+8*36e5).toISOString().slice(11,16);teks(jam,X(i)-28,B+15,0xb2b5be)}
+d.forEach((x,i)=>{const c=x.c>=x.o?0x089981:0xf23645;kotak(X(i)-1,Y(x.h),2,Y(x.l)-Y(x.h),c);
+  kotak(X(i)-lebar*0.36,Y(Math.max(x.o,x.c)),lebar*0.72,Math.max(2,Math.abs(Y(x.o)-Y(x.c))),c)});
+for(const g of[r.ch.atas,r.ch.bawah])for(let x=L;x<R;x++){const i=(x-L)/lebar-0.5,t=d[0].t+i*9e5,y=Y(nilai(g,t));if(y>=A&&y<=B)kotak(x,y-1,1,3,0xff9800)}
+const last=d.at(-1),warna=last.c>=last.o?0x089981:0xf23645;
+for(const[v,c,nama]of[[r.sl,0xf23645,'SL'],[r.tp1,0x4caf50,'TP1'],[r.p,0x2962ff,'ENTRY']]){
+  for(let x=L;x<R;x+=14)kotak(x,Y(v),8,2,c);teks(nama,L+4,Y(v)-20,c)}
+kotak(R+5,Y(last.c)-14,150,28,warna);teks(harga(last.c),R+15,Y(last.c)-7,0xffffff);
+teks(`${r.sym}/USDT - M15 - ${r.arah} (${r.ch.trend} H4)`,L,18,0xffffff,4);
+teks(`O ${harga(last.o)}  H ${harga(last.h)}  L ${harga(last.l)}  C ${harga(last.c)}`,L,52,warna);
+teks('WITA',R+15,B+15,0x787b86);
+return png(W,H,img)}
 async function kirimSinyal(r){
 const sisi=r.arah==='BUY'?'bawah':'atas',tf=TF_KONF==='5m'?'M5':'M15';
 const teks=`${r.arah} ${r.sym}\nTrend H4: ${r.ch.trend}\nM15 menyentuh trendline ${sisi}\nKonfirmasi ${tf}: ${r.pola}\n\nEntry ${n(r.p)}\nSL ${n(r.sl)}\nTP1 ${n(r.tp1)} (tengah channel)\nTP2 ${n(r.tp2)} (garis seberang)\nRR ke TP2 1:${r.rr.toFixed(1)}`+((r.arah==='BUY')!==(r.ch.trend==='UPTREND')?'\nPerhatian: entry melawan trend H4':'')+`\n\nChart: https://www.tradingview.com/chart/?symbol=BINANCE:${r.sym}USDT\nBukan saran keuangan.`;
-try{const f=new FormData();f.append('chat_id',process.env.TG_CHAT_ID);f.append('caption',teks);f.append('photo',new Blob([await grafik(r)],{type:'image/png'}),r.sym+'.png');
+try{const f=new FormData();f.append('chat_id',process.env.TG_CHAT_ID);f.append('caption',teks);f.append('photo',new Blob([grafik(r)],{type:'image/png'}),r.sym+'.png');
 const res=await fetch(`https://api.telegram.org/bot${process.env.TG_TOKEN}/sendPhoto`,{method:'POST',body:f});if(!res.ok)throw new Error('sendPhoto HTTP '+res.status)}
 catch(e){console.log(r.sym+': '+e.message+', dikirim sebagai teks');await kirim(teks)}}
 async function kirim(text){const t=process.env.TG_TOKEN,chat_id=process.env.TG_CHAT_ID;
