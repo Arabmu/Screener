@@ -129,8 +129,8 @@ const teks=`${r.arah} ${r.sym}\nTrend H4: ${r.ch.trend}\nM15 menyentuh trendline
 try{const f=new FormData();f.append('chat_id',process.env.TG_CHAT_ID);f.append('caption',teks);f.append('photo',new Blob([grafik(r)],{type:'image/png'}),r.sym+'.png');
 const res=await fetch(`https://api.telegram.org/bot${process.env.TG_TOKEN}/sendPhoto`,{method:'POST',body:f});if(!res.ok)throw new Error('sendPhoto HTTP '+res.status)}
 catch(e){console.log(r.sym+': '+e.message+', dikirim sebagai teks');await kirim(teks)}}
-async function kirim(text){const t=process.env.TG_TOKEN,chat_id=process.env.TG_CHAT_ID;
-const r=await fetch(`https://api.telegram.org/bot${t}/sendMessage`,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({chat_id,text})});
+async function kirim(text,parse_mode){const t=process.env.TG_TOKEN,chat_id=process.env.TG_CHAT_ID;
+const r=await fetch(`https://api.telegram.org/bot${t}/sendMessage`,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({chat_id,text,parse_mode})});
 if(!r.ok)throw new Error('Telegram HTTP '+r.status)}
 // ===== PEMANTAUAN SL / TP =====
 const simpan=(f,d)=>fs.writeFileSync(f,JSON.stringify(d));
@@ -138,8 +138,8 @@ const baca=(f,d)=>{try{return JSON.parse(fs.readFileSync(f))}catch{return d}};
 // candle 1 menit sejak waktu "dari", termasuk candle yang masih berjalan
 async function menit(p,dari){
 dari=Math.max(dari,Date.now()-900*6e4);
-if(p.bursa==='BINANCE')return(await get(`${BN}klines?symbol=${p.sym}USDT&interval=1m&startTime=${dari}&limit=1000`)).map(x=>({t:+x[0],h:+x[2],l:+x[3]}));
-return(await get(`${GT}candlesticks?currency_pair=${p.sym}_USDT&interval=1m&from=${Math.ceil(dari/1000)}`)).map(x=>({t:x[0]*1000,h:+x[3],l:+x[4]}))}
+if(p.bursa==='BINANCE')return(await get(`${BN}klines?symbol=${p.sym}USDT&interval=1m&startTime=${dari}&limit=1000`)).map(x=>({t:+x[0],h:+x[2],l:+x[3],c:+x[4]}));
+return(await get(`${GT}candlesticks?currency_pair=${p.sym}_USDT&interval=1m&from=${Math.ceil(dari/1000)}`)).map(x=>({t:x[0]*1000,h:+x[3],l:+x[4],c:+x[2]}))}
 async function lapor(p,hasil,harga){
 const s=p.arah==='BUY'?1:-1,persen=s*(harga/p.p-1)*100,m=Math.round((Date.now()-p.waktu)/6e4);
 const judul={TP1:'🎯 TP1 KENA',TP2:'✅ TP2 KENA',SL:'❌ SL KENA'}[hasil];
@@ -169,35 +169,56 @@ baris('Searah trend H4',semua.filter(searah)),baris('Melawan trend H4',semua.fil
 ...riwayat.slice(-30).reverse().map(x=>`| ${jam(x.waktu)} | ${x.sym} | ${x.arah} | ${x.hasil==='TP2'?'TP2':x.tp1Kena?'TP1 lalu SL':'SL'} |`),''].join('\n');
 fs.writeFileSync('DASHBOARD.md',md)}
 // ===== PERINTAH /report DI TELEGRAM =====
-function ringkasan(st){
-const riwayat=st.riwayat||[],semua=[...riwayat,...st.posisi.filter(p=>p.tp1Kena)];
-const untung=x=>(x.arah==='BUY'?1:-1)*((x.tp1Kena?x.tp1:x.sl)/x.p-1)*100;
-const baris=(nama,a)=>{if(!a.length)return`${nama}: belum ada data`;const w=a.filter(x=>x.tp1Kena).length,r=a.reduce((t,x)=>t+untung(x),0)/a.length;
-  return`${nama}: ${(w/a.length*100).toFixed(1)}% (${w} berhasil, ${a.length-w} gagal) | rata-rata ${r>=0?'+':''}${r.toFixed(2)}%`};
-const searah=x=>(x.arah==='BUY')===(x.trend==='UPTREND');
-return['📊 REPORT SINYAL','',baris('Semua',semua),baris('BUY',semua.filter(x=>x.arah==='BUY')),baris('SELL',semua.filter(x=>x.arah==='SELL')),
-  baris('Searah trend H4',semua.filter(searah)),baris('Melawan trend H4',semua.filter(x=>!searah(x))),'',
-  `Lanjut sampai TP2: ${riwayat.filter(x=>x.hasil==='TP2').length}`,`Masih dipantau: ${st.posisi.length}`,
-  ...st.posisi.slice(-15).map(p=>`• ${p.arah} ${p.sym} @ ${n(p.p)} (${p.tp1Kena?'sudah TP1':'berjalan'})`),
-  '',`Dashboard: https://github.com/${process.env.GITHUB_REPOSITORY}/blob/main/DASHBOARD.md`].join('\n')}
+const lamanya=ms=>{const m=Math.max(1,Math.round(ms/6e4));return m<60?m+'m':Math.floor(m/60)+'j '+m%60+'m'};
+function keadaan(x){
+const d=x.arah==='BUY'?1:-1,pct=v=>{const z=d*(v/x.p-1)*100;return(z>=0?'+':'')+z.toFixed(2)+'%'};
+if(x.hasil==='TP2')return{lama:lamanya(x.akhir-x.waktu),pl:pct(x.tp2),ket:'✅ KENA TP2'};
+if(x.hasil==='SL')return{lama:lamanya(x.akhir-x.waktu),pl:pct(x.tp1Kena?x.tp1:x.sl),ket:x.tp1Kena?'✅ KENA TP1, lalu SL':'❌ KENA SL'};
+const kini=x.kini||x.p;
+if(x.tp1Kena)return{lama:lamanya(x.waktuTp1-x.waktu),pl:pct(kini),ket:'🎯 KENA TP1, lanjut ke TP2'};
+const keTp=d*(kini-x.p)/(d*(x.tp1-x.p)),keSl=d*(x.p-kini)/(d*(x.p-x.sl)),j=v=>Math.round(Math.min(Math.max(v,0),.99)*100);
+const ket=keTp>=.7?`🟢 Hampir TP1 (${j(keTp)}%)`:keSl>=.7?`🔴 Hampir SL (${j(keSl)}%)`:keTp>=0?`⏳ Running, ${j(keTp)}% ke TP1`:`⏳ Running, ${j(keSl)}% ke SL`;
+return{lama:lamanya(Date.now()-x.waktu),pl:pct(kini),ket}}
+function ringkasan(st,lama){
+const semua=[...(st.riwayat||[]),...st.posisi].sort((a,b)=>b.waktu-a.waktu),tampil=semua.slice(0,20);
+if(!semua.length){const n2=Object.keys(lama).length;
+  return{teks:'📊 REPORT SINYAL\n\nBelum ada sinyal yang tercatat.'+(n2?`\n\nAda ${n2} sinyal pernah dikirim tetapi tidak tercatat. Pastikan .github/workflows/screener.yml sudah versi terbaru (menyimpan posisi.json).`:'')}}
+const jam=t=>new Date(t).toLocaleString('en-GB',{timeZone:'Asia/Makassar',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false}).replace(',','').replace(':','.');
+const baris=tampil.map((x,i)=>{const k=keadaan(x);
+  return`${String(i+1).padEnd(3)}${x.sym.slice(0,7).padEnd(8)}${x.arah.padEnd(5)}${jam(x.waktu)}\n   ${k.pl.padEnd(9)}lama ${k.lama}\n   ${k.ket}`});
+const selesai=semua.filter(x=>x.hasil||x.tp1Kena),menang=selesai.filter(x=>x.tp1Kena).length;
+const rekap=[`Berhasil TP1: ${menang} | Kena SL: ${selesai.length-menang} | Running: ${semua.length-selesai.length}`,
+  `Keberhasilan: ${selesai.length?(menang/selesai.length*100).toFixed(1)+'%':'belum ada yang selesai'}`];
+// tabel asli Telegram (sendRichMessage)
+const tabel=['**📊 REPORT SINYAL** (jam WITA)','','| Sinyal | Dikirim | P/L | Lama | Status |','|:--|:--|--:|:--|:--|',
+  ...tampil.map(x=>{const k=keadaan(x);return`| ${x.arah} ${x.sym} | ${jam(x.waktu)} | ${k.pl} | ${k.lama} | ${k.ket} |`}),'',rekap[0],'',rekap[1]].join('\n');
+const teks=`📊 REPORT SINYAL (${tampil.length} terbaru, jam WITA)\n<pre>No Coin    Arah Dikirim\n${'-'.repeat(27)}\n${baris.join('\n'+'-'.repeat(27)+'\n')}</pre>\n`+
+  rekap.join('\n');
+return{teks,tabel}}
+// kirim sebagai tabel; kalau Telegram menolak, pakai versi teks
+async function kirimReport({teks,tabel}){
+if(tabel)try{const res=await fetch(`https://api.telegram.org/bot${process.env.TG_TOKEN}/sendRichMessage`,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({chat_id:process.env.TG_CHAT_ID,rich_message:{markdown:tabel}})});
+  if(res.ok)return;console.log('sendRichMessage HTTP '+res.status)}catch(e){console.log(e.message)}
+await kirim(teks,'HTML')}
 async function perintah(st){
 try{const u=await get(`https://api.telegram.org/bot${process.env.TG_TOKEN}/getUpdates?offset=${st.offset||0}`);
   let minta=false;
   for(const x of u.result){st.offset=x.update_id+1;const m=x.message;
     // hanya melayani chat Anda sendiri
     if(m&&String(m.chat.id)===String(process.env.TG_CHAT_ID)&&/^\/report\b/i.test(m.text||''))minta=true}
-  if(minta)await kirim(ringkasan(st))
+  if(minta)await kirimReport(ringkasan(st,baca('kirim.json',{})))
 }catch(e){console.log('Perintah: '+e.message)}}
 async function pantau(st){
 for(const p of[...st.posisi]){try{
   const s=p.arah==='BUY'?1:-1;let selesai=null;
-  for(const x of await menit(p,p.cek)){
+  const candle1=await menit(p,p.cek);if(candle1.length)p.kini=candle1.at(-1).c;
+  for(const x of candle1){
     if(x.t<p.waktu)continue;
     const buruk=s>0?x.l:x.h,baik=s>0?x.h:x.l;
     // SL dan TP dalam menit yang sama: dihitung SL (urutannya tidak diketahui)
-    if(s*(buruk-p.sl)<=0){await lapor(p,'SL',p.sl);selesai='SL';break}
-    if(!p.tp1Kena&&s*(baik-p.tp1)>=0){await lapor(p,'TP1',p.tp1);p.tp1Kena=true;st.rekap.tp1++}
-    if(s*(baik-p.tp2)>=0){await lapor(p,'TP2',p.tp2);selesai='TP2';break}
+    if(s*(buruk-p.sl)<=0){await lapor(p,'SL',p.sl);selesai='SL';p.akhir=x.t;break}
+    if(!p.tp1Kena&&s*(baik-p.tp1)>=0){await lapor(p,'TP1',p.tp1);p.tp1Kena=true;p.waktuTp1=x.t;st.rekap.tp1++}
+    if(s*(baik-p.tp2)>=0){await lapor(p,'TP2',p.tp2);selesai='TP2';p.akhir=x.t;break}
     p.cek=x.t}
   if(selesai){if(selesai==='TP2')st.rekap.tp2++;else if(!p.tp1Kena)st.rekap.sl++;
     st.posisi.splice(st.posisi.indexOf(p),1);
