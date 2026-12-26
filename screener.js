@@ -58,5 +58,7 @@ if(!rows.length)throw new Error('Tidak ada data yang berhasil dipindai');
 let lama={};try{lama=JSON.parse(fs.readFileSync('kirim.json'))}catch{}
 const now=Date.now(),baru=rows.filter(r=>r.nilai>=MIN_SKOR&&!(now-lama[r.sym+r.arah]<JEDA)).sort((a,b)=>b.nilai-a.nilai||b.vx-a.vx).slice(0,5);
 for(const r of baru){await kirimSinyal(r);lama[r.sym+r.arah]=now}
+if(!baru.length){const jam=new Date().toLocaleTimeString('id-ID',{timeZone:'Asia/Makassar',hour:'2-digit',minute:'2-digit'}),lolos=rows.filter(r=>r.nilai>=MIN_SKOR).length;
+await kirim(`✅ Scan ${jam} WITA: ${rows.length} coin dipindai. `+(lolos?`Belum ada sinyal baru (${lolos} coin lolos sudah dikirim sebelumnya).`:'Belum ada yang sesuai parameter.'))}
 fs.writeFileSync('kirim.json',JSON.stringify(lama));console.log('Sinyal terkirim: '+baru.length);
 })().catch(e=>{console.error(e.message);process.exit(1)});
