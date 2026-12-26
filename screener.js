@@ -9,9 +9,9 @@ const PIVOT=3;               // swing = tertinggi/terendah dari 3 candle H4 kiri
 const LIHAT=120;             // trendline dicari dalam 120 candle H4 terakhir (+-20 hari)
 const TOL=0.3;               // toleransi sentuh garis, dalam ATR M15
 const MIN_RR=1.5;            // minimal jarak TP2 dibanding jarak SL
-const LAPOR_KOSONG=false;    // true = kirim laporan tiap scan walau tanpa sinyal
-const MIN_VOL=1e7,JEDA=4*36e5;
-const BN='https://data-api.binance.vision/api/v3/';
+const TARGET=500;            // jumlah coin yang dipindai tiap sesi
+const JEDA=4*36e5;
+const BN='https://data-api.binance.vision/api/v3/',GT='https://api.gateio.ws/api/v4/spot/';
 const STABLE=new Set('usdt usdc dai fdusd tusd usde usds pyusd usdd usd1 busd frax gusd eurc eur rlusd usdg usdf xaut paxg wbtc weth steth wsteth weeth wbeth'.split(' '));
 const olah=k=>k.slice(0,-1).map(x=>({t:+x[0],o:+x[1],h:+x[2],l:+x[3],c:+x[4]}));
 // balik harga, sehingga downtrend/SELL bisa dihitung dengan rumus uptrend/BUY
@@ -77,11 +77,19 @@ function entry(ch,m15,konf){
   return null
 }
 async function get(u){const r=await fetch(u,{signal:AbortSignal.timeout(20000)});if(!r.ok)throw new Error('HTTP '+r.status+' '+new URL(u).host);return r.json()}
+// Urutan: semua pasangan USDT Binance (volume terbesar dulu), lalu ditambah dari Gate sampai TARGET.
 async function daftar(){
-try{const u='https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=250&page=';
-return[...await get(u+1),...await get(u+2)]}catch{
-const d=await get('https://api.coinpaprika.com/v1/tickers?limit=500');
-return d.map(c=>({symbol:c.symbol.toLowerCase(),current_price:c.quotes.USD.price,total_volume:c.quotes.USD.volume_24h}))}}
+const pakai=x=>!STABLE.has(x.toLowerCase())&&!/\d+[LS]$/.test(x);
+const urut=a=>a.sort((x,y)=>y.vol-x.vol);
+const bn=urut((await get(BN+'ticker/24hr')).filter(t=>t.symbol.endsWith('USDT')&&+t.count>0).map(t=>({sym:t.symbol.slice(0,-4),bursa:'BINANCE',vol:+t.quoteVolume})).filter(c=>pakai(c.sym)));
+let gt=[];try{const ada=new Set(bn.map(c=>c.sym));
+gt=urut((await get(GT+'tickers')).filter(t=>t.currency_pair.endsWith('_USDT')&&+t.quote_volume>0).map(t=>({sym:t.currency_pair.slice(0,-5),bursa:'GATEIO',vol:+t.quote_volume})).filter(c=>pakai(c.sym)&&!ada.has(c.sym)))}catch(e){console.log('Gate: '+e.message)}
+return[...bn,...gt]}
+// format candle Gate: [detik, volume quote, close, high, low, open, ...]
+async function candle(c,tf){
+if(c.bursa==='BINANCE')return olah(await get(`${BN}klines?symbol=${c.sym}USDT&interval=${tf}&limit=300`));
+const k=await get(`${GT}candlesticks?currency_pair=${c.sym}_USDT&interval=${tf}&limit=300`);
+return olah(k.map(x=>[x[0]*1000,x[5],x[3],x[4],x[2]]))}
 const n=x=>+x.toPrecision(5);
 // gambar candlestick PNG sendiri (tanpa layanan luar)
 const HURUF={0:'75557',1:'26227',2:'71747',3:'71717',4:'55711',5:'74717',6:'74757',7:'71111',8:'75757',9:'75717',
@@ -117,7 +125,7 @@ teks('WITA',R+15,B+15,0x787b86);
 return png(W,H,img)}
 async function kirimSinyal(r){
 const sisi=r.arah==='BUY'?'bawah':'atas',tf=TF_KONF==='5m'?'M5':'M15';
-const teks=`${r.arah} ${r.sym}\nTrend H4: ${r.ch.trend}\nM15 menyentuh trendline ${sisi}\nKonfirmasi ${tf}: ${r.pola}\n\nEntry ${n(r.p)}\nSL ${n(r.sl)}\nTP1 ${n(r.tp1)} (tengah channel)\nTP2 ${n(r.tp2)} (garis seberang)\nRR ke TP2 1:${r.rr.toFixed(1)}`+((r.arah==='BUY')!==(r.ch.trend==='UPTREND')?'\nPerhatian: entry melawan trend H4':'')+`\n\nChart: https://www.tradingview.com/chart/?symbol=BINANCE:${r.sym}USDT\nBukan saran keuangan.`;
+const teks=`${r.arah} ${r.sym}\nTrend H4: ${r.ch.trend}\nM15 menyentuh trendline ${sisi}\nKonfirmasi ${tf}: ${r.pola}\n\nEntry ${n(r.p)}\nSL ${n(r.sl)}\nTP1 ${n(r.tp1)} (tengah channel)\nTP2 ${n(r.tp2)} (garis seberang)\nRR ke TP2 1:${r.rr.toFixed(1)}`+((r.arah==='BUY')!==(r.ch.trend==='UPTREND')?'\nPerhatian: entry melawan trend H4':'')+`\n\nChart: https://www.tradingview.com/chart/?symbol=${r.bursa}:${r.sym}USDT\nBukan saran keuangan.`;
 try{const f=new FormData();f.append('chat_id',process.env.TG_CHAT_ID);f.append('caption',teks);f.append('photo',new Blob([grafik(r)],{type:'image/png'}),r.sym+'.png');
 const res=await fetch(`https://api.telegram.org/bot${process.env.TG_TOKEN}/sendPhoto`,{method:'POST',body:f});if(!res.ok)throw new Error('sendPhoto HTTP '+res.status)}
 catch(e){console.log(r.sym+': '+e.message+', dikirim sebagai teks');await kirim(teks)}}
@@ -127,21 +135,22 @@ if(!r.ok)throw new Error('Telegram HTTP '+r.status)}
 (async()=>{
 if(!process.env.TG_TOKEN||!process.env.TG_CHAT_ID)throw new Error('TG_TOKEN / TG_CHAT_ID belum diisi');
 if(process.env.TES==='true')await kirim('Tes: screener di server sudah tersambung.');
-const coins=await daftar(),tick=new Map((await get(BN+'ticker/24hr')).map(t=>[t.symbol,t]));
-const list=coins.filter(c=>{const t=tick.get(c.symbol.toUpperCase()+'USDT');return t&&!STABLE.has(c.symbol)&&c.total_volume>=MIN_VOL&&+t.count>0&&Math.abs(+t.lastPrice/c.current_price-1)<.1});
+const list=await daftar();
 const rows=[];let i=0,gagal=0,dipindai=0,adaChannel=0;
-const ambil=async(s,tf)=>olah(await get(`${BN}klines?symbol=${s}USDT&interval=${tf}&limit=300`));
-await Promise.all(Array.from({length:6},async()=>{while(i<list.length){const s=list[i++].symbol.toUpperCase();
-  try{const h4=await ambil(s,'4h');if(h4.length<LIHAT)continue;dipindai++;
-    const ch=channel(h4);if(!ch)continue;adaChannel++;
-    const m15=await ambil(s,'15m'),konf=TF_KONF==='15m'?m15:await ambil(s,TF_KONF);
-    const e=entry(ch,m15,konf);if(e)rows.push({...e,sym:s,ch,m15})}catch{gagal++}}}));
+async function pindai(c){
+  try{const h4=await candle(c,'4h');if(h4.length<LIHAT)return;   // coin terlalu baru, diganti coin berikutnya
+    const ch=channel(h4);
+    if(ch){const m15=await candle(c,'15m'),konf=TF_KONF==='15m'?m15:await candle(c,TF_KONF);
+      const e=entry(ch,m15,konf);if(e)rows.push({...e,sym:c.sym,bursa:c.bursa,ch,m15});adaChannel++}
+    dipindai++}catch{gagal++}}
+// diproses per 8 coin sampai tepat TARGET yang berhasil dipindai
+while(dipindai<TARGET&&i<list.length){const grup=list.slice(i,i+=Math.min(8,TARGET-dipindai));await Promise.all(grup.map(pindai))}
 console.log(`Dipindai ${dipindai}, punya channel H4 ${adaChannel}, gagal ${gagal}`);
 if(!dipindai)throw new Error('Tidak ada data yang berhasil dipindai');
 let lama={};try{lama=JSON.parse(fs.readFileSync('kirim.json'))}catch{}
 const now=Date.now(),baru=rows.filter(r=>!(now-lama[r.sym+r.arah]<JEDA)).sort((a,b)=>b.rr-a.rr).slice(0,5);
 for(const r of baru){await kirimSinyal(r);lama[r.sym+r.arah]=now}
-if(!baru.length&&(LAPOR_KOSONG||process.env.TES==='true')){const jam=new Date().toLocaleTimeString('id-ID',{timeZone:'Asia/Makassar',hour:'2-digit',minute:'2-digit'});
-  await kirim(`✅ Scan ${jam} WITA: ${dipindai} coin dipindai, ${adaChannel} punya channel H4. Belum ada sinyal entry baru.`)}
+if(!baru.length){const jam=new Date().toLocaleTimeString('id-ID',{timeZone:'Asia/Makassar',hour:'2-digit',minute:'2-digit'});
+  await kirim(`✅ Scan ${jam} WITA\nNote: sudah scan coin sebanyak ${dipindai}, namun belum ada yang cocok.`+(rows.length?`\n(${rows.length} coin cocok sudah dikirim dalam 4 jam terakhir)`:'')+(dipindai<TARGET?`\nPerhatian: kurang dari target ${TARGET} coin.`:''))}
 fs.writeFileSync('kirim.json',JSON.stringify(lama));console.log('Sinyal terkirim: '+baru.length);
 })().catch(e=>{console.error(e.message);process.exit(1)});
