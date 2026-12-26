@@ -132,9 +132,67 @@ catch(e){console.log(r.sym+': '+e.message+', dikirim sebagai teks');await kirim(
 async function kirim(text){const t=process.env.TG_TOKEN,chat_id=process.env.TG_CHAT_ID;
 const r=await fetch(`https://api.telegram.org/bot${t}/sendMessage`,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({chat_id,text})});
 if(!r.ok)throw new Error('Telegram HTTP '+r.status)}
+// ===== PEMANTAUAN SL / TP =====
+const simpan=(f,d)=>fs.writeFileSync(f,JSON.stringify(d));
+const baca=(f,d)=>{try{return JSON.parse(fs.readFileSync(f))}catch{return d}};
+// candle 1 menit sejak waktu "dari", termasuk candle yang masih berjalan
+async function menit(p,dari){
+dari=Math.max(dari,Date.now()-900*6e4);
+if(p.bursa==='BINANCE')return(await get(`${BN}klines?symbol=${p.sym}USDT&interval=1m&startTime=${dari}&limit=1000`)).map(x=>({t:+x[0],h:+x[2],l:+x[3]}));
+return(await get(`${GT}candlesticks?currency_pair=${p.sym}_USDT&interval=1m&from=${Math.ceil(dari/1000)}`)).map(x=>({t:x[0]*1000,h:+x[3],l:+x[4]}))}
+async function lapor(p,hasil,harga){
+const s=p.arah==='BUY'?1:-1,persen=s*(harga/p.p-1)*100,m=Math.round((Date.now()-p.waktu)/6e4);
+const judul={TP1:'🎯 TP1 KENA',TP2:'✅ TP2 KENA',SL:'❌ SL KENA'}[hasil];
+await kirim(`${judul}: ${p.arah} ${p.sym}\nEntry ${n(p.p)} → ${hasil} ${n(harga)} (${persen>=0?'+':''}${persen.toFixed(2)}%)\nSejak sinyal: ${Math.floor(m/60)} jam ${m%60} menit`+(hasil==='TP1'?'\nPosisi masih dipantau sampai TP2 atau SL.':'')+(hasil==='SL'&&p.tp1Kena?'\n(TP1 sudah sempat kena)':''))}
+// ===== DASHBOARD (file DASHBOARD.md di repo) =====
+function tulisDashboard(st){
+const riwayat=st.riwayat||[];
+// berhasil = sempat kena TP1; gagal = kena SL sebelum TP1. Yang belum kena apa pun tidak dihitung.
+const semua=[...riwayat,...st.posisi.filter(p=>p.tp1Kena)];
+const untung=x=>(x.arah==='BUY'?1:-1)*((x.tp1Kena?x.tp1:x.sl)/x.p-1)*100;
+const baris=(nama,a)=>{const w=a.filter(x=>x.tp1Kena).length,pc=a.length?w/a.length*100:0,r=a.length?a.reduce((t,x)=>t+untung(x),0)/a.length:0;
+  return`| ${nama} | ${a.length} | ${w} | ${a.length-w} | ${a.length?pc.toFixed(1)+'%':'-'} | ${a.length?(r>=0?'+':'')+r.toFixed(2)+'%':'-'} |`};
+const jam=t=>new Date(t).toLocaleString('id-ID',{timeZone:'Asia/Makassar',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'});
+const win=semua.filter(x=>x.tp1Kena).length,pc=semua.length?win/semua.length*100:0,kotak=Math.round(pc/5);
+const searah=x=>(x.arah==='BUY')===(x.trend==='UPTREND');
+const md=['# Dashboard Sinyal Screener','',
+`## Keberhasilan: ${semua.length?pc.toFixed(1)+'%':'belum ada data'}`,
+'`'+'█'.repeat(kotak)+'░'.repeat(20-kotak)+'`','',
+'| Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |','|---|---|---|---|---|---|',
+baris('Semua',semua),baris('BUY',semua.filter(x=>x.arah==='BUY')),baris('SELL',semua.filter(x=>x.arah==='SELL')),
+baris('Searah trend H4',semua.filter(searah)),baris('Melawan trend H4',semua.filter(x=>!searah(x))),'',
+`Lanjut sampai TP2: **${riwayat.filter(x=>x.hasil==='TP2').length}** sinyal.`,'',
+'\\* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.','',
+`## Sedang dipantau (${st.posisi.length})`,'','| Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |','|---|---|---|---|---|---|---|---|',
+...st.posisi.map(p=>`| ${jam(p.waktu)} | ${p.sym} | ${p.arah} | ${n(p.p)} | ${n(p.sl)} | ${n(p.tp1)} | ${n(p.tp2)} | ${p.tp1Kena?'sudah TP1':'berjalan'} |`),'',
+'## 30 sinyal terakhir yang selesai','','| Sinyal (WITA) | Coin | Arah | Hasil |','|---|---|---|---|',
+...riwayat.slice(-30).reverse().map(x=>`| ${jam(x.waktu)} | ${x.sym} | ${x.arah} | ${x.hasil==='TP2'?'TP2':x.tp1Kena?'TP1 lalu SL':'SL'} |`),''].join('\n');
+fs.writeFileSync('DASHBOARD.md',md)}
+async function pantau(st){
+for(const p of[...st.posisi]){try{
+  const s=p.arah==='BUY'?1:-1;let selesai=null;
+  for(const x of await menit(p,p.cek)){
+    if(x.t<p.waktu)continue;
+    const buruk=s>0?x.l:x.h,baik=s>0?x.h:x.l;
+    // SL dan TP dalam menit yang sama: dihitung SL (urutannya tidak diketahui)
+    if(s*(buruk-p.sl)<=0){await lapor(p,'SL',p.sl);selesai='SL';break}
+    if(!p.tp1Kena&&s*(baik-p.tp1)>=0){await lapor(p,'TP1',p.tp1);p.tp1Kena=true;st.rekap.tp1++}
+    if(s*(baik-p.tp2)>=0){await lapor(p,'TP2',p.tp2);selesai='TP2';break}
+    p.cek=x.t}
+  if(selesai){if(selesai==='TP2')st.rekap.tp2++;else if(!p.tp1Kena)st.rekap.sl++;
+    st.posisi.splice(st.posisi.indexOf(p),1);
+    st.riwayat=[...(st.riwayat||[]),{...p,hasil:selesai}].slice(-2000);
+    await kirim(`Rekap sinyal: kena TP1 ${st.rekap.tp1} (lanjut TP2 ${st.rekap.tp2}), langsung SL ${st.rekap.sl}, masih dipantau ${st.posisi.length}`)}
+}catch(e){console.log('Pantau '+p.sym+': '+e.message)}
+simpan('posisi.json',st)}}
 (async()=>{
 if(!process.env.TG_TOKEN||!process.env.TG_CHAT_ID)throw new Error('TG_TOKEN / TG_CHAT_ID belum diisi');
 if(process.env.TES==='true')await kirim('Tes: screener di server sudah tersambung.');
+const st=baca('posisi.json',{posisi:[],rekap:{tp1:0,tp2:0,sl:0},slot:0});
+await pantau(st);
+// script dijalankan tiap 5 menit, tetapi scan coin cukup sekali per 15 menit
+const slot=Math.floor(Date.now()/9e5);
+if(process.env.TES!=='true'&&st.slot===slot){simpan('posisi.json',st);tulisDashboard(st);console.log('Hanya pantau, posisi terbuka: '+st.posisi.length);return}
 const list=await daftar();
 const rows=[];let i=0,gagal=0,dipindai=0,adaChannel=0;
 async function pindai(c){
@@ -149,8 +207,9 @@ console.log(`Dipindai ${dipindai}, punya channel H4 ${adaChannel}, gagal ${gagal
 if(!dipindai)throw new Error('Tidak ada data yang berhasil dipindai');
 let lama={};try{lama=JSON.parse(fs.readFileSync('kirim.json'))}catch{}
 const now=Date.now(),baru=rows.filter(r=>!(now-lama[r.sym+r.arah]<JEDA)).sort((a,b)=>b.rr-a.rr).slice(0,5);
-for(const r of baru){await kirimSinyal(r);lama[r.sym+r.arah]=now}
+for(const r of baru){await kirimSinyal(r);lama[r.sym+r.arah]=now;simpan('kirim.json',lama);
+  const{sym,bursa,arah,p,sl,tp1,tp2}=r,waktu=Date.now(),trend=r.ch.trend;st.posisi.push({trend,sym,bursa,arah,p,sl,tp1,tp2,waktu,cek:waktu});simpan('posisi.json',st)}
 if(!baru.length){const jam=new Date().toLocaleTimeString('id-ID',{timeZone:'Asia/Makassar',hour:'2-digit',minute:'2-digit'});
   await kirim(`✅ Scan ${jam} WITA\nNote: sudah scan coin sebanyak ${dipindai}, namun belum ada yang cocok.`+(rows.length?`\n(${rows.length} coin cocok sudah dikirim dalam 4 jam terakhir)`:'')+(dipindai<TARGET?`\nPerhatian: kurang dari target ${TARGET} coin.`:''))}
-fs.writeFileSync('kirim.json',JSON.stringify(lama));console.log('Sinyal terkirim: '+baru.length);
+st.slot=slot;simpan('posisi.json',st);tulisDashboard(st);simpan('kirim.json',lama);console.log('Sinyal terkirim: '+baru.length);
 })().catch(e=>{console.error(e.message);process.exit(1)});
