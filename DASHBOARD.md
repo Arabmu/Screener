@@ -1,14 +1,14 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 10.5%
+## Keberhasilan: 10.3%
 `██░░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 57 | 6 | 51 | 10.5% | -0.19% |
-| BUY | 37 | 4 | 33 | 10.8% | -0.30% |
+| Semua | 58 | 6 | 52 | 10.3% | -0.20% |
+| BUY | 38 | 4 | 34 | 10.5% | -0.30% |
 | SELL | 20 | 2 | 18 | 10.0% | +0.00% |
-| Searah trend H4 | 53 | 4 | 49 | 7.5% | -0.46% |
+| Searah trend H4 | 54 | 4 | 50 | 7.4% | -0.46% |
 | Melawan trend H4 | 4 | 2 | 2 | 50.0% | +3.39% |
 
 Lanjut sampai TP2: **0** sinyal.
@@ -83,14 +83,15 @@ Lanjut sampai TP2: **0** sinyal.
 | 28/12, 03.46 | ZAMA | SELL | 0.02987 | 0.030033 | 0.02554 | 0.02124 | berjalan |
 | 28/12, 04.01 | ONE | SELL | 0.000884 | 0.00088954 | 0.00081821 | 0.00075096 | berjalan |
 | 28/12, 04.16 | NXPC | BUY | 0.1039 | 0.10352 | 0.10684 | 0.11004 | berjalan |
-| 28/12, 04.31 | DOGS | BUY | 0.00002192 | 0.000021823 | 0.000024267 | 0.000026673 | berjalan |
 | 28/12, 04.31 | TKO | SELL | 0.0297 | 0.030089 | 0.028428 | 0.027013 | berjalan |
 | 28/12, 04.31 | BEAMX | SELL | 0.003455 | 0.0035398 | 0.0033491 | 0.0032068 | berjalan |
+| 28/12, 04.46 | SC | BUY | 0.000508 | 0.00050396 | 0.0005912 | 0.0006773 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 28/12, 04.31 | DOGS | BUY | SL |
 | 28/12, 03.31 | XPL | BUY | SL |
 | 28/12, 02.31 | KAT | SELL | SL |
 | 27/12, 20.31 | ZK | SELL | SL |
@@ -120,4 +121,3 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 16.31 | ACE | BUY | SL |
 | 27/12, 16.16 | AT | BUY | SL |
 | 27/12, 15.31 | ETH | BUY | SL |
-| 27/12, 15.31 | ZKC | BUY | SL |
