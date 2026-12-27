@@ -1,14 +1,14 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 8.3%
+## Keberhasilan: 10.8%
 `██░░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 36 | 3 | 33 | 8.3% | -0.35% |
-| BUY | 27 | 2 | 25 | 7.4% | -0.50% |
+| Semua | 37 | 4 | 33 | 10.8% | -0.22% |
+| BUY | 28 | 3 | 25 | 10.7% | -0.33% |
 | SELL | 9 | 1 | 8 | 11.1% | +0.10% |
-| Searah trend H4 | 33 | 2 | 31 | 6.1% | -0.57% |
+| Searah trend H4 | 34 | 3 | 31 | 8.8% | -0.42% |
 | Melawan trend H4 | 3 | 1 | 2 | 33.3% | +2.03% |
 
 Lanjut sampai TP2: **0** sinyal.
@@ -37,7 +37,7 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 15.16 | QKC | BUY | 0.001719 | 0.0016964 | 0.0018297 | 0.0019545 | berjalan |
 | 27/12, 16.16 | AXL | SELL | 0.0255 | 0.025813 | 0.022358 | 0.019007 | berjalan |
 | 27/12, 16.46 | RAY | BUY | 1.337 | 1.3253 | 1.3968 | 1.4587 | berjalan |
-| 27/12, 17.01 | CHR | BUY | 0.01158 | 0.011559 | 0.012101 | 0.01261 | berjalan |
+| 27/12, 17.01 | CHR | BUY | 0.01158 | 0.011559 | 0.012101 | 0.01261 | sudah TP1 |
 | 27/12, 17.16 | NEXO | BUY | 0.516 | 0.51129 | 0.54653 | 0.57907 | berjalan |
 | 27/12, 18.31 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 27/12, 18.31 | MLN | BUY | 1.67 | 1.5825 | 1.9375 | 2.2275 | berjalan |
