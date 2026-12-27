@@ -1,15 +1,15 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 9.8%
+## Keberhasilan: 11.9%
 `██░░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 41 | 4 | 37 | 9.8% | -0.30% |
+| Semua | 42 | 5 | 37 | 11.9% | -0.11% |
 | BUY | 31 | 3 | 28 | 9.7% | -0.38% |
-| SELL | 10 | 1 | 9 | 10.0% | -0.04% |
+| SELL | 11 | 2 | 9 | 18.2% | +0.64% |
 | Searah trend H4 | 38 | 3 | 35 | 7.9% | -0.48% |
-| Melawan trend H4 | 3 | 1 | 2 | 33.3% | +2.03% |
+| Melawan trend H4 | 4 | 2 | 2 | 50.0% | +3.39% |
 
 Lanjut sampai TP2: **0** sinyal.
 
@@ -55,7 +55,7 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 21.46 | NEO | BUY | 1.387 | 1.3739 | 1.4529 | 1.5273 | berjalan |
 | 27/12, 21.46 | HMSTR | BUY | 0.0001001 | 0.000098736 | 0.00010612 | 0.00011244 | berjalan |
 | 27/12, 21.46 | ENJ | BUY | 0.01522 | 0.01507 | 0.01576 | 0.016319 | berjalan |
-| 27/12, 21.46 | SAHARA | SELL | 0.00479 | 0.0052529 | 0.0044312 | 0.0038241 | berjalan |
+| 27/12, 21.46 | SAHARA | SELL | 0.00479 | 0.0052529 | 0.0044312 | 0.0038241 | sudah TP1 |
 | 27/12, 22.01 | MET | BUY | 0.1593 | 0.15688 | 0.17394 | 0.18905 | berjalan |
 | 27/12, 22.01 | XPL | BUY | 0.02404 | 0.023557 | 0.025816 | 0.02764 | berjalan |
 | 27/12, 22.01 | AAVE | BUY | 94.92 | 93.419 | 98.456 | 102.24 | berjalan |
