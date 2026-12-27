@@ -15,7 +15,7 @@ Lanjut sampai TP2: **0** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (53)
+## Sedang dipantau (55)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -72,6 +72,8 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 22.46 | LUNA | SELL | 0.02779 | 0.027935 | 0.027458 | 0.027072 | berjalan |
 | 27/12, 23.16 | RAD | BUY | 0.127 | 0.12529 | 0.13463 | 0.14313 | berjalan |
 | 27/12, 23.16 | METIS | SELL | 1.71 | 1.739 | 1.5849 | 1.4383 | berjalan |
+| 27/12, 23.31 | OG | SELL | 1.544 | 1.5548 | 1.3921 | 1.2337 | berjalan |
+| 27/12, 23.31 | REQ | SELL | 0.0327 | 0.033121 | 0.030904 | 0.028879 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
