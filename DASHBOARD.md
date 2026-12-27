@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 15.8%
+## Keberhasilan: 15.0%
 `███░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 19 | 3 | 16 | 15.8% | +0.00% |
+| Semua | 20 | 3 | 17 | 15.0% | -0.03% |
 | BUY | 12 | 2 | 10 | 16.7% | -0.15% |
-| SELL | 7 | 1 | 6 | 14.3% | +0.27% |
-| Searah trend H4 | 17 | 2 | 15 | 11.8% | -0.37% |
+| SELL | 8 | 1 | 7 | 12.5% | +0.16% |
+| Searah trend H4 | 18 | 2 | 16 | 11.1% | -0.39% |
 | Melawan trend H4 | 2 | 1 | 1 | 50.0% | +3.22% |
 
 Lanjut sampai TP2: **0** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (48)
+## Sedang dipantau (47)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -27,7 +27,6 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 10.31 | QKC | BUY | 0.001735 | 0.0016789 | 0.0018264 | 0.0019513 | berjalan |
 | 27/12, 10.46 | MET | BUY | 0.1583 | 0.15767 | 0.17305 | 0.18816 | berjalan |
 | 27/12, 10.46 | ETH | BUY | 1577.9 | 1573.1 | 1684.6 | 1792.6 | berjalan |
-| 27/12, 10.46 | SAHARA | SELL | 0.00483 | 0.0051244 | 0.004417 | 0.0038099 | sudah TP1 |
 | 27/12, 11.16 | AAVE | BUY | 94.35 | 93.78 | 97.9 | 101.68 | berjalan |
 | 27/12, 11.46 | CRV | BUY | 0.138 | 0.13691 | 0.14613 | 0.15461 | berjalan |
 | 27/12, 11.46 | PENDLE | BUY | 0.956 | 0.94514 | 1.014 | 1.0765 | berjalan |
@@ -63,15 +62,17 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 20.31 | ZK | SELL | 0.00625 | 0.0062968 | 0.0053323 | 0.004411 | berjalan |
 | 27/12, 20.31 | SSV | SELL | 1.764 | 1.7745 | 1.6823 | 1.5943 | berjalan |
 | 27/12, 20.31 | CHR | SELL | 0.01179 | 0.011833 | 0.011559 | 0.011318 | berjalan |
-| 27/12, 20.31 | EIGEN | SELL | 0.0695 | 0.069918 | 0.067579 | 0.065379 | berjalan |
 | 27/12, 20.46 | IOTA | BUY | 0.0244 | 0.024372 | 0.025331 | 0.026266 | berjalan |
 | 27/12, 21.01 | ACE | BUY | 0.0608 | 0.060561 | 0.062557 | 0.064402 | berjalan |
 | 27/12, 21.01 | GPS | SELL | 0.00706 | 0.0071279 | 0.0069065 | 0.0067311 | berjalan |
+| 27/12, 21.16 | POL | SELL | 0.05694 | 0.057113 | 0.053916 | 0.050843 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 27/12, 20.31 | EIGEN | SELL | SL |
+| 27/12, 10.46 | SAHARA | SELL | TP1 lalu SL |
 | 27/12, 19.16 | SHIB | SELL | SL |
 | 27/12, 19.16 | ARK | SELL | SL |
 | 27/12, 19.31 | ALGO | SELL | SL |
