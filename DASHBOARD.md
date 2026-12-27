@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 17.6%
-`████░░░░░░░░░░░░░░░░`
+## Keberhasilan: 15.8%
+`███░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 17 | 3 | 14 | 17.6% | +0.07% |
+| Semua | 19 | 3 | 16 | 15.8% | +0.00% |
 | BUY | 12 | 2 | 10 | 16.7% | -0.15% |
-| SELL | 5 | 1 | 4 | 20.0% | +0.61% |
-| Searah trend H4 | 15 | 2 | 13 | 13.3% | -0.35% |
+| SELL | 7 | 1 | 6 | 14.3% | +0.27% |
+| Searah trend H4 | 17 | 2 | 15 | 11.8% | -0.37% |
 | Melawan trend H4 | 2 | 1 | 1 | 50.0% | +3.22% |
 
 Lanjut sampai TP2: **0** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (42)
+## Sedang dipantau (41)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -54,18 +54,19 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 18.31 | MLN | BUY | 1.67 | 1.5825 | 1.9375 | 2.2275 | berjalan |
 | 27/12, 18.31 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 27/12, 18.31 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
-| 27/12, 19.16 | ARK | SELL | 0.1256 | 0.12598 | 0.10283 | 0.079947 | berjalan |
-| 27/12, 19.16 | SHIB | SELL | 0.00000317 | 0.0000031971 | 0.0000031138 | 0.0000030507 | berjalan |
 | 27/12, 19.16 | REQ | SELL | 0.0327 | 0.033664 | 0.03093 | 0.028905 | berjalan |
 | 27/12, 19.46 | KERNEL | BUY | 0.0456 | 0.04545 | 0.050141 | 0.054685 | berjalan |
 | 27/12, 19.46 | SFP | BUY | 0.1564 | 0.15494 | 0.17002 | 0.18441 | berjalan |
 | 27/12, 20.01 | LUNC | SELL | 0.00003609 | 0.000036242 | 0.00003504 | 0.000033905 | berjalan |
 | 27/12, 20.01 | XLM | BUY | 0.1161 | 0.11545 | 0.1202 | 0.12476 | berjalan |
+| 27/12, 20.16 | XAI | BUY | 0.00454 | 0.0044025 | 0.0047032 | 0.004945 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 27/12, 19.16 | SHIB | SELL | SL |
+| 27/12, 19.16 | ARK | SELL | SL |
 | 27/12, 19.31 | ALGO | SELL | SL |
 | 27/12, 16.15 | CRV | BUY | SL |
 | 27/12, 18.16 | XAI | SELL | SL |
