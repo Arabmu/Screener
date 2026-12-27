@@ -15,7 +15,7 @@ Lanjut sampai TP2: **0** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (58)
+## Sedang dipantau (59)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -77,6 +77,7 @@ Lanjut sampai TP2: **0** sinyal.
 | 28/12, 00.16 | LUNC | SELL | 0.00003592 | 0.000036024 | 0.000034791 | 0.000033656 | berjalan |
 | 28/12, 00.31 | GENIUS | SELL | 0.207 | 0.21182 | 0.18015 | 0.15372 | berjalan |
 | 28/12, 01.16 | POL | SELL | 0.05677 | 0.057015 | 0.053837 | 0.050764 | berjalan |
+| 28/12, 01.31 | BABY | SELL | 0.00486 | 0.0049029 | 0.0036068 | 0.0023368 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
