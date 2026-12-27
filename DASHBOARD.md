@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: belum ada data
-`░░░░░░░░░░░░░░░░░░░░`
+## Keberhasilan: 100.0%
+`████████████████████`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 0 | 0 | 0 | - | - |
+| Semua | 1 | 1 | 0 | 100.0% | +8.55% |
 | BUY | 0 | 0 | 0 | - | - |
-| SELL | 0 | 0 | 0 | - | - |
+| SELL | 1 | 1 | 0 | 100.0% | +8.55% |
 | Searah trend H4 | 0 | 0 | 0 | - | - |
-| Melawan trend H4 | 0 | 0 | 0 | - | - |
+| Melawan trend H4 | 1 | 1 | 0 | 100.0% | +8.55% |
 
 Lanjut sampai TP2: **0** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (13)
+## Sedang dipantau (14)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -31,7 +31,8 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 10.31 | QKC | BUY | 0.001735 | 0.0016789 | 0.0018264 | 0.0019513 | berjalan |
 | 27/12, 10.46 | MET | BUY | 0.1583 | 0.15767 | 0.17305 | 0.18816 | berjalan |
 | 27/12, 10.46 | ETH | BUY | 1577.9 | 1573.1 | 1684.6 | 1792.6 | berjalan |
-| 27/12, 10.46 | SAHARA | SELL | 0.00483 | 0.0051244 | 0.004417 | 0.0038099 | berjalan |
+| 27/12, 10.46 | SAHARA | SELL | 0.00483 | 0.0051244 | 0.004417 | 0.0038099 | sudah TP1 |
+| 27/12, 11.16 | AAVE | BUY | 94.35 | 93.78 | 97.9 | 101.68 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
