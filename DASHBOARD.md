@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 11.3%
+## Keberhasilan: 11.1%
 `██░░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 62 | 7 | 55 | 11.3% | -0.20% |
-| BUY | 41 | 4 | 37 | 9.8% | -0.34% |
+| Semua | 63 | 7 | 56 | 11.1% | -0.21% |
+| BUY | 42 | 4 | 38 | 9.5% | -0.35% |
 | SELL | 21 | 3 | 18 | 14.3% | +0.06% |
-| Searah trend H4 | 58 | 5 | 53 | 8.6% | -0.45% |
+| Searah trend H4 | 59 | 5 | 54 | 8.5% | -0.46% |
 | Melawan trend H4 | 4 | 2 | 2 | 50.0% | +3.39% |
 
 Lanjut sampai TP2: **0** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (65)
+## Sedang dipantau (69)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -47,7 +47,6 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 21.01 | GPS | SELL | 0.00706 | 0.0071279 | 0.0069065 | 0.0067311 | berjalan |
 | 27/12, 21.31 | ONE | SELL | 0.000887 | 0.00089171 | 0.0008216 | 0.00075435 | berjalan |
 | 27/12, 21.31 | AXL | SELL | 0.0255 | 0.025761 | 0.022272 | 0.018921 | berjalan |
-| 27/12, 21.46 | NEXO | BUY | 0.515 | 0.51057 | 0.54706 | 0.5796 | berjalan |
 | 27/12, 21.46 | NEO | BUY | 1.387 | 1.3739 | 1.4529 | 1.5273 | berjalan |
 | 27/12, 21.46 | HMSTR | BUY | 0.0001001 | 0.000098736 | 0.00010612 | 0.00011244 | berjalan |
 | 27/12, 21.46 | ENJ | BUY | 0.01522 | 0.01507 | 0.01576 | 0.016319 | sudah TP1 |
@@ -84,11 +83,17 @@ Lanjut sampai TP2: **0** sinyal.
 | 28/12, 04.31 | TKO | SELL | 0.0297 | 0.030089 | 0.028428 | 0.027013 | berjalan |
 | 28/12, 04.31 | BEAMX | SELL | 0.003455 | 0.0035398 | 0.0033491 | 0.0032068 | berjalan |
 | 28/12, 05.01 | ORDI | BUY | 2.218 | 2.2041 | 2.3837 | 2.5582 | berjalan |
+| 28/12, 05.16 | AAOIB | BUY | 32.17 | 32.125 | 32.877 | 33.614 | berjalan |
+| 28/12, 05.16 | ENA | BUY | 0.1292 | 0.1279 | 0.14584 | 0.16241 | berjalan |
+| 28/12, 05.16 | MET | BUY | 0.1599 | 0.15853 | 0.17452 | 0.18963 | berjalan |
+| 28/12, 05.16 | AERO | BUY | 0.4111 | 0.40583 | 0.45078 | 0.49243 | berjalan |
+| 28/12, 05.16 | REZ | SELL | 0.002346 | 0.0023728 | 0.0022382 | 0.0021199 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 27/12, 21.46 | NEXO | BUY | SL |
 | 28/12, 04.46 | SC | BUY | SL |
 | 28/12, 04.16 | NXPC | BUY | SL |
 | 28/12, 02.01 | XAI | BUY | SL |
@@ -118,4 +123,3 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 20.01 | XLM | BUY | SL |
 | 27/12, 19.46 | SFP | BUY | SL |
 | 27/12, 19.46 | KERNEL | BUY | SL |
-| 27/12, 17.16 | DASH | BUY | SL |
