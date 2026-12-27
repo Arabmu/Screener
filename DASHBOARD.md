@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 10.6%
+## Keberhasilan: 10.3%
 `██░░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 66 | 7 | 59 | 10.6% | -0.24% |
-| BUY | 45 | 4 | 41 | 8.9% | -0.38% |
+| Semua | 68 | 7 | 61 | 10.3% | -0.26% |
+| BUY | 47 | 4 | 43 | 8.5% | -0.40% |
 | SELL | 21 | 3 | 18 | 14.3% | +0.06% |
-| Searah trend H4 | 62 | 5 | 57 | 8.1% | -0.48% |
+| Searah trend H4 | 64 | 5 | 59 | 7.8% | -0.49% |
 | Melawan trend H4 | 4 | 2 | 2 | 50.0% | +3.39% |
 
 Lanjut sampai TP2: **0** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (70)
+## Sedang dipantau (68)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -58,7 +58,6 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 22.31 | CFX | BUY | 0.02963 | 0.029346 | 0.030171 | 0.030887 | berjalan |
 | 27/12, 22.31 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 27/12, 22.31 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
-| 27/12, 22.46 | COINB | BUY | 99.88 | 99.261 | 104.18 | 108.78 | berjalan |
 | 27/12, 22.46 | ETH | BUY | 1596.1 | 1581.3 | 1697.7 | 1805.6 | berjalan |
 | 27/12, 22.46 | BCH | BUY | 186.8 | 185.14 | 193.83 | 201.35 | berjalan |
 | 27/12, 22.46 | LUNA | SELL | 0.02779 | 0.027935 | 0.027458 | 0.027072 | sudah TP1 |
@@ -75,7 +74,6 @@ Lanjut sampai TP2: **0** sinyal.
 | 28/12, 02.46 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 28/12, 02.46 | MITO | SELL | 0.00332 | 0.0035343 | 0.0031549 | 0.0029647 | berjalan |
 | 28/12, 03.16 | METIS | SELL | 1.72 | 1.7358 | 1.5838 | 1.4373 | berjalan |
-| 28/12, 03.31 | QKC | BUY | 0.001724 | 0.0017078 | 0.001838 | 0.0019629 | berjalan |
 | 28/12, 03.46 | ZAMA | SELL | 0.02987 | 0.030033 | 0.02554 | 0.02124 | berjalan |
 | 28/12, 04.01 | ONE | SELL | 0.000884 | 0.00088954 | 0.00081821 | 0.00075096 | berjalan |
 | 28/12, 04.31 | TKO | SELL | 0.0297 | 0.030089 | 0.028428 | 0.027013 | berjalan |
@@ -94,6 +92,8 @@ Lanjut sampai TP2: **0** sinyal.
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 28/12, 03.31 | QKC | BUY | SL |
+| 27/12, 22.46 | COINB | BUY | SL |
 | 28/12, 01.46 | TWT | BUY | SL |
 | 28/12, 05.16 | ENA | BUY | SL |
 | 27/12, 16.46 | RAY | BUY | SL |
@@ -122,5 +122,3 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 15.16 | QKC | BUY | SL |
 | 27/12, 22.46 | QKC | BUY | SL |
 | 27/12, 20.31 | CHR | SELL | SL |
-| 27/12, 21.01 | ACE | BUY | SL |
-| 27/12, 20.46 | IOTA | BUY | SL |
