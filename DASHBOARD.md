@@ -1,14 +1,14 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 10.8%
+## Keberhasilan: 10.5%
 `██░░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 37 | 4 | 33 | 10.8% | -0.22% |
-| BUY | 28 | 3 | 25 | 10.7% | -0.33% |
+| Semua | 38 | 4 | 34 | 10.5% | -0.23% |
+| BUY | 29 | 3 | 26 | 10.3% | -0.34% |
 | SELL | 9 | 1 | 8 | 11.1% | +0.10% |
-| Searah trend H4 | 34 | 3 | 31 | 8.8% | -0.42% |
+| Searah trend H4 | 35 | 3 | 32 | 8.6% | -0.43% |
 | Melawan trend H4 | 3 | 1 | 2 | 33.3% | +2.03% |
 
 Lanjut sampai TP2: **0** sinyal.
@@ -65,7 +65,6 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 22.31 | CFX | BUY | 0.02963 | 0.029346 | 0.030171 | 0.030887 | berjalan |
 | 27/12, 22.31 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 27/12, 22.31 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
-| 27/12, 22.46 | QKC | BUY | 0.001711 | 0.0017 | 0.0018348 | 0.0019596 | berjalan |
 | 27/12, 22.46 | COINB | BUY | 99.88 | 99.261 | 104.18 | 108.78 | berjalan |
 | 27/12, 22.46 | ETH | BUY | 1596.1 | 1581.3 | 1697.7 | 1805.6 | berjalan |
 | 27/12, 22.46 | BCH | BUY | 186.8 | 185.14 | 193.83 | 201.35 | berjalan |
@@ -76,11 +75,13 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 23.31 | REQ | SELL | 0.0327 | 0.033121 | 0.030904 | 0.028879 | berjalan |
 | 27/12, 23.46 | NXPC | BUY | 0.1035 | 0.10314 | 0.10663 | 0.10982 | berjalan |
 | 27/12, 23.46 | RAY | BUY | 1.3416 | 1.3313 | 1.4032 | 1.4663 | berjalan |
+| 28/12, 00.01 | 牛来 | SELL | 0.03701 | 0.03751 | 0.034834 | 0.032751 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 27/12, 22.46 | QKC | BUY | SL |
 | 27/12, 20.31 | CHR | SELL | SL |
 | 27/12, 21.01 | ACE | BUY | SL |
 | 27/12, 20.46 | IOTA | BUY | SL |
@@ -110,4 +111,3 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 12.16 | NEXO | BUY | SL |
 | 27/12, 12.01 | WIN | BUY | SL |
 | 27/12, 14.31 | 0G | BUY | SL |
-| 27/12, 12.16 | IOTA | BUY | SL |
