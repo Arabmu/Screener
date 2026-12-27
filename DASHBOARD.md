@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 10.0%
+## Keberhasilan: 9.8%
 `██░░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 40 | 4 | 36 | 10.0% | -0.29% |
-| BUY | 30 | 3 | 27 | 10.0% | -0.37% |
+| Semua | 41 | 4 | 37 | 9.8% | -0.30% |
+| BUY | 31 | 3 | 28 | 9.7% | -0.38% |
 | SELL | 10 | 1 | 9 | 10.0% | -0.04% |
-| Searah trend H4 | 37 | 3 | 34 | 8.1% | -0.48% |
+| Searah trend H4 | 38 | 3 | 35 | 7.9% | -0.48% |
 | Melawan trend H4 | 3 | 1 | 2 | 33.3% | +2.03% |
 
 Lanjut sampai TP2: **0** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (58)
+## Sedang dipantau (57)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -73,7 +73,6 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 23.31 | OG | SELL | 1.544 | 1.5548 | 1.3921 | 1.2337 | berjalan |
 | 27/12, 23.31 | REQ | SELL | 0.0327 | 0.033121 | 0.030904 | 0.028879 | berjalan |
 | 27/12, 23.46 | NXPC | BUY | 0.1035 | 0.10314 | 0.10663 | 0.10982 | berjalan |
-| 27/12, 23.46 | RAY | BUY | 1.3416 | 1.3313 | 1.4032 | 1.4663 | berjalan |
 | 28/12, 00.16 | BB | SELL | 0.00346 | 0.0034936 | 0.0023111 | 0.0011611 | berjalan |
 | 28/12, 00.16 | LUNC | SELL | 0.00003592 | 0.000036024 | 0.000034791 | 0.000033656 | berjalan |
 | 28/12, 00.31 | GENIUS | SELL | 0.207 | 0.21182 | 0.18015 | 0.15372 | berjalan |
@@ -82,6 +81,7 @@ Lanjut sampai TP2: **0** sinyal.
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 27/12, 23.46 | RAY | BUY | SL |
 | 28/12, 00.01 | 牛来 | SELL | SL |
 | 27/12, 15.16 | QKC | BUY | SL |
 | 27/12, 22.46 | QKC | BUY | SL |
@@ -111,4 +111,3 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 10.31 | 0G | BUY | SL |
 | 27/12, 16.01 | EDEN | SELL | SL |
 | 27/12, 10.31 | SUPER | BUY | SL |
-| 27/12, 12.16 | NEXO | BUY | SL |
