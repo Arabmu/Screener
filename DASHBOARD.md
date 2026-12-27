@@ -15,7 +15,7 @@ Lanjut sampai TP2: **0** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (68)
+## Sedang dipantau (70)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -87,6 +87,8 @@ Lanjut sampai TP2: **0** sinyal.
 | 28/12, 05.31 | 牛来 | SELL | 0.03685 | 0.037034 | 0.034797 | 0.032714 | berjalan |
 | 28/12, 05.31 | NMR | SELL | 8.24 | 8.2789 | 7.8746 | 7.4923 | berjalan |
 | 28/12, 05.46 | BNB | BUY | 467 | 465.65 | 481.42 | 496.47 | berjalan |
+| 28/12, 06.16 | CVX | BUY | 0.9 | 0.89343 | 0.95393 | 1.0119 | berjalan |
+| 28/12, 06.16 | AAVE | BUY | 95.6 | 94.472 | 98.882 | 102.67 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
