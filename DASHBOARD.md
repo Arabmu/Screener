@@ -1,14 +1,14 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 10.8%
+## Keberhasilan: 10.6%
 `██░░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 65 | 7 | 58 | 10.8% | -0.23% |
-| BUY | 44 | 4 | 40 | 9.1% | -0.38% |
+| Semua | 66 | 7 | 59 | 10.6% | -0.24% |
+| BUY | 45 | 4 | 41 | 8.9% | -0.38% |
 | SELL | 21 | 3 | 18 | 14.3% | +0.06% |
-| Searah trend H4 | 61 | 5 | 56 | 8.2% | -0.47% |
+| Searah trend H4 | 62 | 5 | 57 | 8.1% | -0.48% |
 | Melawan trend H4 | 4 | 2 | 2 | 50.0% | +3.39% |
 
 Lanjut sampai TP2: **0** sinyal.
@@ -67,7 +67,6 @@ Lanjut sampai TP2: **0** sinyal.
 | 28/12, 00.16 | BB | SELL | 0.00346 | 0.0034936 | 0.0023111 | 0.0011611 | berjalan |
 | 28/12, 00.16 | LUNC | SELL | 0.00003592 | 0.000036024 | 0.000034791 | 0.000033656 | berjalan |
 | 28/12, 00.31 | GENIUS | SELL | 0.207 | 0.21182 | 0.18015 | 0.15372 | berjalan |
-| 28/12, 01.46 | TWT | BUY | 0.2502 | 0.24829 | 0.25616 | 0.26348 | berjalan |
 | 28/12, 02.01 | ACE | BUY | 0.061 | 0.060264 | 0.062568 | 0.064413 | berjalan |
 | 28/12, 02.31 | KORUB | BUY | 6.55 | 6.5104 | 7.382 | 8.2087 | berjalan |
 | 28/12, 02.31 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
@@ -89,11 +88,13 @@ Lanjut sampai TP2: **0** sinyal.
 | 28/12, 05.31 | 币安人生 | BUY | 0.5576 | 0.55576 | 0.58214 | 0.60685 | berjalan |
 | 28/12, 05.31 | 牛来 | SELL | 0.03685 | 0.037034 | 0.034797 | 0.032714 | berjalan |
 | 28/12, 05.31 | NMR | SELL | 8.24 | 8.2789 | 7.8746 | 7.4923 | berjalan |
+| 28/12, 05.46 | BNB | BUY | 467 | 465.65 | 481.42 | 496.47 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 28/12, 01.46 | TWT | BUY | SL |
 | 28/12, 05.16 | ENA | BUY | SL |
 | 27/12, 16.46 | RAY | BUY | SL |
 | 27/12, 21.46 | NEXO | BUY | SL |
@@ -123,4 +124,3 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 20.31 | CHR | SELL | SL |
 | 27/12, 21.01 | ACE | BUY | SL |
 | 27/12, 20.46 | IOTA | BUY | SL |
-| 27/12, 20.01 | XLM | BUY | SL |
