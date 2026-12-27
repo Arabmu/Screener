@@ -15,7 +15,7 @@ Lanjut sampai TP2: **0** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (10)
+## Sedang dipantau (13)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -29,6 +29,9 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 10.31 | MON | BUY | 0.008892 | 0.0087982 | 0.0095507 | 0.010256 | berjalan |
 | 27/12, 10.31 | 0G | BUY | 0.0702 | 0.069229 | 0.073209 | 0.076503 | berjalan |
 | 27/12, 10.31 | QKC | BUY | 0.001735 | 0.0016789 | 0.0018264 | 0.0019513 | berjalan |
+| 27/12, 10.46 | MET | BUY | 0.1583 | 0.15767 | 0.17305 | 0.18816 | berjalan |
+| 27/12, 10.46 | ETH | BUY | 1577.9 | 1573.1 | 1684.6 | 1792.6 | berjalan |
+| 27/12, 10.46 | SAHARA | SELL | 0.00483 | 0.0051244 | 0.004417 | 0.0038099 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
