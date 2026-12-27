@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 13.3%
-`███░░░░░░░░░░░░░░░░░`
+## Keberhasilan: 18.8%
+`████░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 15 | 2 | 13 | 13.3% | -0.03% |
-| BUY | 11 | 1 | 10 | 9.1% | -0.43% |
+| Semua | 16 | 3 | 13 | 18.8% | +0.15% |
+| BUY | 12 | 2 | 10 | 16.7% | -0.15% |
 | SELL | 4 | 1 | 3 | 25.0% | +1.06% |
-| Searah trend H4 | 13 | 1 | 12 | 7.7% | -0.53% |
+| Searah trend H4 | 14 | 2 | 12 | 14.3% | -0.29% |
 | Melawan trend H4 | 2 | 1 | 1 | 50.0% | +3.22% |
 
 Lanjut sampai TP2: **0** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (35)
+## Sedang dipantau (38)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -34,7 +34,7 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 11.46 | BCH | BUY | 185.3 | 183.83 | 192.78 | 200.3 | berjalan |
 | 27/12, 11.46 | RAY | BUY | 1.3326 | 1.3181 | 1.3898 | 1.4517 | berjalan |
 | 27/12, 12.46 | PORTAL | BUY | 0.01493 | 0.014746 | 0.016344 | 0.017762 | berjalan |
-| 27/12, 14.16 | OSMO | BUY | 0.0225 | 0.022082 | 0.023159 | 0.024017 | berjalan |
+| 27/12, 14.16 | OSMO | BUY | 0.0225 | 0.022082 | 0.023159 | 0.024017 | sudah TP1 |
 | 27/12, 14.31 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 27/12, 14.31 | MLN | BUY | 1.67 | 1.5825 | 1.9375 | 2.2275 | berjalan |
 | 27/12, 14.31 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
@@ -54,6 +54,9 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 18.31 | MLN | BUY | 1.67 | 1.5825 | 1.9375 | 2.2275 | berjalan |
 | 27/12, 18.31 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 27/12, 18.31 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
+| 27/12, 19.16 | ARK | SELL | 0.1256 | 0.12598 | 0.10283 | 0.079947 | berjalan |
+| 27/12, 19.16 | SHIB | SELL | 0.00000317 | 0.0000031971 | 0.0000031138 | 0.0000030507 | berjalan |
+| 27/12, 19.16 | REQ | SELL | 0.0327 | 0.033664 | 0.03093 | 0.028905 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
