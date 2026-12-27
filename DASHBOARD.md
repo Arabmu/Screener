@@ -15,7 +15,7 @@ Lanjut sampai TP2: **0** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (38)
+## Sedang dipantau (39)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -57,6 +57,7 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 19.16 | ARK | SELL | 0.1256 | 0.12598 | 0.10283 | 0.079947 | berjalan |
 | 27/12, 19.16 | SHIB | SELL | 0.00000317 | 0.0000031971 | 0.0000031138 | 0.0000030507 | berjalan |
 | 27/12, 19.16 | REQ | SELL | 0.0327 | 0.033664 | 0.03093 | 0.028905 | berjalan |
+| 27/12, 19.31 | ALGO | SELL | 0.1092 | 0.11051 | 0.099176 | 0.088821 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
