@@ -15,7 +15,7 @@ Lanjut sampai TP2: **0** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (64)
+## Sedang dipantau (65)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -83,6 +83,7 @@ Lanjut sampai TP2: **0** sinyal.
 | 28/12, 03.16 | METIS | SELL | 1.72 | 1.7358 | 1.5838 | 1.4373 | berjalan |
 | 28/12, 03.31 | XPL | BUY | 0.02414 | 0.023977 | 0.025908 | 0.027733 | berjalan |
 | 28/12, 03.31 | QKC | BUY | 0.001724 | 0.0017078 | 0.001838 | 0.0019629 | berjalan |
+| 28/12, 03.46 | ZAMA | SELL | 0.02987 | 0.030033 | 0.02554 | 0.02124 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
