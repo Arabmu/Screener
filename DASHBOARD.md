@@ -15,7 +15,7 @@ Lanjut sampai TP2: **0** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (5)
+## Sedang dipantau (10)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -24,6 +24,11 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 10.24 | MLN | BUY | 1.67 | 1.5825 | 1.9375 | 2.2275 | berjalan |
 | 27/12, 10.24 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 27/12, 10.24 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
+| 27/12, 10.31 | SUPER | BUY | 0.1 | 0.099157 | 0.11742 | 0.13465 | berjalan |
+| 27/12, 10.31 | ZKC | BUY | 0.01832 | 0.018056 | 0.020774 | 0.023186 | berjalan |
+| 27/12, 10.31 | MON | BUY | 0.008892 | 0.0087982 | 0.0095507 | 0.010256 | berjalan |
+| 27/12, 10.31 | 0G | BUY | 0.0702 | 0.069229 | 0.073209 | 0.076503 | berjalan |
+| 27/12, 10.31 | QKC | BUY | 0.001735 | 0.0016789 | 0.0018264 | 0.0019513 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
