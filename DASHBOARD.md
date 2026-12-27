@@ -1,14 +1,14 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 18.2%
-`████░░░░░░░░░░░░░░░░`
+## Keberhasilan: 16.7%
+`███░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 11 | 2 | 9 | 18.2% | +0.42% |
+| Semua | 12 | 2 | 10 | 16.7% | +0.28% |
 | BUY | 9 | 1 | 8 | 11.1% | -0.33% |
-| SELL | 2 | 1 | 1 | 50.0% | +3.79% |
-| Searah trend H4 | 10 | 1 | 9 | 10.0% | -0.39% |
+| SELL | 3 | 1 | 2 | 33.3% | +2.12% |
+| Searah trend H4 | 11 | 1 | 10 | 9.1% | -0.47% |
 | Melawan trend H4 | 1 | 1 | 0 | 100.0% | +8.55% |
 
 Lanjut sampai TP2: **0** sinyal.
@@ -44,16 +44,17 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 15.16 | QKC | BUY | 0.001719 | 0.0016964 | 0.0018297 | 0.0019545 | berjalan |
 | 27/12, 15.31 | ZKC | BUY | 0.0185 | 0.018362 | 0.020828 | 0.02324 | berjalan |
 | 27/12, 15.31 | ETH | BUY | 1586.6 | 1579.7 | 1689.8 | 1797.8 | berjalan |
-| 27/12, 16.01 | EDEN | SELL | 0.05102 | 0.051644 | 0.044764 | 0.03821 | berjalan |
 | 27/12, 16.15 | CRV | BUY | 0.1382 | 0.13763 | 0.1465 | 0.15497 | berjalan |
 | 27/12, 16.16 | AXL | SELL | 0.0255 | 0.025813 | 0.022358 | 0.019007 | berjalan |
 | 27/12, 16.16 | AT | BUY | 0.0538 | 0.051532 | 0.06099 | 0.0688 | berjalan |
 | 27/12, 16.31 | ACE | BUY | 0.0608 | 0.060504 | 0.062546 | 0.064392 | berjalan |
+| 27/12, 16.46 | RAY | BUY | 1.337 | 1.3253 | 1.3968 | 1.4587 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 27/12, 16.01 | EDEN | SELL | SL |
 | 27/12, 10.31 | SUPER | BUY | SL |
 | 27/12, 12.16 | NEXO | BUY | SL |
 | 27/12, 12.01 | WIN | BUY | SL |
