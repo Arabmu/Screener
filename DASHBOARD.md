@@ -15,7 +15,7 @@ Lanjut sampai TP2: **0** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (47)
+## Sedang dipantau (49)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -66,6 +66,8 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 21.01 | ACE | BUY | 0.0608 | 0.060561 | 0.062557 | 0.064402 | berjalan |
 | 27/12, 21.01 | GPS | SELL | 0.00706 | 0.0071279 | 0.0069065 | 0.0067311 | berjalan |
 | 27/12, 21.16 | POL | SELL | 0.05694 | 0.057113 | 0.053916 | 0.050843 | berjalan |
+| 27/12, 21.31 | ONE | SELL | 0.000887 | 0.00089171 | 0.0008216 | 0.00075435 | berjalan |
+| 27/12, 21.31 | AXL | SELL | 0.0255 | 0.025761 | 0.022272 | 0.018921 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
