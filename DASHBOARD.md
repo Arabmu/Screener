@@ -15,7 +15,7 @@ Lanjut sampai TP2: **0** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (39)
+## Sedang dipantau (42)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -58,6 +58,9 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 21.46 | HMSTR | BUY | 0.0001001 | 0.000098736 | 0.00010612 | 0.00011244 | berjalan |
 | 27/12, 21.46 | ENJ | BUY | 0.01522 | 0.01507 | 0.01576 | 0.016319 | berjalan |
 | 27/12, 21.46 | SAHARA | SELL | 0.00479 | 0.0052529 | 0.0044312 | 0.0038241 | berjalan |
+| 27/12, 22.01 | MET | BUY | 0.1593 | 0.15688 | 0.17394 | 0.18905 | berjalan |
+| 27/12, 22.01 | XPL | BUY | 0.02404 | 0.023557 | 0.025816 | 0.02764 | berjalan |
+| 27/12, 22.01 | AAVE | BUY | 94.92 | 93.419 | 98.456 | 102.24 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
