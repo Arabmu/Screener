@@ -15,7 +15,7 @@ Lanjut sampai TP2: **0** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (29)
+## Sedang dipantau (30)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -48,6 +48,7 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 16.15 | CRV | BUY | 0.1382 | 0.13763 | 0.1465 | 0.15497 | berjalan |
 | 27/12, 16.16 | AXL | SELL | 0.0255 | 0.025813 | 0.022358 | 0.019007 | berjalan |
 | 27/12, 16.16 | AT | BUY | 0.0538 | 0.051532 | 0.06099 | 0.0688 | berjalan |
+| 27/12, 16.31 | ACE | BUY | 0.0608 | 0.060504 | 0.062546 | 0.064392 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
