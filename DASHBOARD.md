@@ -1,14 +1,14 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 10.6%
+## Keberhasilan: 10.0%
 `██░░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 47 | 5 | 42 | 10.6% | -0.20% |
-| BUY | 31 | 3 | 28 | 9.7% | -0.38% |
+| Semua | 50 | 5 | 45 | 10.0% | -0.21% |
+| BUY | 34 | 3 | 31 | 8.8% | -0.38% |
 | SELL | 16 | 2 | 14 | 12.5% | +0.15% |
-| Searah trend H4 | 43 | 3 | 40 | 7.0% | -0.53% |
+| Searah trend H4 | 46 | 3 | 43 | 6.5% | -0.53% |
 | Melawan trend H4 | 4 | 2 | 2 | 50.0% | +3.39% |
 
 Lanjut sampai TP2: **0** sinyal.
@@ -69,25 +69,28 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 22.46 | LUNA | SELL | 0.02779 | 0.027935 | 0.027458 | 0.027072 | berjalan |
 | 27/12, 23.16 | RAD | BUY | 0.127 | 0.12529 | 0.13463 | 0.14313 | berjalan |
 | 27/12, 23.31 | OG | SELL | 1.544 | 1.5548 | 1.3921 | 1.2337 | berjalan |
-| 27/12, 23.46 | NXPC | BUY | 0.1035 | 0.10314 | 0.10663 | 0.10982 | berjalan |
 | 28/12, 00.16 | BB | SELL | 0.00346 | 0.0034936 | 0.0023111 | 0.0011611 | berjalan |
 | 28/12, 00.16 | LUNC | SELL | 0.00003592 | 0.000036024 | 0.000034791 | 0.000033656 | berjalan |
 | 28/12, 00.31 | GENIUS | SELL | 0.207 | 0.21182 | 0.18015 | 0.15372 | berjalan |
-| 28/12, 01.46 | GALA | BUY | 0.000859 | 0.00085704 | 0.0010117 | 0.0011636 | berjalan |
 | 28/12, 01.46 | TWT | BUY | 0.2502 | 0.24829 | 0.25616 | 0.26348 | berjalan |
 | 28/12, 02.01 | XAI | BUY | 0.00451 | 0.0044621 | 0.0047239 | 0.0049657 | berjalan |
 | 28/12, 02.01 | ACE | BUY | 0.061 | 0.060264 | 0.062568 | 0.064413 | berjalan |
-| 28/12, 02.16 | NEXO | BUY | 0.516 | 0.51264 | 0.5476 | 0.58014 | berjalan |
 | 28/12, 02.31 | KORUB | BUY | 6.55 | 6.5104 | 7.382 | 8.2087 | berjalan |
 | 28/12, 02.31 | KAT | SELL | 0.00238 | 0.0023855 | 0.0022762 | 0.0021712 | berjalan |
 | 28/12, 02.31 | ZK | SELL | 0.0062 | 0.0062571 | 0.0053143 | 0.0043931 | berjalan |
 | 28/12, 02.31 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 28/12, 02.31 | MLN | BUY | 1.67 | 1.5825 | 1.9375 | 2.2275 | berjalan |
+| 28/12, 02.46 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
+| 28/12, 02.46 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
+| 28/12, 02.46 | MITO | SELL | 0.00332 | 0.0035343 | 0.0031549 | 0.0029647 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 28/12, 02.16 | NEXO | BUY | SL |
+| 28/12, 01.46 | GALA | BUY | SL |
+| 27/12, 23.46 | NXPC | BUY | SL |
 | 27/12, 23.31 | REQ | SELL | SL |
 | 27/12, 23.16 | METIS | SELL | SL |
 | 27/12, 21.16 | POL | SELL | SL |
@@ -115,6 +118,3 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 10.46 | MET | BUY | SL |
 | 27/12, 20.31 | EIGEN | SELL | SL |
 | 27/12, 10.46 | SAHARA | SELL | TP1 lalu SL |
-| 27/12, 19.16 | SHIB | SELL | SL |
-| 27/12, 19.16 | ARK | SELL | SL |
-| 27/12, 19.31 | ALGO | SELL | SL |
