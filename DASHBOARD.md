@@ -15,7 +15,7 @@ Lanjut sampai TP2: **0** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (41)
+## Sedang dipantau (45)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -60,6 +60,10 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 20.01 | LUNC | SELL | 0.00003609 | 0.000036242 | 0.00003504 | 0.000033905 | berjalan |
 | 27/12, 20.01 | XLM | BUY | 0.1161 | 0.11545 | 0.1202 | 0.12476 | berjalan |
 | 27/12, 20.16 | XAI | BUY | 0.00454 | 0.0044025 | 0.0047032 | 0.004945 | berjalan |
+| 27/12, 20.31 | ZK | SELL | 0.00625 | 0.0062968 | 0.0053323 | 0.004411 | berjalan |
+| 27/12, 20.31 | SSV | SELL | 1.764 | 1.7745 | 1.6823 | 1.5943 | berjalan |
+| 27/12, 20.31 | CHR | SELL | 0.01179 | 0.011833 | 0.011559 | 0.011318 | berjalan |
+| 27/12, 20.31 | EIGEN | SELL | 0.0695 | 0.069918 | 0.067579 | 0.065379 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
