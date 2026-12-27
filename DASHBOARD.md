@@ -15,7 +15,7 @@ Lanjut sampai TP2: **0** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (21)
+## Sedang dipantau (22)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -40,6 +40,7 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 12.16 | ENJ | BUY | 0.01521 | 0.015137 | 0.015718 | 0.016276 | berjalan |
 | 27/12, 12.16 | IOTA | BUY | 0.0244 | 0.024257 | 0.025243 | 0.026178 | berjalan |
 | 27/12, 12.16 | NEXO | BUY | 0.517 | 0.51179 | 0.54594 | 0.57848 | berjalan |
+| 27/12, 12.46 | PORTAL | BUY | 0.01493 | 0.014746 | 0.016344 | 0.017762 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
