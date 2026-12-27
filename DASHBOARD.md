@@ -1,14 +1,14 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 10.5%
+## Keberhasilan: 10.0%
 `██░░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 38 | 4 | 34 | 10.5% | -0.23% |
-| BUY | 29 | 3 | 26 | 10.3% | -0.34% |
-| SELL | 9 | 1 | 8 | 11.1% | +0.10% |
-| Searah trend H4 | 35 | 3 | 32 | 8.6% | -0.43% |
+| Semua | 40 | 4 | 36 | 10.0% | -0.29% |
+| BUY | 30 | 3 | 27 | 10.0% | -0.37% |
+| SELL | 10 | 1 | 9 | 10.0% | -0.04% |
+| Searah trend H4 | 37 | 3 | 34 | 8.1% | -0.48% |
 | Melawan trend H4 | 3 | 1 | 2 | 33.3% | +2.03% |
 
 Lanjut sampai TP2: **0** sinyal.
@@ -34,7 +34,6 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 14.31 | MLN | BUY | 1.67 | 1.5825 | 1.9375 | 2.2275 | berjalan |
 | 27/12, 14.31 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 27/12, 14.31 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
-| 27/12, 15.16 | QKC | BUY | 0.001719 | 0.0016964 | 0.0018297 | 0.0019545 | berjalan |
 | 27/12, 16.16 | AXL | SELL | 0.0255 | 0.025813 | 0.022358 | 0.019007 | berjalan |
 | 27/12, 16.46 | RAY | BUY | 1.337 | 1.3253 | 1.3968 | 1.4587 | berjalan |
 | 27/12, 17.01 | CHR | BUY | 0.01158 | 0.011559 | 0.012101 | 0.01261 | sudah TP1 |
@@ -75,12 +74,15 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 23.31 | REQ | SELL | 0.0327 | 0.033121 | 0.030904 | 0.028879 | berjalan |
 | 27/12, 23.46 | NXPC | BUY | 0.1035 | 0.10314 | 0.10663 | 0.10982 | berjalan |
 | 27/12, 23.46 | RAY | BUY | 1.3416 | 1.3313 | 1.4032 | 1.4663 | berjalan |
-| 28/12, 00.01 | 牛来 | SELL | 0.03701 | 0.03751 | 0.034834 | 0.032751 | berjalan |
+| 28/12, 00.16 | BB | SELL | 0.00346 | 0.0034936 | 0.0023111 | 0.0011611 | berjalan |
+| 28/12, 00.16 | LUNC | SELL | 0.00003592 | 0.000036024 | 0.000034791 | 0.000033656 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 28/12, 00.01 | 牛来 | SELL | SL |
+| 27/12, 15.16 | QKC | BUY | SL |
 | 27/12, 22.46 | QKC | BUY | SL |
 | 27/12, 20.31 | CHR | SELL | SL |
 | 27/12, 21.01 | ACE | BUY | SL |
@@ -109,5 +111,3 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 16.01 | EDEN | SELL | SL |
 | 27/12, 10.31 | SUPER | BUY | SL |
 | 27/12, 12.16 | NEXO | BUY | SL |
-| 27/12, 12.01 | WIN | BUY | SL |
-| 27/12, 14.31 | 0G | BUY | SL |
