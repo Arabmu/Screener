@@ -15,7 +15,7 @@ Lanjut sampai TP2: **0** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (26)
+## Sedang dipantau (29)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -45,6 +45,9 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 15.31 | ZKC | BUY | 0.0185 | 0.018362 | 0.020828 | 0.02324 | berjalan |
 | 27/12, 15.31 | ETH | BUY | 1586.6 | 1579.7 | 1689.8 | 1797.8 | berjalan |
 | 27/12, 16.01 | EDEN | SELL | 0.05102 | 0.051644 | 0.044764 | 0.03821 | berjalan |
+| 27/12, 16.15 | CRV | BUY | 0.1382 | 0.13763 | 0.1465 | 0.15497 | berjalan |
+| 27/12, 16.16 | AXL | SELL | 0.0255 | 0.025813 | 0.022358 | 0.019007 | berjalan |
+| 27/12, 16.16 | AT | BUY | 0.0538 | 0.051532 | 0.06099 | 0.0688 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
