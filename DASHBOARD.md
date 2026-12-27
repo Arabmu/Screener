@@ -15,7 +15,7 @@ Lanjut sampai TP2: **0** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (46)
+## Sedang dipantau (51)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -65,6 +65,11 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 22.31 | CFX | BUY | 0.02963 | 0.029346 | 0.030171 | 0.030887 | berjalan |
 | 27/12, 22.31 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 27/12, 22.31 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
+| 27/12, 22.46 | QKC | BUY | 0.001711 | 0.0017 | 0.0018348 | 0.0019596 | berjalan |
+| 27/12, 22.46 | COINB | BUY | 99.88 | 99.261 | 104.18 | 108.78 | berjalan |
+| 27/12, 22.46 | ETH | BUY | 1596.1 | 1581.3 | 1697.7 | 1805.6 | berjalan |
+| 27/12, 22.46 | BCH | BUY | 186.8 | 185.14 | 193.83 | 201.35 | berjalan |
+| 27/12, 22.46 | LUNA | SELL | 0.02779 | 0.027935 | 0.027458 | 0.027072 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
