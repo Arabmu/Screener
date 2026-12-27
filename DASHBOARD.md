@@ -15,7 +15,7 @@ Lanjut sampai TP2: **0** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (45)
+## Sedang dipantau (46)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -64,6 +64,7 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 20.31 | SSV | SELL | 1.764 | 1.7745 | 1.6823 | 1.5943 | berjalan |
 | 27/12, 20.31 | CHR | SELL | 0.01179 | 0.011833 | 0.011559 | 0.011318 | berjalan |
 | 27/12, 20.31 | EIGEN | SELL | 0.0695 | 0.069918 | 0.067579 | 0.065379 | berjalan |
+| 27/12, 20.46 | IOTA | BUY | 0.0244 | 0.024372 | 0.025331 | 0.026266 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
