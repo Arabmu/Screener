@@ -1,14 +1,14 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 11.4%
+## Keberhasilan: 11.1%
 `██░░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 44 | 5 | 39 | 11.4% | -0.14% |
+| Semua | 45 | 5 | 40 | 11.1% | -0.14% |
 | BUY | 31 | 3 | 28 | 9.7% | -0.38% |
-| SELL | 13 | 2 | 11 | 15.4% | +0.44% |
-| Searah trend H4 | 40 | 3 | 37 | 7.5% | -0.49% |
+| SELL | 14 | 2 | 12 | 14.3% | +0.39% |
+| Searah trend H4 | 41 | 3 | 38 | 7.3% | -0.49% |
 | Melawan trend H4 | 4 | 2 | 2 | 50.0% | +3.39% |
 
 Lanjut sampai TP2: **0** sinyal.
@@ -48,7 +48,6 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 20.31 | ZK | SELL | 0.00625 | 0.0062968 | 0.0053323 | 0.004411 | berjalan |
 | 27/12, 20.31 | SSV | SELL | 1.764 | 1.7745 | 1.6823 | 1.5943 | berjalan |
 | 27/12, 21.01 | GPS | SELL | 0.00706 | 0.0071279 | 0.0069065 | 0.0067311 | berjalan |
-| 27/12, 21.16 | POL | SELL | 0.05694 | 0.057113 | 0.053916 | 0.050843 | berjalan |
 | 27/12, 21.31 | ONE | SELL | 0.000887 | 0.00089171 | 0.0008216 | 0.00075435 | berjalan |
 | 27/12, 21.31 | AXL | SELL | 0.0255 | 0.025761 | 0.022272 | 0.018921 | berjalan |
 | 27/12, 21.46 | NEXO | BUY | 0.515 | 0.51057 | 0.54706 | 0.5796 | berjalan |
@@ -80,11 +79,13 @@ Lanjut sampai TP2: **0** sinyal.
 | 28/12, 01.46 | TWT | BUY | 0.2502 | 0.24829 | 0.25616 | 0.26348 | berjalan |
 | 28/12, 02.01 | XAI | BUY | 0.00451 | 0.0044621 | 0.0047239 | 0.0049657 | berjalan |
 | 28/12, 02.01 | ACE | BUY | 0.061 | 0.060264 | 0.062568 | 0.064413 | berjalan |
+| 28/12, 02.16 | NEXO | BUY | 0.516 | 0.51264 | 0.5476 | 0.58014 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 27/12, 21.16 | POL | SELL | SL |
 | 28/12, 01.31 | BABY | SELL | SL |
 | 28/12, 01.16 | POL | SELL | SL |
 | 27/12, 23.46 | RAY | BUY | SL |
@@ -114,4 +115,3 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 19.31 | ALGO | SELL | SL |
 | 27/12, 16.15 | CRV | BUY | SL |
 | 27/12, 18.16 | XAI | SELL | SL |
-| 27/12, 10.31 | 0G | BUY | SL |
