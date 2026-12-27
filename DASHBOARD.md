@@ -15,7 +15,7 @@ Lanjut sampai TP2: **0** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (33)
+## Sedang dipantau (34)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -52,6 +52,7 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 17.01 | CHR | BUY | 0.01158 | 0.011559 | 0.012101 | 0.01261 | berjalan |
 | 27/12, 17.16 | NEXO | BUY | 0.516 | 0.51129 | 0.54653 | 0.57907 | berjalan |
 | 27/12, 17.16 | DASH | BUY | 30.18 | 29.945 | 31.197 | 32.332 | berjalan |
+| 27/12, 18.16 | XAI | SELL | 0.00481 | 0.0049111 | 0.0046254 | 0.0044542 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
