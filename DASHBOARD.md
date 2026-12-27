@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 28.6%
-`██████░░░░░░░░░░░░░░`
+## Keberhasilan: 25.0%
+`█████░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 7 | 2 | 5 | 28.6% | +1.16% |
-| BUY | 5 | 1 | 4 | 20.0% | +0.11% |
+| Semua | 8 | 2 | 6 | 25.0% | +0.96% |
+| BUY | 6 | 1 | 5 | 16.7% | +0.01% |
 | SELL | 2 | 1 | 1 | 50.0% | +3.79% |
-| Searah trend H4 | 6 | 1 | 5 | 16.7% | -0.07% |
+| Searah trend H4 | 7 | 1 | 6 | 14.3% | -0.13% |
 | Melawan trend H4 | 1 | 1 | 0 | 100.0% | +8.55% |
 
 Lanjut sampai TP2: **0** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (25)
+## Sedang dipantau (24)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -39,7 +39,6 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 12.16 | NEXO | BUY | 0.517 | 0.51179 | 0.54594 | 0.57848 | berjalan |
 | 27/12, 12.46 | PORTAL | BUY | 0.01493 | 0.014746 | 0.016344 | 0.017762 | berjalan |
 | 27/12, 14.16 | OSMO | BUY | 0.0225 | 0.022082 | 0.023159 | 0.024017 | berjalan |
-| 27/12, 14.31 | 0G | BUY | 0.0701 | 0.069776 | 0.073387 | 0.07668 | berjalan |
 | 27/12, 14.31 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 27/12, 14.31 | MLN | BUY | 1.67 | 1.5825 | 1.9375 | 2.2275 | berjalan |
 | 27/12, 14.31 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
@@ -49,6 +48,7 @@ Lanjut sampai TP2: **0** sinyal.
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 27/12, 14.31 | 0G | BUY | SL |
 | 27/12, 12.16 | IOTA | BUY | SL |
 | 27/12, 12.16 | ENJ | BUY | SL |
 | 27/12, 12.01 | ACE | BUY | SL |
