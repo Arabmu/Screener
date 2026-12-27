@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 20.0%
+## Keberhasilan: 18.2%
 `████░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 10 | 2 | 8 | 20.0% | +0.55% |
-| BUY | 8 | 1 | 7 | 12.5% | -0.26% |
+| Semua | 11 | 2 | 9 | 18.2% | +0.42% |
+| BUY | 9 | 1 | 8 | 11.1% | -0.33% |
 | SELL | 2 | 1 | 1 | 50.0% | +3.79% |
-| Searah trend H4 | 9 | 1 | 8 | 11.1% | -0.34% |
+| Searah trend H4 | 10 | 1 | 9 | 10.0% | -0.39% |
 | Melawan trend H4 | 1 | 1 | 0 | 100.0% | +8.55% |
 
 Lanjut sampai TP2: **0** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (26)
+## Sedang dipantau (25)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -23,7 +23,6 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 10.24 | MLN | BUY | 1.67 | 1.5825 | 1.9375 | 2.2275 | berjalan |
 | 27/12, 10.24 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 27/12, 10.24 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
-| 27/12, 10.31 | SUPER | BUY | 0.1 | 0.099157 | 0.11742 | 0.13465 | berjalan |
 | 27/12, 10.31 | ZKC | BUY | 0.01832 | 0.018056 | 0.020774 | 0.023186 | berjalan |
 | 27/12, 10.31 | 0G | BUY | 0.0702 | 0.069229 | 0.073209 | 0.076503 | berjalan |
 | 27/12, 10.31 | QKC | BUY | 0.001735 | 0.0016789 | 0.0018264 | 0.0019513 | berjalan |
@@ -50,6 +49,7 @@ Lanjut sampai TP2: **0** sinyal.
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 27/12, 10.31 | SUPER | BUY | SL |
 | 27/12, 12.16 | NEXO | BUY | SL |
 | 27/12, 12.01 | WIN | BUY | SL |
 | 27/12, 14.31 | 0G | BUY | SL |
