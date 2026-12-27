@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 8.6%
+## Keberhasilan: 8.3%
 `██░░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 35 | 3 | 32 | 8.6% | -0.35% |
+| Semua | 36 | 3 | 33 | 8.3% | -0.35% |
 | BUY | 27 | 2 | 25 | 7.4% | -0.50% |
-| SELL | 8 | 1 | 7 | 12.5% | +0.16% |
+| SELL | 9 | 1 | 8 | 11.1% | +0.10% |
 | Searah trend H4 | 33 | 2 | 31 | 6.1% | -0.57% |
-| Melawan trend H4 | 2 | 1 | 1 | 50.0% | +3.22% |
+| Melawan trend H4 | 3 | 1 | 2 | 33.3% | +2.03% |
 
 Lanjut sampai TP2: **0** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (42)
+## Sedang dipantau (41)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -48,7 +48,6 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 20.16 | XAI | BUY | 0.00454 | 0.0044025 | 0.0047032 | 0.004945 | berjalan |
 | 27/12, 20.31 | ZK | SELL | 0.00625 | 0.0062968 | 0.0053323 | 0.004411 | berjalan |
 | 27/12, 20.31 | SSV | SELL | 1.764 | 1.7745 | 1.6823 | 1.5943 | berjalan |
-| 27/12, 20.31 | CHR | SELL | 0.01179 | 0.011833 | 0.011559 | 0.011318 | berjalan |
 | 27/12, 21.01 | GPS | SELL | 0.00706 | 0.0071279 | 0.0069065 | 0.0067311 | berjalan |
 | 27/12, 21.16 | POL | SELL | 0.05694 | 0.057113 | 0.053916 | 0.050843 | berjalan |
 | 27/12, 21.31 | ONE | SELL | 0.000887 | 0.00089171 | 0.0008216 | 0.00075435 | berjalan |
@@ -66,6 +65,7 @@ Lanjut sampai TP2: **0** sinyal.
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 27/12, 20.31 | CHR | SELL | SL |
 | 27/12, 21.01 | ACE | BUY | SL |
 | 27/12, 20.46 | IOTA | BUY | SL |
 | 27/12, 20.01 | XLM | BUY | SL |
@@ -95,4 +95,3 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 12.01 | WIN | BUY | SL |
 | 27/12, 14.31 | 0G | BUY | SL |
 | 27/12, 12.16 | IOTA | BUY | SL |
-| 27/12, 12.16 | ENJ | BUY | SL |
