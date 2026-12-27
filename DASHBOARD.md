@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 9.4%
+## Keberhasilan: 11.1%
 `██░░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 53 | 5 | 48 | 9.4% | -0.24% |
-| BUY | 35 | 3 | 32 | 8.6% | -0.40% |
+| Semua | 54 | 6 | 48 | 11.1% | -0.17% |
+| BUY | 36 | 4 | 32 | 11.1% | -0.29% |
 | SELL | 18 | 2 | 16 | 11.1% | +0.06% |
-| Searah trend H4 | 49 | 3 | 46 | 6.1% | -0.54% |
+| Searah trend H4 | 50 | 4 | 46 | 8.0% | -0.46% |
 | Melawan trend H4 | 4 | 2 | 2 | 50.0% | +3.39% |
 
 Lanjut sampai TP2: **0** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (65)
+## Sedang dipantau (66)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -51,7 +51,7 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 21.46 | NEXO | BUY | 0.515 | 0.51057 | 0.54706 | 0.5796 | berjalan |
 | 27/12, 21.46 | NEO | BUY | 1.387 | 1.3739 | 1.4529 | 1.5273 | berjalan |
 | 27/12, 21.46 | HMSTR | BUY | 0.0001001 | 0.000098736 | 0.00010612 | 0.00011244 | berjalan |
-| 27/12, 21.46 | ENJ | BUY | 0.01522 | 0.01507 | 0.01576 | 0.016319 | berjalan |
+| 27/12, 21.46 | ENJ | BUY | 0.01522 | 0.01507 | 0.01576 | 0.016319 | sudah TP1 |
 | 27/12, 21.46 | SAHARA | SELL | 0.00479 | 0.0052529 | 0.0044312 | 0.0038241 | sudah TP1 |
 | 27/12, 22.01 | MET | BUY | 0.1593 | 0.15688 | 0.17394 | 0.18905 | berjalan |
 | 27/12, 22.01 | XPL | BUY | 0.02404 | 0.023557 | 0.025816 | 0.02764 | berjalan |
@@ -84,6 +84,7 @@ Lanjut sampai TP2: **0** sinyal.
 | 28/12, 03.31 | XPL | BUY | 0.02414 | 0.023977 | 0.025908 | 0.027733 | berjalan |
 | 28/12, 03.31 | QKC | BUY | 0.001724 | 0.0017078 | 0.001838 | 0.0019629 | berjalan |
 | 28/12, 03.46 | ZAMA | SELL | 0.02987 | 0.030033 | 0.02554 | 0.02124 | berjalan |
+| 28/12, 04.01 | ONE | SELL | 0.000884 | 0.00088954 | 0.00081821 | 0.00075096 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
