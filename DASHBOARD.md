@@ -15,7 +15,7 @@ Lanjut sampai TP2: **0** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (40)
+## Sedang dipantau (42)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -59,6 +59,8 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 19.16 | REQ | SELL | 0.0327 | 0.033664 | 0.03093 | 0.028905 | berjalan |
 | 27/12, 19.46 | KERNEL | BUY | 0.0456 | 0.04545 | 0.050141 | 0.054685 | berjalan |
 | 27/12, 19.46 | SFP | BUY | 0.1564 | 0.15494 | 0.17002 | 0.18441 | berjalan |
+| 27/12, 20.01 | LUNC | SELL | 0.00003609 | 0.000036242 | 0.00003504 | 0.000033905 | berjalan |
+| 27/12, 20.01 | XLM | BUY | 0.1161 | 0.11545 | 0.1202 | 0.12476 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
