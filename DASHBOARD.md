@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 18.8%
+## Keberhasilan: 17.6%
 `████░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 16 | 3 | 13 | 18.8% | +0.15% |
+| Semua | 17 | 3 | 14 | 17.6% | +0.07% |
 | BUY | 12 | 2 | 10 | 16.7% | -0.15% |
-| SELL | 4 | 1 | 3 | 25.0% | +1.06% |
-| Searah trend H4 | 14 | 2 | 12 | 14.3% | -0.29% |
+| SELL | 5 | 1 | 4 | 20.0% | +0.61% |
+| Searah trend H4 | 15 | 2 | 13 | 13.3% | -0.35% |
 | Melawan trend H4 | 2 | 1 | 1 | 50.0% | +3.22% |
 
 Lanjut sampai TP2: **0** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (39)
+## Sedang dipantau (40)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -57,12 +57,14 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 19.16 | ARK | SELL | 0.1256 | 0.12598 | 0.10283 | 0.079947 | berjalan |
 | 27/12, 19.16 | SHIB | SELL | 0.00000317 | 0.0000031971 | 0.0000031138 | 0.0000030507 | berjalan |
 | 27/12, 19.16 | REQ | SELL | 0.0327 | 0.033664 | 0.03093 | 0.028905 | berjalan |
-| 27/12, 19.31 | ALGO | SELL | 0.1092 | 0.11051 | 0.099176 | 0.088821 | berjalan |
+| 27/12, 19.46 | KERNEL | BUY | 0.0456 | 0.04545 | 0.050141 | 0.054685 | berjalan |
+| 27/12, 19.46 | SFP | BUY | 0.1564 | 0.15494 | 0.17002 | 0.18441 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 27/12, 19.31 | ALGO | SELL | SL |
 | 27/12, 16.15 | CRV | BUY | SL |
 | 27/12, 18.16 | XAI | SELL | SL |
 | 27/12, 10.31 | 0G | BUY | SL |
