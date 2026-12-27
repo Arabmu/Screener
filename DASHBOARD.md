@@ -1,14 +1,14 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 11.9%
+## Keberhasilan: 11.4%
 `██░░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 42 | 5 | 37 | 11.9% | -0.11% |
+| Semua | 44 | 5 | 39 | 11.4% | -0.14% |
 | BUY | 31 | 3 | 28 | 9.7% | -0.38% |
-| SELL | 11 | 2 | 9 | 18.2% | +0.64% |
-| Searah trend H4 | 38 | 3 | 35 | 7.9% | -0.48% |
+| SELL | 13 | 2 | 11 | 15.4% | +0.44% |
+| Searah trend H4 | 40 | 3 | 37 | 7.5% | -0.49% |
 | Melawan trend H4 | 4 | 2 | 2 | 50.0% | +3.39% |
 
 Lanjut sampai TP2: **0** sinyal.
@@ -76,15 +76,17 @@ Lanjut sampai TP2: **0** sinyal.
 | 28/12, 00.16 | BB | SELL | 0.00346 | 0.0034936 | 0.0023111 | 0.0011611 | berjalan |
 | 28/12, 00.16 | LUNC | SELL | 0.00003592 | 0.000036024 | 0.000034791 | 0.000033656 | berjalan |
 | 28/12, 00.31 | GENIUS | SELL | 0.207 | 0.21182 | 0.18015 | 0.15372 | berjalan |
-| 28/12, 01.16 | POL | SELL | 0.05677 | 0.057015 | 0.053837 | 0.050764 | berjalan |
-| 28/12, 01.31 | BABY | SELL | 0.00486 | 0.0049029 | 0.0036068 | 0.0023368 | berjalan |
 | 28/12, 01.46 | GALA | BUY | 0.000859 | 0.00085704 | 0.0010117 | 0.0011636 | berjalan |
 | 28/12, 01.46 | TWT | BUY | 0.2502 | 0.24829 | 0.25616 | 0.26348 | berjalan |
+| 28/12, 02.01 | XAI | BUY | 0.00451 | 0.0044621 | 0.0047239 | 0.0049657 | berjalan |
+| 28/12, 02.01 | ACE | BUY | 0.061 | 0.060264 | 0.062568 | 0.064413 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 28/12, 01.31 | BABY | SELL | SL |
+| 28/12, 01.16 | POL | SELL | SL |
 | 27/12, 23.46 | RAY | BUY | SL |
 | 28/12, 00.01 | 牛来 | SELL | SL |
 | 27/12, 15.16 | QKC | BUY | SL |
@@ -113,5 +115,3 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 16.15 | CRV | BUY | SL |
 | 27/12, 18.16 | XAI | SELL | SL |
 | 27/12, 10.31 | 0G | BUY | SL |
-| 27/12, 16.01 | EDEN | SELL | SL |
-| 27/12, 10.31 | SUPER | BUY | SL |
