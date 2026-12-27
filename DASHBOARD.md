@@ -5,22 +5,22 @@
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 1 | 1 | 0 | 100.0% | +8.55% |
-| BUY | 0 | 0 | 0 | - | - |
+| Semua | 2 | 2 | 0 | 100.0% | +6.04% |
+| BUY | 1 | 1 | 0 | 100.0% | +3.52% |
 | SELL | 1 | 1 | 0 | 100.0% | +8.55% |
-| Searah trend H4 | 0 | 0 | 0 | - | - |
+| Searah trend H4 | 1 | 1 | 0 | 100.0% | +3.52% |
 | Melawan trend H4 | 1 | 1 | 0 | 100.0% | +8.55% |
 
 Lanjut sampai TP2: **0** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (14)
+## Sedang dipantau (18)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
 | 27/12, 10.24 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
-| 27/12, 10.24 | F | BUY | 0.001974 | 0.0019525 | 0.0020435 | 0.0021266 | berjalan |
+| 27/12, 10.24 | F | BUY | 0.001974 | 0.0019525 | 0.0020435 | 0.0021266 | sudah TP1 |
 | 27/12, 10.24 | MLN | BUY | 1.67 | 1.5825 | 1.9375 | 2.2275 | berjalan |
 | 27/12, 10.24 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 27/12, 10.24 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
@@ -33,6 +33,10 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 10.46 | ETH | BUY | 1577.9 | 1573.1 | 1684.6 | 1792.6 | berjalan |
 | 27/12, 10.46 | SAHARA | SELL | 0.00483 | 0.0051244 | 0.004417 | 0.0038099 | sudah TP1 |
 | 27/12, 11.16 | AAVE | BUY | 94.35 | 93.78 | 97.9 | 101.68 | berjalan |
+| 27/12, 11.46 | CRV | BUY | 0.138 | 0.13691 | 0.14613 | 0.15461 | berjalan |
+| 27/12, 11.46 | PENDLE | BUY | 0.956 | 0.94514 | 1.014 | 1.0765 | berjalan |
+| 27/12, 11.46 | BCH | BUY | 185.3 | 183.83 | 192.78 | 200.3 | berjalan |
+| 27/12, 11.46 | RAY | BUY | 1.3326 | 1.3181 | 1.3898 | 1.4517 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
