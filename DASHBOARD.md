@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 10.0%
+## Keberhasilan: 9.8%
 `██░░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 50 | 5 | 45 | 10.0% | -0.21% |
+| Semua | 51 | 5 | 46 | 9.8% | -0.23% |
 | BUY | 34 | 3 | 31 | 8.8% | -0.38% |
-| SELL | 16 | 2 | 14 | 12.5% | +0.15% |
-| Searah trend H4 | 46 | 3 | 43 | 6.5% | -0.53% |
+| SELL | 17 | 2 | 15 | 11.8% | +0.09% |
+| Searah trend H4 | 47 | 3 | 44 | 6.4% | -0.53% |
 | Melawan trend H4 | 4 | 2 | 2 | 50.0% | +3.39% |
 
 Lanjut sampai TP2: **0** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (64)
+## Sedang dipantau (65)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -77,17 +77,19 @@ Lanjut sampai TP2: **0** sinyal.
 | 28/12, 02.01 | ACE | BUY | 0.061 | 0.060264 | 0.062568 | 0.064413 | berjalan |
 | 28/12, 02.31 | KORUB | BUY | 6.55 | 6.5104 | 7.382 | 8.2087 | berjalan |
 | 28/12, 02.31 | KAT | SELL | 0.00238 | 0.0023855 | 0.0022762 | 0.0021712 | berjalan |
-| 28/12, 02.31 | ZK | SELL | 0.0062 | 0.0062571 | 0.0053143 | 0.0043931 | berjalan |
 | 28/12, 02.31 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 28/12, 02.31 | MLN | BUY | 1.67 | 1.5825 | 1.9375 | 2.2275 | berjalan |
 | 28/12, 02.46 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 28/12, 02.46 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 28/12, 02.46 | MITO | SELL | 0.00332 | 0.0035343 | 0.0031549 | 0.0029647 | berjalan |
+| 28/12, 03.16 | METIS | SELL | 1.72 | 1.7358 | 1.5838 | 1.4373 | berjalan |
+| 28/12, 03.16 | FLOW | SELL | 0.01228 | 0.012338 | 0.011831 | 0.011363 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 28/12, 02.31 | ZK | SELL | SL |
 | 28/12, 02.16 | NEXO | BUY | SL |
 | 28/12, 01.46 | GALA | BUY | SL |
 | 27/12, 23.46 | NXPC | BUY | SL |
@@ -117,4 +119,3 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 10.46 | ETH | BUY | SL |
 | 27/12, 10.46 | MET | BUY | SL |
 | 27/12, 20.31 | EIGEN | SELL | SL |
-| 27/12, 10.46 | SAHARA | SELL | TP1 lalu SL |
