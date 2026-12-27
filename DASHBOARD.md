@@ -15,7 +15,7 @@ Lanjut sampai TP2: **0** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (55)
+## Sedang dipantau (57)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -74,6 +74,8 @@ Lanjut sampai TP2: **0** sinyal.
 | 27/12, 23.16 | METIS | SELL | 1.71 | 1.739 | 1.5849 | 1.4383 | berjalan |
 | 27/12, 23.31 | OG | SELL | 1.544 | 1.5548 | 1.3921 | 1.2337 | berjalan |
 | 27/12, 23.31 | REQ | SELL | 0.0327 | 0.033121 | 0.030904 | 0.028879 | berjalan |
+| 27/12, 23.46 | NXPC | BUY | 0.1035 | 0.10314 | 0.10663 | 0.10982 | berjalan |
+| 27/12, 23.46 | RAY | BUY | 1.3416 | 1.3313 | 1.4032 | 1.4663 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
