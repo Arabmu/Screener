@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 11.7%
+## Keberhasilan: 12.3%
 `██░░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 111 | 13 | 98 | 11.7% | -0.39% |
-| BUY | 84 | 5 | 79 | 6.0% | -0.69% |
-| SELL | 27 | 8 | 19 | 29.6% | +0.57% |
-| Searah trend H4 | 104 | 10 | 94 | 9.6% | -0.52% |
-| Melawan trend H4 | 7 | 3 | 4 | 42.9% | +1.60% |
+| Semua | 114 | 14 | 100 | 12.3% | -0.35% |
+| BUY | 86 | 5 | 81 | 5.8% | -0.70% |
+| SELL | 28 | 9 | 19 | 32.1% | +0.71% |
+| Searah trend H4 | 106 | 11 | 95 | 10.4% | -0.47% |
+| Melawan trend H4 | 8 | 3 | 5 | 37.5% | +1.28% |
 
 Lanjut sampai TP2: **1** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (66)
+## Sedang dipantau (69)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -58,7 +58,7 @@ Lanjut sampai TP2: **1** sinyal.
 | 28/12, 04.01 | ONE | SELL | 0.000884 | 0.00088954 | 0.00081821 | 0.00075096 | berjalan |
 | 28/12, 04.31 | TKO | SELL | 0.0297 | 0.030089 | 0.028428 | 0.027013 | sudah TP1 |
 | 28/12, 04.31 | BEAMX | SELL | 0.003455 | 0.0035398 | 0.0033491 | 0.0032068 | berjalan |
-| 28/12, 05.16 | REZ | SELL | 0.002346 | 0.0023728 | 0.0022382 | 0.0021199 | berjalan |
+| 28/12, 05.16 | REZ | SELL | 0.002346 | 0.0023728 | 0.0022382 | 0.0021199 | sudah TP1 |
 | 28/12, 05.31 | 牛来 | SELL | 0.03685 | 0.037034 | 0.034797 | 0.032714 | berjalan |
 | 28/12, 05.31 | NMR | SELL | 8.24 | 8.2789 | 7.8746 | 7.4923 | sudah TP1 |
 | 28/12, 06.31 | CKB | SELL | 0.00126 | 0.0012739 | 0.0011251 | 0.00098457 | berjalan |
@@ -68,7 +68,6 @@ Lanjut sampai TP2: **1** sinyal.
 | 28/12, 06.46 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 28/12, 06.46 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 28/12, 07.16 | INIT | SELL | 0.259 | 0.26445 | 0.23433 | 0.20703 | berjalan |
-| 28/12, 07.16 | LTC | BUY | 41.74 | 41.385 | 43.02 | 44.288 | berjalan |
 | 28/12, 07.46 | AR | BUY | 2.02 | 1.9943 | 2.2179 | 2.4246 | berjalan |
 | 28/12, 08.01 | CATI | BUY | 0.04425 | 0.04357 | 0.056581 | 0.069315 | berjalan |
 | 28/12, 09.01 | PORTAL | BUY | 0.01497 | 0.014774 | 0.01556 | 0.016235 | berjalan |
@@ -78,18 +77,24 @@ Lanjut sampai TP2: **1** sinyal.
 | 28/12, 10.46 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 28/12, 10.46 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 28/12, 11.16 | DCR | BUY | 7.46 | 7.3846 | 7.7956 | 8.1656 | berjalan |
-| 28/12, 11.16 | LUNA | BUY | 0.02698 | 0.026722 | 0.027274 | 0.027758 | berjalan |
 | 28/12, 11.46 | AR | BUY | 2.03 | 2.0025 | 2.2217 | 2.4283 | berjalan |
 | 28/12, 12.01 | SPK | SELL | 0.014748 | 0.014923 | 0.014351 | 0.01383 | berjalan |
 | 28/12, 13.01 | RSR | BUY | 0.000912 | 0.00089982 | 0.00096329 | 0.0010173 | berjalan |
 | 28/12, 13.01 | PLUME | BUY | 0.0083 | 0.0082283 | 0.0085396 | 0.0088301 | berjalan |
 | 28/12, 13.01 | ASTR | BUY | 0.003483 | 0.0034529 | 0.0035713 | 0.00367 | berjalan |
 | 28/12, 13.01 | GRAM | BUY | 0.708 | 0.69854 | 0.7158 | 0.73026 | berjalan |
+| 28/12, 15.01 | RESOLV | SELL | 0.00695 | 0.0070479 | 0.0046453 | 0.0022772 | berjalan |
+| 28/12, 15.01 | CFG | BUY | 0.0592 | 0.058471 | 0.066233 | 0.073372 | berjalan |
+| 28/12, 15.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
+| 28/12, 15.01 | INJ | BUY | 4.925 | 4.8954 | 5.0568 | 5.2046 | berjalan |
+| 28/12, 15.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 28/12, 11.16 | LUNA | BUY | SL |
+| 28/12, 07.16 | LTC | BUY | SL |
 | 28/12, 10.16 | BANK | SELL | SL |
 | 28/12, 09.46 | ZHIPUB | BUY | TP1 lalu SL |
 | 27/12, 22.01 | AAVE | BUY | SL |
@@ -118,5 +123,3 @@ Lanjut sampai TP2: **1** sinyal.
 | 28/12, 05.46 | BNB | BUY | SL |
 | 28/12, 05.01 | ORDI | BUY | SL |
 | 28/12, 02.01 | ACE | BUY | SL |
-| 27/12, 22.46 | ETH | BUY | SL |
-| 27/12, 22.31 | CFX | BUY | SL |
