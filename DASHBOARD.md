@@ -15,7 +15,7 @@ Lanjut sampai TP2: **4** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (74)
+## Sedang dipantau (76)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -93,6 +93,8 @@ Lanjut sampai TP2: **4** sinyal.
 | 29/12, 05.01 | SHAZB | SELL | 31.55 | 31.725 | 29.333 | 27.081 | berjalan |
 | 29/12, 05.01 | CATI | BUY | 0.04602 | 0.044813 | 0.058585 | 0.071541 | berjalan |
 | 29/12, 05.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
+| 29/12, 06.01 | ACH | BUY | 0.00241 | 0.0023079 | 0.0027315 | 0.0030553 | berjalan |
+| 29/12, 06.01 | BANK | SELL | 0.0186 | 0.0208 | 0.016326 | 0.013136 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
