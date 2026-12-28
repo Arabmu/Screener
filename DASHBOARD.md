@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 15.2%
+## Keberhasilan: 14.8%
 `███░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 132 | 20 | 112 | 15.2% | -0.20% |
-| BUY | 97 | 6 | 91 | 6.2% | -0.73% |
-| SELL | 35 | 14 | 21 | 40.0% | +1.27% |
-| Searah trend H4 | 118 | 16 | 102 | 13.6% | -0.27% |
-| Melawan trend H4 | 14 | 4 | 10 | 28.6% | +0.41% |
+| Semua | 135 | 20 | 115 | 14.8% | -0.22% |
+| BUY | 99 | 6 | 93 | 6.1% | -0.74% |
+| SELL | 36 | 14 | 22 | 38.9% | +1.22% |
+| Searah trend H4 | 120 | 16 | 104 | 13.3% | -0.28% |
+| Melawan trend H4 | 15 | 4 | 11 | 26.7% | +0.30% |
 
-Lanjut sampai TP2: **1** sinyal.
+Lanjut sampai TP2: **2** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (72)
+## Sedang dipantau (70)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -53,12 +53,10 @@ Lanjut sampai TP2: **1** sinyal.
 | 28/12, 02.46 | MITO | SELL | 0.00332 | 0.0035343 | 0.0031549 | 0.0029647 | berjalan |
 | 28/12, 03.16 | METIS | SELL | 1.72 | 1.7358 | 1.5838 | 1.4373 | berjalan |
 | 28/12, 03.46 | ZAMA | SELL | 0.02987 | 0.030033 | 0.02554 | 0.02124 | berjalan |
-| 28/12, 04.01 | ONE | SELL | 0.000884 | 0.00088954 | 0.00081821 | 0.00075096 | berjalan |
 | 28/12, 04.31 | TKO | SELL | 0.0297 | 0.030089 | 0.028428 | 0.027013 | sudah TP1 |
 | 28/12, 04.31 | BEAMX | SELL | 0.003455 | 0.0035398 | 0.0033491 | 0.0032068 | sudah TP1 |
 | 28/12, 05.16 | REZ | SELL | 0.002346 | 0.0023728 | 0.0022382 | 0.0021199 | sudah TP1 |
 | 28/12, 05.31 | 牛来 | SELL | 0.03685 | 0.037034 | 0.034797 | 0.032714 | sudah TP1 |
-| 28/12, 05.31 | NMR | SELL | 8.24 | 8.2789 | 7.8746 | 7.4923 | sudah TP1 |
 | 28/12, 06.31 | CKB | SELL | 0.00126 | 0.0012739 | 0.0011251 | 0.00098457 | berjalan |
 | 28/12, 06.46 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 28/12, 06.46 | MITO | SELL | 0.00331 | 0.003355 | 0.0031497 | 0.0029595 | berjalan |
@@ -74,7 +72,6 @@ Lanjut sampai TP2: **1** sinyal.
 | 28/12, 10.46 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 28/12, 11.16 | DCR | BUY | 7.46 | 7.3846 | 7.7956 | 8.1656 | berjalan |
 | 28/12, 12.01 | SPK | SELL | 0.014748 | 0.014923 | 0.014351 | 0.01383 | sudah TP1 |
-| 28/12, 13.01 | RSR | BUY | 0.000912 | 0.00089982 | 0.00096329 | 0.0010173 | berjalan |
 | 28/12, 15.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 28/12, 15.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 28/12, 16.01 | INIT | SELL | 0.25688 | 0.26114 | 0.23266 | 0.20537 | berjalan |
@@ -86,16 +83,21 @@ Lanjut sampai TP2: **1** sinyal.
 | 28/12, 17.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 28/12, 18.01 | MUBARAK | BUY | 0.02449 | 0.024171 | 0.025302 | 0.026333 | berjalan |
 | 28/12, 18.01 | TRB | BUY | 11.74 | 11.643 | 11.954 | 12.22 | berjalan |
-| 28/12, 19.01 | CFG | BUY | 0.0577 | 0.05726 | 0.063977 | 0.070362 | berjalan |
 | 28/12, 19.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 28/12, 19.01 | CKB | BUY | 0.001185 | 0.0011734 | 0.0012421 | 0.001302 | berjalan |
 | 28/12, 19.01 | ONDO | BUY | 0.1445 | 0.14258 | 0.14819 | 0.15319 | berjalan |
 | 28/12, 19.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
+| 28/12, 20.01 | CHIP | SELL | 0.02037 | 0.020637 | 0.017346 | 0.014295 | berjalan |
+| 28/12, 20.01 | RUNE | BUY | 0.487 | 0.47575 | 0.50578 | 0.52691 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 28/12, 19.01 | CFG | BUY | SL |
+| 28/12, 13.01 | RSR | BUY | SL |
+| 28/12, 05.31 | NMR | SELL | TP2 |
+| 28/12, 04.01 | ONE | SELL | SL |
 | 28/12, 16.01 | STRK | BUY | SL |
 | 28/12, 15.01 | RESOLV | SELL | SL |
 | 28/12, 13.01 | GRAM | BUY | TP1 lalu SL |
@@ -122,7 +124,3 @@ Lanjut sampai TP2: **1** sinyal.
 | 28/12, 08.31 | CFG | BUY | SL |
 | 27/12, 23.16 | RAD | BUY | SL |
 | 28/12, 09.01 | COINB | BUY | SL |
-| 28/12, 09.01 | GPS | BUY | SL |
-| 28/12, 08.01 | STRK | BUY | SL |
-| 28/12, 07.31 | RUNE | BUY | SL |
-| 27/12, 10.31 | QKC | BUY | SL |
