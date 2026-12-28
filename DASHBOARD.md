@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 14.6%
+## Keberhasilan: 14.4%
 `███░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 137 | 20 | 117 | 14.6% | -0.23% |
-| BUY | 100 | 6 | 94 | 6.0% | -0.75% |
+| Semua | 139 | 20 | 119 | 14.4% | -0.24% |
+| BUY | 102 | 6 | 96 | 5.9% | -0.76% |
 | SELL | 37 | 14 | 23 | 37.8% | +1.17% |
 | Searah trend H4 | 122 | 16 | 106 | 13.1% | -0.30% |
-| Melawan trend H4 | 15 | 4 | 11 | 26.7% | +0.30% |
+| Melawan trend H4 | 17 | 4 | 13 | 23.5% | +0.15% |
 
 Lanjut sampai TP2: **2** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (69)
+## Sedang dipantau (68)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -77,22 +77,23 @@ Lanjut sampai TP2: **2** sinyal.
 | 28/12, 16.01 | GTC | BUY | 0.09158 | 0.090691 | 0.095414 | 0.099878 | berjalan |
 | 28/12, 17.01 | RSR | BUY | 0.000904 | 0.00089764 | 0.0009593 | 0.001017 | berjalan |
 | 28/12, 17.01 | ZAMA | BUY | 0.02794 | 0.027659 | 0.02883 | 0.029907 | berjalan |
-| 28/12, 17.01 | LDO | BUY | 0.2103 | 0.2085 | 0.21568 | 0.22176 | berjalan |
 | 28/12, 17.01 | APT | BUY | 0.3232 | 0.31943 | 0.33155 | 0.34198 | berjalan |
 | 28/12, 17.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 28/12, 18.01 | MUBARAK | BUY | 0.02449 | 0.024171 | 0.025302 | 0.026333 | berjalan |
 | 28/12, 18.01 | TRB | BUY | 11.74 | 11.643 | 11.954 | 12.22 | berjalan |
 | 28/12, 19.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
-| 28/12, 19.01 | CKB | BUY | 0.001185 | 0.0011734 | 0.0012421 | 0.001302 | berjalan |
 | 28/12, 19.01 | ONDO | BUY | 0.1445 | 0.14258 | 0.14819 | 0.15319 | berjalan |
 | 28/12, 19.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 28/12, 20.01 | CHIP | SELL | 0.02037 | 0.020637 | 0.017346 | 0.014295 | berjalan |
 | 28/12, 21.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
+| 28/12, 22.01 | MMT | SELL | 0.1396 | 0.14254 | 0.1351 | 0.1295 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 28/12, 19.01 | CKB | BUY | SL |
+| 28/12, 17.01 | LDO | BUY | SL |
 | 28/12, 20.01 | RUNE | BUY | SL |
 | 27/12, 21.31 | ONE | SELL | SL |
 | 28/12, 19.01 | CFG | BUY | SL |
@@ -121,5 +122,3 @@ Lanjut sampai TP2: **2** sinyal.
 | 27/12, 22.01 | MET | BUY | SL |
 | 28/12, 10.16 | ORCA | BUY | SL |
 | 27/12, 11.46 | BCH | BUY | SL |
-| 28/12, 09.01 | DYM | BUY | SL |
-| 28/12, 08.31 | CFG | BUY | SL |
