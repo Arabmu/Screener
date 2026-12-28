@@ -15,7 +15,7 @@ Lanjut sampai TP2: **1** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (61)
+## Sedang dipantau (63)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -80,6 +80,8 @@ Lanjut sampai TP2: **1** sinyal.
 | 28/12, 09.46 | ZHIPUB | BUY | 56.3 | 54.71 | 57.385 | 58.91 | sudah TP1 |
 | 28/12, 10.16 | ORCA | BUY | 1.022 | 1.0094 | 1.101 | 1.1822 | berjalan |
 | 28/12, 10.16 | BANK | SELL | 0.0138 | 0.014204 | 0.013235 | 0.012689 | berjalan |
+| 28/12, 10.31 | EDEN | SELL | 0.04893 | 0.049717 | 0.037317 | 0.025396 | berjalan |
+| 28/12, 10.31 | CKB | SELL | 0.001252 | 0.0012644 | 0.001119 | 0.00097849 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
