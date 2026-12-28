@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 9.9%
+## Keberhasilan: 10.8%
 `██░░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 101 | 10 | 91 | 9.9% | -0.41% |
-| BUY | 77 | 4 | 73 | 5.2% | -0.66% |
+| Semua | 102 | 11 | 91 | 10.8% | -0.39% |
+| BUY | 78 | 5 | 73 | 6.4% | -0.63% |
 | SELL | 24 | 6 | 18 | 25.0% | +0.40% |
 | Searah trend H4 | 96 | 8 | 88 | 8.3% | -0.56% |
-| Melawan trend H4 | 5 | 2 | 3 | 40.0% | +2.44% |
+| Melawan trend H4 | 6 | 3 | 3 | 50.0% | +2.35% |
 
 Lanjut sampai TP2: **1** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (59)
+## Sedang dipantau (61)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -77,7 +77,9 @@ Lanjut sampai TP2: **1** sinyal.
 | 28/12, 08.31 | CFG | BUY | 0.0594 | 0.058357 | 0.065899 | 0.073038 | berjalan |
 | 28/12, 09.01 | DYM | BUY | 0.00872 | 0.0085393 | 0.01002 | 0.011379 | berjalan |
 | 28/12, 09.01 | PORTAL | BUY | 0.01497 | 0.014774 | 0.01556 | 0.016235 | berjalan |
-| 28/12, 09.46 | ZHIPUB | BUY | 56.3 | 54.71 | 57.385 | 58.91 | berjalan |
+| 28/12, 09.46 | ZHIPUB | BUY | 56.3 | 54.71 | 57.385 | 58.91 | sudah TP1 |
+| 28/12, 10.16 | ORCA | BUY | 1.022 | 1.0094 | 1.101 | 1.1822 | berjalan |
+| 28/12, 10.16 | BANK | SELL | 0.0138 | 0.014204 | 0.013235 | 0.012689 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
