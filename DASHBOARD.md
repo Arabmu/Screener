@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 10.6%
+## Keberhasilan: 10.5%
 `██░░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 104 | 11 | 93 | 10.6% | -0.42% |
-| BUY | 80 | 5 | 75 | 6.3% | -0.66% |
+| Semua | 105 | 11 | 94 | 10.5% | -0.42% |
+| BUY | 81 | 5 | 76 | 6.2% | -0.66% |
 | SELL | 24 | 6 | 18 | 25.0% | +0.40% |
-| Searah trend H4 | 98 | 8 | 90 | 8.2% | -0.59% |
+| Searah trend H4 | 99 | 8 | 91 | 8.1% | -0.59% |
 | Melawan trend H4 | 6 | 3 | 3 | 50.0% | +2.35% |
 
 Lanjut sampai TP2: **1** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (64)
+## Sedang dipantau (63)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -23,7 +23,6 @@ Lanjut sampai TP2: **1** sinyal.
 | 27/12, 10.24 | MLN | BUY | 1.67 | 1.5825 | 1.9375 | 2.2275 | berjalan |
 | 27/12, 10.24 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 27/12, 10.24 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
-| 27/12, 11.46 | BCH | BUY | 185.3 | 183.83 | 192.78 | 200.3 | berjalan |
 | 27/12, 14.16 | OSMO | BUY | 0.0225 | 0.022082 | 0.023159 | 0.024017 | sudah TP1 |
 | 27/12, 14.31 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 27/12, 14.31 | MLN | BUY | 1.67 | 1.5825 | 1.9375 | 2.2275 | berjalan |
@@ -88,6 +87,7 @@ Lanjut sampai TP2: **1** sinyal.
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 27/12, 11.46 | BCH | BUY | SL |
 | 28/12, 09.01 | DYM | BUY | SL |
 | 28/12, 08.31 | CFG | BUY | SL |
 | 27/12, 23.16 | RAD | BUY | SL |
@@ -117,4 +117,3 @@ Lanjut sampai TP2: **1** sinyal.
 | 27/12, 12.46 | PORTAL | BUY | SL |
 | 27/12, 11.46 | RAY | BUY | SL |
 | 27/12, 11.46 | PENDLE | BUY | SL |
-| 27/12, 10.31 | ZKC | BUY | SL |
