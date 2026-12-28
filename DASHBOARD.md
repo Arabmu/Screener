@@ -15,7 +15,7 @@ Lanjut sampai TP2: **1** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (66)
+## Sedang dipantau (70)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -85,6 +85,10 @@ Lanjut sampai TP2: **1** sinyal.
 | 28/12, 11.16 | LUNA | BUY | 0.02698 | 0.026722 | 0.027274 | 0.027758 | berjalan |
 | 28/12, 11.46 | AR | BUY | 2.03 | 2.0025 | 2.2217 | 2.4283 | berjalan |
 | 28/12, 12.01 | SPK | SELL | 0.014748 | 0.014923 | 0.014351 | 0.01383 | berjalan |
+| 28/12, 13.01 | RSR | BUY | 0.000912 | 0.00089982 | 0.00096329 | 0.0010173 | berjalan |
+| 28/12, 13.01 | PLUME | BUY | 0.0083 | 0.0082283 | 0.0085396 | 0.0088301 | berjalan |
+| 28/12, 13.01 | ASTR | BUY | 0.003483 | 0.0034529 | 0.0035713 | 0.00367 | berjalan |
+| 28/12, 13.01 | GRAM | BUY | 0.708 | 0.69854 | 0.7158 | 0.73026 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
