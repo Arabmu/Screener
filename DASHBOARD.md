@@ -15,7 +15,7 @@ Lanjut sampai TP2: **1** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (56)
+## Sedang dipantau (57)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -75,6 +75,7 @@ Lanjut sampai TP2: **1** sinyal.
 | 28/12, 07.16 | LTC | BUY | 41.74 | 41.385 | 43.02 | 44.288 | berjalan |
 | 28/12, 07.46 | AR | BUY | 2.02 | 1.9943 | 2.2179 | 2.4246 | berjalan |
 | 28/12, 08.01 | CATI | BUY | 0.04425 | 0.04357 | 0.056581 | 0.069315 | berjalan |
+| 28/12, 08.31 | CFG | BUY | 0.0594 | 0.058357 | 0.065899 | 0.073038 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
