@@ -1,14 +1,14 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 10.0%
+## Keberhasilan: 9.9%
 `██░░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 100 | 10 | 90 | 10.0% | -0.40% |
-| BUY | 76 | 4 | 72 | 5.3% | -0.65% |
+| Semua | 101 | 10 | 91 | 9.9% | -0.41% |
+| BUY | 77 | 4 | 73 | 5.2% | -0.66% |
 | SELL | 24 | 6 | 18 | 25.0% | +0.40% |
-| Searah trend H4 | 95 | 8 | 87 | 8.4% | -0.55% |
+| Searah trend H4 | 96 | 8 | 88 | 8.3% | -0.56% |
 | Melawan trend H4 | 5 | 2 | 3 | 40.0% | +2.44% |
 
 Lanjut sampai TP2: **1** sinyal.
@@ -47,7 +47,6 @@ Lanjut sampai TP2: **1** sinyal.
 | 27/12, 22.31 | MLN | BUY | 1.67 | 1.5825 | 1.9375 | 2.2275 | berjalan |
 | 27/12, 22.31 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 27/12, 22.31 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
-| 27/12, 23.16 | RAD | BUY | 0.127 | 0.12529 | 0.13463 | 0.14313 | berjalan |
 | 27/12, 23.31 | OG | SELL | 1.544 | 1.5548 | 1.3921 | 1.2337 | berjalan |
 | 28/12, 00.16 | BB | SELL | 0.00346 | 0.0034936 | 0.0023111 | 0.0011611 | berjalan |
 | 28/12, 00.16 | LUNC | SELL | 0.00003592 | 0.000036024 | 0.000034791 | 0.000033656 | sudah TP1 |
@@ -78,11 +77,13 @@ Lanjut sampai TP2: **1** sinyal.
 | 28/12, 08.31 | CFG | BUY | 0.0594 | 0.058357 | 0.065899 | 0.073038 | berjalan |
 | 28/12, 09.01 | DYM | BUY | 0.00872 | 0.0085393 | 0.01002 | 0.011379 | berjalan |
 | 28/12, 09.01 | PORTAL | BUY | 0.01497 | 0.014774 | 0.01556 | 0.016235 | berjalan |
+| 28/12, 09.46 | ZHIPUB | BUY | 56.3 | 54.71 | 57.385 | 58.91 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 27/12, 23.16 | RAD | BUY | SL |
 | 28/12, 09.01 | COINB | BUY | SL |
 | 28/12, 09.01 | GPS | BUY | SL |
 | 28/12, 08.01 | STRK | BUY | SL |
@@ -112,4 +113,3 @@ Lanjut sampai TP2: **1** sinyal.
 | 27/12, 10.31 | ZKC | BUY | SL |
 | 28/12, 06.16 | CVX | BUY | SL |
 | 28/12, 05.31 | 币安人生 | BUY | SL |
-| 27/12, 22.46 | LUNA | SELL | TP2 |
