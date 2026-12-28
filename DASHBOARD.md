@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 14.8%
+## Keberhasilan: 14.6%
 `███░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 135 | 20 | 115 | 14.8% | -0.22% |
-| BUY | 99 | 6 | 93 | 6.1% | -0.74% |
-| SELL | 36 | 14 | 22 | 38.9% | +1.22% |
-| Searah trend H4 | 120 | 16 | 104 | 13.3% | -0.28% |
+| Semua | 137 | 20 | 117 | 14.6% | -0.23% |
+| BUY | 100 | 6 | 94 | 6.0% | -0.75% |
+| SELL | 37 | 14 | 23 | 37.8% | +1.17% |
+| Searah trend H4 | 122 | 16 | 106 | 13.1% | -0.30% |
 | Melawan trend H4 | 15 | 4 | 11 | 26.7% | +0.30% |
 
 Lanjut sampai TP2: **2** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (70)
+## Sedang dipantau (69)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -35,7 +35,6 @@ Lanjut sampai TP2: **2** sinyal.
 | 27/12, 20.01 | LUNC | SELL | 0.00003609 | 0.000036242 | 0.00003504 | 0.000033905 | sudah TP1 |
 | 27/12, 20.31 | SSV | SELL | 1.764 | 1.7745 | 1.6823 | 1.5943 | sudah TP1 |
 | 27/12, 21.01 | GPS | SELL | 0.00706 | 0.0071279 | 0.0069065 | 0.0067311 | sudah TP1 |
-| 27/12, 21.31 | ONE | SELL | 0.000887 | 0.00089171 | 0.0008216 | 0.00075435 | berjalan |
 | 27/12, 21.31 | AXL | SELL | 0.0255 | 0.025761 | 0.022272 | 0.018921 | berjalan |
 | 27/12, 21.46 | SAHARA | SELL | 0.00479 | 0.0052529 | 0.0044312 | 0.0038241 | sudah TP1 |
 | 27/12, 22.31 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
@@ -88,12 +87,14 @@ Lanjut sampai TP2: **2** sinyal.
 | 28/12, 19.01 | ONDO | BUY | 0.1445 | 0.14258 | 0.14819 | 0.15319 | berjalan |
 | 28/12, 19.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 28/12, 20.01 | CHIP | SELL | 0.02037 | 0.020637 | 0.017346 | 0.014295 | berjalan |
-| 28/12, 20.01 | RUNE | BUY | 0.487 | 0.47575 | 0.50578 | 0.52691 | berjalan |
+| 28/12, 21.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 28/12, 20.01 | RUNE | BUY | SL |
+| 27/12, 21.31 | ONE | SELL | SL |
 | 28/12, 19.01 | CFG | BUY | SL |
 | 28/12, 13.01 | RSR | BUY | SL |
 | 28/12, 05.31 | NMR | SELL | TP2 |
@@ -122,5 +123,3 @@ Lanjut sampai TP2: **2** sinyal.
 | 27/12, 11.46 | BCH | BUY | SL |
 | 28/12, 09.01 | DYM | BUY | SL |
 | 28/12, 08.31 | CFG | BUY | SL |
-| 27/12, 23.16 | RAD | BUY | SL |
-| 28/12, 09.01 | COINB | BUY | SL |
