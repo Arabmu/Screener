@@ -15,7 +15,7 @@ Lanjut sampai TP2: **4** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (69)
+## Sedang dipantau (74)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -88,6 +88,11 @@ Lanjut sampai TP2: **4** sinyal.
 | 29/12, 02.01 | CKB | BUY | 0.001159 | 0.001149 | 0.0012281 | 0.0012999 | berjalan |
 | 29/12, 02.01 | RE | BUY | 0.1319 | 0.13056 | 0.1371 | 0.14302 | berjalan |
 | 29/12, 02.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
+| 29/12, 04.01 | NMR | BUY | 7.04 | 6.9589 | 7.5578 | 8.111 | berjalan |
+| 29/12, 04.01 | ZK | BUY | 0.00581 | 0.0057715 | 0.0060263 | 0.0062696 | berjalan |
+| 29/12, 04.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
+| 29/12, 04.01 | SOXLB | SELL | 38.67 | 39.088 | 36.857 | 34.778 | berjalan |
+| 29/12, 04.01 | PLUME | BUY | 0.00809 | 0.0079851 | 0.0083854 | 0.0087593 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
