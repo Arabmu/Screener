@@ -15,7 +15,7 @@ Lanjut sampai TP2: **1** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (64)
+## Sedang dipantau (65)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -83,6 +83,7 @@ Lanjut sampai TP2: **1** sinyal.
 | 28/12, 10.46 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 28/12, 11.16 | DCR | BUY | 7.46 | 7.3846 | 7.7956 | 8.1656 | berjalan |
 | 28/12, 11.16 | LUNA | BUY | 0.02698 | 0.026722 | 0.027274 | 0.027758 | berjalan |
+| 28/12, 11.46 | AR | BUY | 2.03 | 2.0025 | 2.2217 | 2.4283 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
