@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 10.2%
+## Keberhasilan: 10.1%
 `██░░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 98 | 10 | 88 | 10.2% | -0.39% |
-| BUY | 74 | 4 | 70 | 5.4% | -0.65% |
+| Semua | 99 | 10 | 89 | 10.1% | -0.40% |
+| BUY | 75 | 4 | 71 | 5.3% | -0.66% |
 | SELL | 24 | 6 | 18 | 25.0% | +0.40% |
-| Searah trend H4 | 93 | 8 | 85 | 8.6% | -0.55% |
+| Searah trend H4 | 94 | 8 | 86 | 8.5% | -0.55% |
 | Melawan trend H4 | 5 | 2 | 3 | 40.0% | +2.44% |
 
 Lanjut sampai TP2: **1** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (61)
+## Sedang dipantau (60)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -77,7 +77,6 @@ Lanjut sampai TP2: **1** sinyal.
 | 28/12, 08.01 | CATI | BUY | 0.04425 | 0.04357 | 0.056581 | 0.069315 | berjalan |
 | 28/12, 08.31 | CFG | BUY | 0.0594 | 0.058357 | 0.065899 | 0.073038 | berjalan |
 | 28/12, 09.01 | COINB | BUY | 99.49 | 98.975 | 103.67 | 107.82 | berjalan |
-| 28/12, 09.01 | GPS | BUY | 0.00693 | 0.0068632 | 0.0074608 | 0.0080018 | berjalan |
 | 28/12, 09.01 | DYM | BUY | 0.00872 | 0.0085393 | 0.01002 | 0.011379 | berjalan |
 | 28/12, 09.01 | PORTAL | BUY | 0.01497 | 0.014774 | 0.01556 | 0.016235 | berjalan |
 
@@ -85,6 +84,7 @@ Lanjut sampai TP2: **1** sinyal.
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 28/12, 09.01 | GPS | BUY | SL |
 | 28/12, 08.01 | STRK | BUY | SL |
 | 28/12, 07.31 | RUNE | BUY | SL |
 | 27/12, 10.31 | QKC | BUY | SL |
@@ -114,4 +114,3 @@ Lanjut sampai TP2: **1** sinyal.
 | 28/12, 05.31 | 币安人生 | BUY | SL |
 | 27/12, 22.46 | LUNA | SELL | TP2 |
 | 27/12, 20.16 | XAI | BUY | SL |
-| 28/12, 03.31 | QKC | BUY | SL |
