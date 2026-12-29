@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 15.0%
+## Keberhasilan: 15.3%
 `███░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 200 | 30 | 170 | 15.0% | -0.42% |
-| BUY | 127 | 14 | 113 | 11.0% | -0.60% |
-| SELL | 73 | 16 | 57 | 21.9% | -0.09% |
-| Searah trend H4 | 164 | 18 | 146 | 11.0% | -0.53% |
+| Semua | 203 | 31 | 172 | 15.3% | -0.41% |
+| BUY | 128 | 14 | 114 | 10.9% | -0.60% |
+| SELL | 75 | 17 | 58 | 22.7% | -0.08% |
+| Searah trend H4 | 167 | 19 | 148 | 11.4% | -0.51% |
 | Melawan trend H4 | 36 | 12 | 24 | 33.3% | +0.08% |
 
 Lanjut sampai TP2: **5** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (97)
+## Sedang dipantau (100)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -45,7 +45,6 @@ Lanjut sampai TP2: **5** sinyal.
 | 28/12, 02.31 | MLN | BUY | 1.67 | 1.5825 | 1.9375 | 2.2275 | berjalan |
 | 28/12, 02.46 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 28/12, 02.46 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
-| 28/12, 03.16 | METIS | SELL | 1.72 | 1.7358 | 1.5838 | 1.4373 | berjalan |
 | 28/12, 04.31 | TKO | SELL | 0.0297 | 0.030089 | 0.028428 | 0.027013 | sudah TP1 |
 | 28/12, 04.31 | BEAMX | SELL | 0.003455 | 0.0035398 | 0.0033491 | 0.0032068 | sudah TP1 |
 | 28/12, 05.16 | REZ | SELL | 0.002346 | 0.0023728 | 0.0022382 | 0.0021199 | sudah TP1 |
@@ -96,7 +95,7 @@ Lanjut sampai TP2: **5** sinyal.
 | 29/12, 14.01 | MINA | SELL | 0.03553 | 0.035906 | 0.034533 | 0.033306 | berjalan |
 | 29/12, 14.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 29/12, 15.39 | PEPE | SELL | 0.00000376 | 0.0000037947 | 0.0000036193 | 0.000003454 | berjalan |
-| 29/12, 16.01 | XLM | SELL | 0.1105 | 0.1118 | 0.10863 | 0.10616 | berjalan |
+| 29/12, 16.01 | XLM | SELL | 0.1105 | 0.1118 | 0.10863 | 0.10616 | sudah TP1 |
 | 29/12, 16.01 | BONK | SELL | 0.00000188 | 0.0000019171 | 0.0000018413 | 0.0000017886 | berjalan |
 | 29/12, 17.01 | ACT | SELL | 0.00698 | 0.0070244 | 0.0066184 | 0.006226 | berjalan |
 | 29/12, 17.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
@@ -110,17 +109,23 @@ Lanjut sampai TP2: **5** sinyal.
 | 29/12, 21.01 | INIT | BUY | 0.25585 | 0.25076 | 0.35455 | 0.4564 | berjalan |
 | 29/12, 22.01 | ACT | SELL | 0.00695 | 0.0070069 | 0.0065995 | 0.0062071 | berjalan |
 | 29/12, 22.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
-| 29/12, 22.01 | EURI | BUY | 1.0673 | 1.0663 | 1.07 | 1.0734 | berjalan |
 | 29/12, 23.01 | GTC | BUY | 0.08998 | 0.089171 | 0.094123 | 0.098687 | berjalan |
 | 29/12, 23.01 | QQQB | SELL | 679.07 | 680.01 | 674.77 | 669.91 | berjalan |
 | 29/12, 23.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 29/12, 23.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 29/12, 23.01 | ASTR | SELL | 0.003579 | 0.0037464 | 0.0034694 | 0.0033271 | berjalan |
+| 30/12, 00.01 | ZK | SELL | 0.006 | 0.0060621 | 0.0053555 | 0.0047024 | berjalan |
+| 30/12, 00.01 | ASTER | SELL | 0.3912 | 0.39333 | 0.37257 | 0.3529 | berjalan |
+| 30/12, 00.01 | ROBO | SELL | 0.00264 | 0.0026913 | 0.0023659 | 0.0020659 | berjalan |
+| 30/12, 00.01 | NXPC | SELL | 0.0972 | 0.09797 | 0.094541 | 0.091359 | berjalan |
+| 30/12, 00.01 | BAT | SELL | 0.0619 | 0.062686 | 0.059662 | 0.057076 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 29/12, 22.01 | EURI | BUY | SL |
+| 28/12, 03.16 | METIS | SELL | SL |
 | 29/12, 22.01 | AEVO | BUY | SL |
 | 29/12, 22.01 | COMP | SELL | SL |
 | 29/12, 04.01 | PLUME | BUY | TP1 lalu SL |
@@ -149,5 +154,3 @@ Lanjut sampai TP2: **5** sinyal.
 | 29/12, 11.01 | ADA | SELL | SL |
 | 29/12, 11.01 | PENGU | SELL | SL |
 | 29/12, 11.01 | BMT | SELL | SL |
-| 29/12, 10.01 | APE | SELL | SL |
-| 29/12, 10.01 | EWYB | SELL | SL |
