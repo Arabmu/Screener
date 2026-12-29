@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 16.3%
+## Keberhasilan: 15.9%
 `███░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 215 | 35 | 180 | 16.3% | -0.40% |
+| Semua | 220 | 35 | 185 | 15.9% | -0.41% |
 | BUY | 132 | 14 | 118 | 10.6% | -0.64% |
-| SELL | 83 | 21 | 62 | 25.3% | -0.00% |
-| Searah trend H4 | 176 | 23 | 153 | 13.1% | -0.47% |
+| SELL | 88 | 21 | 67 | 23.9% | -0.06% |
+| Searah trend H4 | 181 | 23 | 158 | 12.7% | -0.48% |
 | Melawan trend H4 | 39 | 12 | 27 | 30.8% | -0.09% |
 
 Lanjut sampai TP2: **7** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (112)
+## Sedang dipantau (111)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -110,13 +110,10 @@ Lanjut sampai TP2: **7** sinyal.
 | 29/12, 23.01 | ASTR | SELL | 0.003579 | 0.0037464 | 0.0034694 | 0.0033271 | berjalan |
 | 30/12, 00.01 | ASTER | SELL | 0.3912 | 0.39333 | 0.37257 | 0.3529 | berjalan |
 | 30/12, 00.01 | ROBO | SELL | 0.00264 | 0.0026913 | 0.0023659 | 0.0020659 | berjalan |
-| 30/12, 00.01 | NXPC | SELL | 0.0972 | 0.09797 | 0.094541 | 0.091359 | berjalan |
-| 30/12, 01.01 | GTC | SELL | 0.09026 | 0.091052 | 0.076571 | 0.062649 | berjalan |
 | 30/12, 01.01 | ZEN | SELL | 3.282 | 3.331 | 3.0489 | 2.8156 | berjalan |
 | 30/12, 01.01 | MANTA | SELL | 0.02764 | 0.028029 | 0.026398 | 0.025025 | berjalan |
 | 30/12, 01.01 | FIL | SELL | 0.4349 | 0.44342 | 0.41164 | 0.38652 | berjalan |
 | 30/12, 02.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
-| 30/12, 02.01 | CVX | SELL | 0.869 | 0.88021 | 0.83681 | 0.79814 | berjalan |
 | 30/12, 02.01 | DYDX | SELL | 0.05247 | 0.053007 | 0.05142 | 0.049999 | berjalan |
 | 30/12, 02.01 | OP | SELL | 0.0613 | 0.062229 | 0.059582 | 0.057409 | berjalan |
 | 30/12, 02.01 | GIGGLE | SELL | 17.52 | 17.765 | 17.142 | 16.602 | berjalan |
@@ -124,18 +121,25 @@ Lanjut sampai TP2: **7** sinyal.
 | 30/12, 03.01 | TIA | SELL | 0.237 | 0.23868 | 0.22914 | 0.22072 | berjalan |
 | 30/12, 04.01 | MSTRB | BUY | 61.5 | 61.189 | 64.056 | 66.759 | berjalan |
 | 30/12, 04.01 | HOODB | BUY | 72.05 | 71.639 | 74.155 | 76.553 | berjalan |
-| 30/12, 04.01 | RARE | SELL | 0.00905 | 0.0091193 | 0.0087525 | 0.0084425 | berjalan |
 | 30/12, 04.01 | SHELL | SELL | 0.02581 | 0.026361 | 0.023589 | 0.021281 | berjalan |
 | 30/12, 05.01 | HOLO | BUY | 0.0353 | 0.034957 | 0.040444 | 0.045709 | berjalan |
-| 30/12, 05.01 | RE | SELL | 0.1348 | 0.13621 | 0.12212 | 0.10848 | berjalan |
 | 30/12, 05.01 | ENA | BUY | 0.1171 | 0.1154 | 0.12047 | 0.12502 | berjalan |
 | 30/12, 05.01 | PLUME | BUY | 0.00775 | 0.0076321 | 0.0080038 | 0.0082964 | berjalan |
 | 30/12, 05.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
+| 30/12, 06.01 | FLOKI | SELL | 0.00001451 | 0.00001455 | 0.000012078 | 0.0000096434 | berjalan |
+| 30/12, 06.01 | ATOM | SELL | 0.903 | 0.90504 | 0.88472 | 0.86637 | berjalan |
+| 30/12, 06.01 | BONK | SELL | 0.00000188 | 0.0000019002 | 0.0000018325 | 0.0000017723 | berjalan |
+| 30/12, 06.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 30/12, 05.01 | RE | SELL | SL |
+| 30/12, 04.01 | RARE | SELL | SL |
+| 30/12, 02.01 | CVX | SELL | SL |
+| 30/12, 01.01 | GTC | SELL | SL |
+| 30/12, 00.01 | NXPC | SELL | SL |
 | 30/12, 04.01 | GRAM | BUY | SL |
 | 29/12, 21.01 | INIT | BUY | SL |
 | 29/12, 12.01 | ETHFI | SELL | TP2 |
@@ -161,8 +165,3 @@ Lanjut sampai TP2: **7** sinyal.
 | 29/12, 01.01 | GTC | BUY | SL |
 | 29/12, 17.01 | BB | SELL | SL |
 | 29/12, 16.01 | BEL | BUY | SL |
-| 29/12, 00.01 | DEXE | SELL | SL |
-| 29/12, 16.01 | PHA | SELL | SL |
-| 29/12, 15.39 | WOO | SELL | SL |
-| 28/12, 03.46 | ZAMA | SELL | SL |
-| 28/12, 17.01 | ZAMA | BUY | TP2 |
