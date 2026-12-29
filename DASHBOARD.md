@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 15.4%
+## Keberhasilan: 15.2%
 `███░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 195 | 30 | 165 | 15.4% | -0.39% |
+| Semua | 197 | 30 | 167 | 15.2% | -0.39% |
 | BUY | 126 | 14 | 112 | 11.1% | -0.57% |
-| SELL | 69 | 16 | 53 | 23.2% | -0.05% |
-| Searah trend H4 | 159 | 18 | 141 | 11.3% | -0.49% |
+| SELL | 71 | 16 | 55 | 22.5% | -0.07% |
+| Searah trend H4 | 161 | 18 | 143 | 11.2% | -0.50% |
 | Melawan trend H4 | 36 | 12 | 24 | 33.3% | +0.08% |
 
 Lanjut sampai TP2: **5** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (93)
+## Sedang dipantau (92)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -103,20 +103,21 @@ Lanjut sampai TP2: **5** sinyal.
 | 29/12, 17.01 | ACT | SELL | 0.00698 | 0.0070244 | 0.0066184 | 0.006226 | berjalan |
 | 29/12, 17.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 29/12, 17.01 | SOMI | SELL | 0.159 | 0.16208 | 0.14587 | 0.13148 | berjalan |
-| 29/12, 17.01 | LDO | SELL | 0.2192 | 0.22146 | 0.21243 | 0.2047 | berjalan |
 | 29/12, 18.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 29/12, 18.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 29/12, 19.01 | SOPH | SELL | 0.0005442 | 0.00055079 | 0.00050067 | 0.00045349 | berjalan |
 | 29/12, 19.01 | HEMI | SELL | 0.00211 | 0.0021339 | 0.0020083 | 0.001893 | berjalan |
 | 29/12, 20.01 | PEPE | SELL | 0.00000376 | 0.0000037836 | 0.0000036086 | 0.0000034433 | berjalan |
-| 29/12, 20.01 | FIL | SELL | 0.4357 | 0.44003 | 0.41255 | 0.38743 | berjalan |
 | 29/12, 20.01 | ONDO | SELL | 0.1477 | 0.14922 | 0.14371 | 0.13861 | berjalan |
 | 29/12, 20.01 | BONK | SELL | 0.00000188 | 0.0000019075 | 0.0000018344 | 0.0000017817 | berjalan |
+| 29/12, 21.01 | INIT | BUY | 0.25585 | 0.25076 | 0.35455 | 0.4564 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 29/12, 20.01 | FIL | SELL | SL |
+| 29/12, 17.01 | LDO | SELL | SL |
 | 29/12, 07.01 | BEL | BUY | SL |
 | 28/12, 00.16 | BB | SELL | SL |
 | 29/12, 18.01 | VTHO | BUY | SL |
@@ -145,5 +146,3 @@ Lanjut sampai TP2: **5** sinyal.
 | 28/12, 12.01 | SPK | SELL | TP1 lalu SL |
 | 29/12, 08.01 | BANANAS31 | SELL | SL |
 | 29/12, 05.01 | SHAZB | SELL | SL |
-| 29/12, 02.01 | EDEN | SELL | SL |
-| 29/12, 08.01 | EDEN | SELL | SL |
