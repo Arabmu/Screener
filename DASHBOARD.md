@@ -1,15 +1,15 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 15.3%
+## Keberhasilan: 15.1%
 `███░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 190 | 29 | 161 | 15.3% | -0.38% |
-| BUY | 123 | 14 | 109 | 11.4% | -0.54% |
+| Semua | 192 | 29 | 163 | 15.1% | -0.38% |
+| BUY | 125 | 14 | 111 | 11.2% | -0.54% |
 | SELL | 67 | 15 | 52 | 22.4% | -0.07% |
-| Searah trend H4 | 155 | 17 | 138 | 11.0% | -0.49% |
-| Melawan trend H4 | 35 | 12 | 23 | 34.3% | +0.12% |
+| Searah trend H4 | 156 | 17 | 139 | 10.9% | -0.49% |
+| Melawan trend H4 | 36 | 12 | 24 | 33.3% | +0.08% |
 
 Lanjut sampai TP2: **5** sinyal.
 
@@ -73,7 +73,6 @@ Lanjut sampai TP2: **5** sinyal.
 | 29/12, 00.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 29/12, 00.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 29/12, 01.01 | CFG | BUY | 0.0581 | 0.0573 | 0.064022 | 0.070407 | berjalan |
-| 29/12, 01.01 | GTC | BUY | 0.09127 | 0.090163 | 0.095068 | 0.099533 | berjalan |
 | 29/12, 01.01 | LUNA | BUY | 0.02648 | 0.026265 | 0.027057 | 0.027778 | sudah TP1 |
 | 29/12, 02.01 | CKB | BUY | 0.001159 | 0.001149 | 0.0012281 | 0.0012999 | sudah TP1 |
 | 29/12, 02.01 | RE | BUY | 0.1319 | 0.13056 | 0.1371 | 0.14302 | sudah TP1 |
@@ -107,14 +106,17 @@ Lanjut sampai TP2: **5** sinyal.
 | 29/12, 17.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 29/12, 17.01 | SOMI | SELL | 0.159 | 0.16208 | 0.14587 | 0.13148 | berjalan |
 | 29/12, 17.01 | LDO | SELL | 0.2192 | 0.22146 | 0.21243 | 0.2047 | berjalan |
-| 29/12, 18.01 | VTHO | BUY | 0.000379 | 0.00037686 | 0.00044958 | 0.00052046 | berjalan |
 | 29/12, 18.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 29/12, 18.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
+| 29/12, 19.01 | SOPH | SELL | 0.0005442 | 0.00055079 | 0.00050067 | 0.00045349 | berjalan |
+| 29/12, 19.01 | HEMI | SELL | 0.00211 | 0.0021339 | 0.0020083 | 0.001893 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 29/12, 18.01 | VTHO | BUY | SL |
+| 29/12, 01.01 | GTC | BUY | SL |
 | 29/12, 17.01 | BB | SELL | SL |
 | 29/12, 16.01 | BEL | BUY | SL |
 | 29/12, 00.01 | DEXE | SELL | SL |
@@ -143,5 +145,3 @@ Lanjut sampai TP2: **5** sinyal.
 | 29/12, 08.01 | EDEN | SELL | SL |
 | 29/12, 07.01 | DOT | SELL | SL |
 | 29/12, 07.01 | PENDLE | SELL | SL |
-| 29/12, 07.01 | BABY | SELL | SL |
-| 29/12, 04.01 | SOXLB | SELL | SL |
