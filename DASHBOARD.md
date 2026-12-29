@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 15.3%
+## Keberhasilan: 15.0%
 `███░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 203 | 31 | 172 | 15.3% | -0.41% |
-| BUY | 128 | 14 | 114 | 10.9% | -0.60% |
-| SELL | 75 | 17 | 58 | 22.7% | -0.08% |
-| Searah trend H4 | 167 | 19 | 148 | 11.4% | -0.51% |
-| Melawan trend H4 | 36 | 12 | 24 | 33.3% | +0.08% |
+| Semua | 206 | 31 | 175 | 15.0% | -0.43% |
+| BUY | 129 | 14 | 115 | 10.9% | -0.63% |
+| SELL | 77 | 17 | 60 | 22.1% | -0.11% |
+| Searah trend H4 | 169 | 19 | 150 | 11.2% | -0.52% |
+| Melawan trend H4 | 37 | 12 | 25 | 32.4% | -0.04% |
 
 Lanjut sampai TP2: **5** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (100)
+## Sedang dipantau (102)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -65,7 +65,6 @@ Lanjut sampai TP2: **5** sinyal.
 | 28/12, 19.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 28/12, 19.01 | ONDO | BUY | 0.1445 | 0.14258 | 0.14819 | 0.15319 | sudah TP1 |
 | 28/12, 19.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
-| 28/12, 20.01 | CHIP | SELL | 0.02037 | 0.020637 | 0.017346 | 0.014295 | berjalan |
 | 28/12, 21.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 29/12, 00.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 29/12, 00.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
@@ -77,7 +76,6 @@ Lanjut sampai TP2: **5** sinyal.
 | 29/12, 04.01 | ZK | BUY | 0.00581 | 0.0057715 | 0.0060263 | 0.0062696 | sudah TP1 |
 | 29/12, 04.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 29/12, 05.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
-| 29/12, 06.01 | ACH | BUY | 0.00241 | 0.0023079 | 0.0027315 | 0.0030553 | berjalan |
 | 29/12, 07.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 29/12, 08.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 29/12, 09.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
@@ -114,16 +112,23 @@ Lanjut sampai TP2: **5** sinyal.
 | 29/12, 23.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 29/12, 23.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 29/12, 23.01 | ASTR | SELL | 0.003579 | 0.0037464 | 0.0034694 | 0.0033271 | berjalan |
-| 30/12, 00.01 | ZK | SELL | 0.006 | 0.0060621 | 0.0053555 | 0.0047024 | berjalan |
 | 30/12, 00.01 | ASTER | SELL | 0.3912 | 0.39333 | 0.37257 | 0.3529 | berjalan |
 | 30/12, 00.01 | ROBO | SELL | 0.00264 | 0.0026913 | 0.0023659 | 0.0020659 | berjalan |
 | 30/12, 00.01 | NXPC | SELL | 0.0972 | 0.09797 | 0.094541 | 0.091359 | berjalan |
 | 30/12, 00.01 | BAT | SELL | 0.0619 | 0.062686 | 0.059662 | 0.057076 | berjalan |
+| 30/12, 01.01 | GTC | SELL | 0.09026 | 0.091052 | 0.076571 | 0.062649 | berjalan |
+| 30/12, 01.01 | ZEN | SELL | 3.282 | 3.331 | 3.0489 | 2.8156 | berjalan |
+| 30/12, 01.01 | BMNRB | BUY | 13 | 12.867 | 13.428 | 13.923 | berjalan |
+| 30/12, 01.01 | MANTA | SELL | 0.02764 | 0.028029 | 0.026398 | 0.025025 | berjalan |
+| 30/12, 01.01 | FIL | SELL | 0.4349 | 0.44342 | 0.41164 | 0.38652 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 30/12, 00.01 | ZK | SELL | SL |
+| 29/12, 06.01 | ACH | BUY | SL |
+| 28/12, 20.01 | CHIP | SELL | SL |
 | 29/12, 22.01 | EURI | BUY | SL |
 | 28/12, 03.16 | METIS | SELL | SL |
 | 29/12, 22.01 | AEVO | BUY | SL |
@@ -151,6 +156,3 @@ Lanjut sampai TP2: **5** sinyal.
 | 29/12, 11.01 | CATI | BUY | SL |
 | 29/12, 06.01 | BANK | SELL | SL |
 | 29/12, 05.01 | CATI | BUY | SL |
-| 29/12, 11.01 | ADA | SELL | SL |
-| 29/12, 11.01 | PENGU | SELL | SL |
-| 29/12, 11.01 | BMT | SELL | SL |
