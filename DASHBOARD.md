@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 15.2%
+## Keberhasilan: 15.0%
 `███░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 198 | 30 | 168 | 15.2% | -0.39% |
-| BUY | 126 | 14 | 112 | 11.1% | -0.57% |
-| SELL | 72 | 16 | 56 | 22.2% | -0.08% |
-| Searah trend H4 | 162 | 18 | 144 | 11.1% | -0.50% |
+| Semua | 200 | 30 | 170 | 15.0% | -0.42% |
+| BUY | 127 | 14 | 113 | 11.0% | -0.60% |
+| SELL | 73 | 16 | 57 | 21.9% | -0.09% |
+| Searah trend H4 | 164 | 18 | 146 | 11.0% | -0.53% |
 | Melawan trend H4 | 36 | 12 | 24 | 33.3% | +0.08% |
 
 Lanjut sampai TP2: **5** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (95)
+## Sedang dipantau (97)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -77,7 +77,6 @@ Lanjut sampai TP2: **5** sinyal.
 | 29/12, 02.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 29/12, 04.01 | ZK | BUY | 0.00581 | 0.0057715 | 0.0060263 | 0.0062696 | sudah TP1 |
 | 29/12, 04.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
-| 29/12, 04.01 | PLUME | BUY | 0.00809 | 0.0079851 | 0.0083854 | 0.0087593 | sudah TP1 |
 | 29/12, 05.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 29/12, 06.01 | ACH | BUY | 0.00241 | 0.0023079 | 0.0027315 | 0.0030553 | berjalan |
 | 29/12, 07.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
@@ -109,16 +108,22 @@ Lanjut sampai TP2: **5** sinyal.
 | 29/12, 20.01 | ONDO | SELL | 0.1477 | 0.14922 | 0.14371 | 0.13861 | berjalan |
 | 29/12, 20.01 | BONK | SELL | 0.00000188 | 0.0000019075 | 0.0000018344 | 0.0000017817 | berjalan |
 | 29/12, 21.01 | INIT | BUY | 0.25585 | 0.25076 | 0.35455 | 0.4564 | berjalan |
-| 29/12, 22.01 | COMP | SELL | 9.93 | 10.021 | 9.2964 | 8.6095 | berjalan |
 | 29/12, 22.01 | ACT | SELL | 0.00695 | 0.0070069 | 0.0065995 | 0.0062071 | berjalan |
 | 29/12, 22.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 29/12, 22.01 | EURI | BUY | 1.0673 | 1.0663 | 1.07 | 1.0734 | berjalan |
-| 29/12, 22.01 | AEVO | BUY | 0.01546 | 0.014776 | 0.016912 | 0.018702 | berjalan |
+| 29/12, 23.01 | GTC | BUY | 0.08998 | 0.089171 | 0.094123 | 0.098687 | berjalan |
+| 29/12, 23.01 | QQQB | SELL | 679.07 | 680.01 | 674.77 | 669.91 | berjalan |
+| 29/12, 23.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
+| 29/12, 23.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
+| 29/12, 23.01 | ASTR | SELL | 0.003579 | 0.0037464 | 0.0034694 | 0.0033271 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 29/12, 22.01 | AEVO | BUY | SL |
+| 29/12, 22.01 | COMP | SELL | SL |
+| 29/12, 04.01 | PLUME | BUY | TP1 lalu SL |
 | 29/12, 20.01 | PEPE | SELL | SL |
 | 28/12, 00.31 | GENIUS | SELL | TP1 lalu SL |
 | 29/12, 20.01 | FIL | SELL | SL |
@@ -146,6 +151,3 @@ Lanjut sampai TP2: **5** sinyal.
 | 29/12, 11.01 | BMT | SELL | SL |
 | 29/12, 10.01 | APE | SELL | SL |
 | 29/12, 10.01 | EWYB | SELL | SL |
-| 29/12, 09.01 | MANA | SELL | SL |
-| 29/12, 08.01 | QNT | SELL | SL |
-| 28/12, 12.01 | SPK | SELL | TP1 lalu SL |
