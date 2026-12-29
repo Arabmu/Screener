@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 14.4%
+## Keberhasilan: 14.3%
 `███░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 160 | 23 | 137 | 14.4% | -0.35% |
+| Semua | 161 | 23 | 138 | 14.3% | -0.36% |
 | BUY | 113 | 9 | 104 | 8.0% | -0.69% |
-| SELL | 47 | 14 | 33 | 29.8% | +0.45% |
-| Searah trend H4 | 132 | 16 | 116 | 12.1% | -0.41% |
+| SELL | 48 | 14 | 34 | 29.2% | +0.42% |
+| Searah trend H4 | 133 | 16 | 117 | 12.0% | -0.41% |
 | Melawan trend H4 | 28 | 7 | 21 | 25.0% | -0.08% |
 
 Lanjut sampai TP2: **4** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (82)
+## Sedang dipantau (83)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -97,15 +97,17 @@ Lanjut sampai TP2: **4** sinyal.
 | 29/12, 06.01 | BANK | SELL | 0.0186 | 0.0208 | 0.016326 | 0.013136 | berjalan |
 | 29/12, 07.01 | BEL | BUY | 0.0797 | 0.076329 | 0.088192 | 0.098745 | berjalan |
 | 29/12, 07.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
-| 29/12, 08.01 | EDEN | SELL | 0.04487 | 0.045416 | 0.032938 | 0.021016 | berjalan |
 | 29/12, 08.01 | BANANAS31 | SELL | 0.004816 | 0.0048419 | 0.0044909 | 0.004154 | berjalan |
 | 29/12, 08.01 | QNT | SELL | 118.54 | 119.38 | 108.21 | 97.508 | berjalan |
 | 29/12, 08.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
+| 29/12, 09.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
+| 29/12, 09.01 | MANA | SELL | 0.045 | 0.045404 | 0.044243 | 0.043336 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 29/12, 08.01 | EDEN | SELL | SL |
 | 29/12, 07.01 | DOT | SELL | SL |
 | 29/12, 07.01 | PENDLE | SELL | SL |
 | 29/12, 07.01 | BABY | SELL | SL |
@@ -135,4 +137,3 @@ Lanjut sampai TP2: **4** sinyal.
 | 28/12, 05.31 | NMR | SELL | TP2 |
 | 28/12, 04.01 | ONE | SELL | SL |
 | 28/12, 16.01 | STRK | BUY | SL |
-| 28/12, 15.01 | RESOLV | SELL | SL |
