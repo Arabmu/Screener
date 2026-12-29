@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 14.9%
+## Keberhasilan: 15.6%
 `███░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 174 | 26 | 148 | 14.9% | -0.32% |
-| BUY | 116 | 12 | 104 | 10.3% | -0.58% |
-| SELL | 58 | 14 | 44 | 24.1% | +0.22% |
-| Searah trend H4 | 143 | 16 | 127 | 11.2% | -0.44% |
-| Melawan trend H4 | 31 | 10 | 21 | 32.3% | +0.24% |
+| Semua | 179 | 28 | 151 | 15.6% | -0.34% |
+| BUY | 120 | 14 | 106 | 11.7% | -0.51% |
+| SELL | 59 | 14 | 45 | 23.7% | +0.01% |
+| Searah trend H4 | 145 | 16 | 129 | 11.0% | -0.46% |
+| Melawan trend H4 | 34 | 12 | 22 | 35.3% | +0.16% |
 
 Lanjut sampai TP2: **4** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (84)
+## Sedang dipantau (83)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -81,33 +81,35 @@ Lanjut sampai TP2: **4** sinyal.
 | 29/12, 01.01 | CFG | BUY | 0.0581 | 0.0573 | 0.064022 | 0.070407 | berjalan |
 | 29/12, 01.01 | GTC | BUY | 0.09127 | 0.090163 | 0.095068 | 0.099533 | berjalan |
 | 29/12, 01.01 | LUNA | BUY | 0.02648 | 0.026265 | 0.027057 | 0.027778 | sudah TP1 |
-| 29/12, 02.01 | CKB | BUY | 0.001159 | 0.001149 | 0.0012281 | 0.0012999 | berjalan |
+| 29/12, 02.01 | CKB | BUY | 0.001159 | 0.001149 | 0.0012281 | 0.0012999 | sudah TP1 |
 | 29/12, 02.01 | RE | BUY | 0.1319 | 0.13056 | 0.1371 | 0.14302 | sudah TP1 |
 | 29/12, 02.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 29/12, 04.01 | NMR | BUY | 7.04 | 6.9589 | 7.5578 | 8.111 | berjalan |
 | 29/12, 04.01 | ZK | BUY | 0.00581 | 0.0057715 | 0.0060263 | 0.0062696 | sudah TP1 |
 | 29/12, 04.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
-| 29/12, 04.01 | PLUME | BUY | 0.00809 | 0.0079851 | 0.0083854 | 0.0087593 | berjalan |
-| 29/12, 05.01 | CATI | BUY | 0.04602 | 0.044813 | 0.058585 | 0.071541 | berjalan |
+| 29/12, 04.01 | PLUME | BUY | 0.00809 | 0.0079851 | 0.0083854 | 0.0087593 | sudah TP1 |
 | 29/12, 05.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 29/12, 06.01 | ACH | BUY | 0.00241 | 0.0023079 | 0.0027315 | 0.0030553 | berjalan |
-| 29/12, 06.01 | BANK | SELL | 0.0186 | 0.0208 | 0.016326 | 0.013136 | berjalan |
 | 29/12, 07.01 | BEL | BUY | 0.0797 | 0.076329 | 0.088192 | 0.098745 | berjalan |
 | 29/12, 07.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 29/12, 08.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 29/12, 09.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
-| 29/12, 11.01 | CATI | BUY | 0.0462 | 0.045682 | 0.059043 | 0.071999 | berjalan |
 | 29/12, 11.01 | BABY | SELL | 0.00471 | 0.00479 | 0.0034522 | 0.0021754 | berjalan |
 | 29/12, 12.01 | MUB | SELL | 751.16 | 755.43 | 708.48 | 662.93 | berjalan |
 | 29/12, 12.01 | AR | SELL | 2.098 | 2.1126 | 1.9663 | 1.8346 | berjalan |
 | 29/12, 12.01 | POL | SELL | 0.05618 | 0.056686 | 0.053464 | 0.050401 | berjalan |
 | 29/12, 12.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 29/12, 12.01 | ETHFI | SELL | 0.3399 | 0.34293 | 0.33001 | 0.31987 | berjalan |
+| 29/12, 13.01 | RENDER | SELL | 1.012 | 1.0185 | 0.98438 | 0.95559 | berjalan |
+| 29/12, 13.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 29/12, 11.01 | CATI | BUY | SL |
+| 29/12, 06.01 | BANK | SELL | SL |
+| 29/12, 05.01 | CATI | BUY | SL |
 | 29/12, 11.01 | ADA | SELL | SL |
 | 29/12, 11.01 | PENGU | SELL | SL |
 | 29/12, 11.01 | BMT | SELL | SL |
@@ -135,6 +137,3 @@ Lanjut sampai TP2: **4** sinyal.
 | 27/12, 20.01 | LUNC | SELL | TP2 |
 | 28/12, 23.01 | IMX | SELL | SL |
 | 28/12, 18.01 | TRB | BUY | SL |
-| 28/12, 02.46 | MITO | SELL | SL |
-| 27/12, 21.01 | GPS | SELL | TP2 |
-| 28/12, 16.01 | INIT | SELL | SL |
