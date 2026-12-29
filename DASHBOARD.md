@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 15.3%
+## Keberhasilan: 15.8%
 `███░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 183 | 28 | 155 | 15.3% | -0.37% |
+| Semua | 184 | 29 | 155 | 15.8% | -0.35% |
 | BUY | 122 | 14 | 108 | 11.5% | -0.53% |
-| SELL | 61 | 14 | 47 | 23.0% | -0.05% |
-| Searah trend H4 | 148 | 16 | 132 | 10.8% | -0.48% |
+| SELL | 62 | 15 | 47 | 24.2% | +0.00% |
+| Searah trend H4 | 149 | 17 | 132 | 11.4% | -0.46% |
 | Melawan trend H4 | 35 | 12 | 23 | 34.3% | +0.12% |
 
 Lanjut sampai TP2: **5** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (85)
+## Sedang dipantau (89)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -94,7 +94,7 @@ Lanjut sampai TP2: **5** sinyal.
 | 29/12, 12.01 | AR | SELL | 2.098 | 2.1126 | 1.9663 | 1.8346 | berjalan |
 | 29/12, 12.01 | POL | SELL | 0.05618 | 0.056686 | 0.053464 | 0.050401 | berjalan |
 | 29/12, 12.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
-| 29/12, 12.01 | ETHFI | SELL | 0.3399 | 0.34293 | 0.33001 | 0.31987 | berjalan |
+| 29/12, 12.01 | ETHFI | SELL | 0.3399 | 0.34293 | 0.33001 | 0.31987 | sudah TP1 |
 | 29/12, 13.01 | RENDER | SELL | 1.012 | 1.0185 | 0.98438 | 0.95559 | berjalan |
 | 29/12, 13.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 29/12, 14.01 | QNT | SELL | 118.2 | 119.06 | 107.99 | 97.293 | berjalan |
@@ -104,6 +104,10 @@ Lanjut sampai TP2: **5** sinyal.
 | 29/12, 14.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 29/12, 15.39 | WOO | SELL | 0.00934 | 0.0093879 | 0.0090331 | 0.0087331 | berjalan |
 | 29/12, 15.39 | PEPE | SELL | 0.00000376 | 0.0000037947 | 0.0000036193 | 0.000003454 | berjalan |
+| 29/12, 16.01 | PHA | SELL | 0.0268 | 0.027121 | 0.024279 | 0.021699 | berjalan |
+| 29/12, 16.01 | BEL | BUY | 0.0783 | 0.076911 | 0.088563 | 0.099115 | berjalan |
+| 29/12, 16.01 | XLM | SELL | 0.1105 | 0.1118 | 0.10863 | 0.10616 | berjalan |
+| 29/12, 16.01 | BONK | SELL | 0.00000188 | 0.0000019171 | 0.0000018413 | 0.0000017886 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
