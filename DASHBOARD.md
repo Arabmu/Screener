@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 15.4%
+## Keberhasilan: 15.7%
 `███░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 234 | 36 | 198 | 15.4% | -0.43% |
+| Semua | 235 | 37 | 198 | 15.7% | -0.41% |
 | BUY | 134 | 15 | 119 | 11.2% | -0.62% |
-| SELL | 100 | 21 | 79 | 21.0% | -0.17% |
-| Searah trend H4 | 194 | 23 | 171 | 11.9% | -0.51% |
+| SELL | 101 | 22 | 79 | 21.8% | -0.14% |
+| Searah trend H4 | 195 | 24 | 171 | 12.3% | -0.50% |
 | Melawan trend H4 | 40 | 13 | 27 | 32.5% | -0.00% |
 
-Lanjut sampai TP2: **7** sinyal.
+Lanjut sampai TP2: **8** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (111)
+## Sedang dipantau (115)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -34,7 +34,6 @@ Lanjut sampai TP2: **7** sinyal.
 | 27/12, 18.31 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 27/12, 20.31 | SSV | SELL | 1.764 | 1.7745 | 1.6823 | 1.5943 | sudah TP1 |
 | 27/12, 21.31 | AXL | SELL | 0.0255 | 0.025761 | 0.022272 | 0.018921 | berjalan |
-| 27/12, 21.46 | SAHARA | SELL | 0.00479 | 0.0052529 | 0.0044312 | 0.0038241 | sudah TP1 |
 | 27/12, 22.31 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 27/12, 22.31 | MLN | BUY | 1.67 | 1.5825 | 1.9375 | 2.2275 | berjalan |
 | 27/12, 22.31 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
@@ -97,7 +96,7 @@ Lanjut sampai TP2: **7** sinyal.
 | 29/12, 18.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 29/12, 19.01 | SOPH | SELL | 0.0005442 | 0.00055079 | 0.00050067 | 0.00045349 | berjalan |
 | 29/12, 19.01 | HEMI | SELL | 0.00211 | 0.0021339 | 0.0020083 | 0.001893 | berjalan |
-| 29/12, 20.01 | ONDO | SELL | 0.1477 | 0.14922 | 0.14371 | 0.13861 | berjalan |
+| 29/12, 20.01 | ONDO | SELL | 0.1477 | 0.14922 | 0.14371 | 0.13861 | sudah TP1 |
 | 29/12, 22.01 | ACT | SELL | 0.00695 | 0.0070069 | 0.0065995 | 0.0062071 | berjalan |
 | 29/12, 22.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 29/12, 23.01 | GTC | BUY | 0.08998 | 0.089171 | 0.094123 | 0.098687 | berjalan |
@@ -130,11 +129,17 @@ Lanjut sampai TP2: **7** sinyal.
 | 30/12, 10.01 | STEEM | SELL | 0.0405 | 0.040967 | 0.038056 | 0.035481 | berjalan |
 | 30/12, 10.01 | XTZ | SELL | 0.1763 | 0.17791 | 0.1724 | 0.16777 | berjalan |
 | 30/12, 10.01 | SAND | SELL | 0.02746 | 0.027685 | 0.026969 | 0.026312 | berjalan |
+| 30/12, 11.01 | REZ | SELL | 0.002322 | 0.0023292 | 0.0022015 | 0.0020797 | berjalan |
+| 30/12, 11.01 | LPT | SELL | 0.654 | 0.65656 | 0.62958 | 0.60396 | berjalan |
+| 30/12, 11.01 | MET | SELL | 0.1606 | 0.16149 | 0.15477 | 0.14852 | berjalan |
+| 30/12, 11.01 | RARE | SELL | 0.00913 | 0.0091679 | 0.0088966 | 0.0086701 | berjalan |
+| 30/12, 11.01 | GRAM | BUY | 0.678 | 0.671 | 0.69415 | 0.71465 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 27/12, 21.46 | SAHARA | SELL | TP2 |
 | 30/12, 08.01 | AVA | SELL | SL |
 | 30/12, 08.01 | KAIA | SELL | SL |
 | 30/12, 08.01 | SHELL | SELL | SL |
@@ -164,4 +169,3 @@ Lanjut sampai TP2: **7** sinyal.
 | 29/12, 06.01 | ACH | BUY | SL |
 | 28/12, 20.01 | CHIP | SELL | SL |
 | 29/12, 22.01 | EURI | BUY | SL |
-| 28/12, 03.16 | METIS | SELL | SL |
