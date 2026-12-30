@@ -11,11 +11,11 @@
 | Searah trend H4 | 250 | 32 | 218 | 12.8% | -0.46% |
 | Melawan trend H4 | 47 | 17 | 30 | 36.2% | +0.27% |
 
-Lanjut sampai TP2: **15** sinyal.
+Lanjut sampai TP2: **16** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (101)
+## Sedang dipantau (100)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -78,7 +78,6 @@ Lanjut sampai TP2: **15** sinyal.
 | 29/12, 14.01 | QNT | SELL | 118.2 | 119.06 | 107.99 | 97.293 | berjalan |
 | 29/12, 14.01 | GMX | SELL | 6.84 | 6.9011 | 6.3211 | 5.7711 | berjalan |
 | 29/12, 14.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
-| 29/12, 16.01 | XLM | SELL | 0.1105 | 0.1118 | 0.10863 | 0.10616 | sudah TP1 |
 | 29/12, 17.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 29/12, 18.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 29/12, 18.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
@@ -125,6 +124,7 @@ Lanjut sampai TP2: **15** sinyal.
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 29/12, 16.01 | XLM | SELL | TP2 |
 | 31/12, 03.01 | DODO | BUY | SL |
 | 28/12, 17.01 | APT | BUY | TP1 lalu SL |
 | 29/12, 14.01 | ONDO | SELL | TP2 |
@@ -154,4 +154,3 @@ Lanjut sampai TP2: **15** sinyal.
 | 30/12, 15.01 | COMP | SELL | SL |
 | 30/12, 14.01 | AXS | SELL | SL |
 | 30/12, 10.01 | STEEM | SELL | SL |
-| 30/12, 05.01 | PLUME | BUY | TP2 |
