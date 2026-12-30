@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 15.5%
+## Keberhasilan: 15.4%
 `███░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 232 | 36 | 196 | 15.5% | -0.43% |
+| Semua | 234 | 36 | 198 | 15.4% | -0.43% |
 | BUY | 134 | 15 | 119 | 11.2% | -0.62% |
-| SELL | 98 | 21 | 77 | 21.4% | -0.16% |
-| Searah trend H4 | 192 | 23 | 169 | 12.0% | -0.51% |
+| SELL | 100 | 21 | 79 | 21.0% | -0.17% |
+| Searah trend H4 | 194 | 23 | 171 | 11.9% | -0.51% |
 | Melawan trend H4 | 40 | 13 | 27 | 32.5% | -0.00% |
 
 Lanjut sampai TP2: **7** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (110)
+## Sedang dipantau (111)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -123,17 +123,20 @@ Lanjut sampai TP2: **7** sinyal.
 | 30/12, 07.01 | ASTER | SELL | 0.3899 | 0.39215 | 0.37153 | 0.35186 | berjalan |
 | 30/12, 07.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 30/12, 07.01 | ONDO | SELL | 0.1469 | 0.14862 | 0.14234 | 0.13694 | berjalan |
-| 30/12, 08.01 | KAIA | SELL | 0.02393 | 0.023981 | 0.023022 | 0.022125 | berjalan |
-| 30/12, 08.01 | AVA | SELL | 0.1633 | 0.16453 | 0.15271 | 0.14135 | berjalan |
 | 30/12, 09.01 | ZEN | SELL | 3.273 | 3.2797 | 3.0404 | 2.8071 | berjalan |
 | 30/12, 09.01 | XPL | SELL | 0.0237 | 0.023812 | 0.022658 | 0.021618 | berjalan |
 | 30/12, 09.01 | BARD | SELL | 0.1053 | 0.10754 | 0.093558 | 0.081984 | berjalan |
 | 30/12, 09.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
+| 30/12, 10.01 | STEEM | SELL | 0.0405 | 0.040967 | 0.038056 | 0.035481 | berjalan |
+| 30/12, 10.01 | XTZ | SELL | 0.1763 | 0.17791 | 0.1724 | 0.16777 | berjalan |
+| 30/12, 10.01 | SAND | SELL | 0.02746 | 0.027685 | 0.026969 | 0.026312 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 30/12, 08.01 | AVA | SELL | SL |
+| 30/12, 08.01 | KAIA | SELL | SL |
 | 30/12, 08.01 | SHELL | SELL | SL |
 | 30/12, 05.01 | HOLO | BUY | SL |
 | 30/12, 04.01 | SHELL | SELL | SL |
@@ -162,5 +165,3 @@ Lanjut sampai TP2: **7** sinyal.
 | 28/12, 20.01 | CHIP | SELL | SL |
 | 29/12, 22.01 | EURI | BUY | SL |
 | 28/12, 03.16 | METIS | SELL | SL |
-| 29/12, 22.01 | AEVO | BUY | SL |
-| 29/12, 22.01 | COMP | SELL | SL |
