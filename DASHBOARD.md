@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 14.3%
+## Keberhasilan: 14.9%
 `███░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 272 | 39 | 233 | 14.3% | -0.46% |
-| BUY | 136 | 16 | 120 | 11.8% | -0.60% |
-| SELL | 136 | 23 | 113 | 16.9% | -0.32% |
-| Searah trend H4 | 230 | 25 | 205 | 10.9% | -0.55% |
-| Melawan trend H4 | 42 | 14 | 28 | 33.3% | +0.04% |
+| Semua | 276 | 41 | 235 | 14.9% | -0.43% |
+| BUY | 138 | 18 | 120 | 13.0% | -0.52% |
+| SELL | 138 | 23 | 115 | 16.7% | -0.33% |
+| Searah trend H4 | 232 | 25 | 207 | 10.8% | -0.55% |
+| Melawan trend H4 | 44 | 16 | 28 | 36.4% | +0.24% |
 
 Lanjut sampai TP2: **11** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (96)
+## Sedang dipantau (97)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -90,13 +90,13 @@ Lanjut sampai TP2: **11** sinyal.
 | 29/12, 19.01 | HEMI | SELL | 0.00211 | 0.0021339 | 0.0020083 | 0.001893 | berjalan |
 | 29/12, 20.01 | ONDO | SELL | 0.1477 | 0.14922 | 0.14371 | 0.13861 | sudah TP1 |
 | 29/12, 22.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
-| 29/12, 23.01 | GTC | BUY | 0.08998 | 0.089171 | 0.094123 | 0.098687 | berjalan |
+| 29/12, 23.01 | GTC | BUY | 0.08998 | 0.089171 | 0.094123 | 0.098687 | sudah TP1 |
 | 29/12, 23.01 | QQQB | SELL | 679.07 | 680.01 | 674.77 | 669.91 | sudah TP1 |
 | 29/12, 23.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 29/12, 23.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 29/12, 23.01 | ASTR | SELL | 0.003579 | 0.0037464 | 0.0034694 | 0.0033271 | berjalan |
 | 30/12, 02.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
-| 30/12, 04.01 | MSTRB | BUY | 61.5 | 61.189 | 64.056 | 66.759 | berjalan |
+| 30/12, 04.01 | MSTRB | BUY | 61.5 | 61.189 | 64.056 | 66.759 | sudah TP1 |
 | 30/12, 04.01 | HOODB | BUY | 72.05 | 71.639 | 74.155 | 76.553 | berjalan |
 | 30/12, 05.01 | ENA | BUY | 0.1171 | 0.1154 | 0.12047 | 0.12502 | sudah TP1 |
 | 30/12, 05.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
@@ -108,18 +108,21 @@ Lanjut sampai TP2: **11** sinyal.
 | 30/12, 12.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 30/12, 12.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 30/12, 13.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
-| 30/12, 14.01 | LSK | SELL | 0.1123 | 0.11355 | 0.10389 | 0.095059 | berjalan |
 | 30/12, 14.01 | WLFI | SELL | 0.0063 | 0.00645 | 0.0056004 | 0.0048477 | berjalan |
-| 30/12, 15.01 | PORTAL | SELL | 0.01484 | 0.015001 | 0.014057 | 0.013161 | berjalan |
 | 30/12, 15.01 | AGLD | SELL | 0.1064 | 0.10862 | 0.097278 | 0.086973 | berjalan |
 | 30/12, 16.01 | KAVA | SELL | 0.02703 | 0.027106 | 0.026235 | 0.025423 | berjalan |
 | 30/12, 17.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 30/12, 17.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
+| 30/12, 18.01 | WLD | SELL | 0.252 | 0.25453 | 0.23336 | 0.21322 | berjalan |
+| 30/12, 18.01 | HOME | BUY | 0.01524 | 0.014381 | 0.018086 | 0.02101 | berjalan |
+| 30/12, 18.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 30/12, 15.01 | PORTAL | SELL | SL |
+| 30/12, 14.01 | LSK | SELL | SL |
 | 30/12, 16.01 | RAY | SELL | SL |
 | 30/12, 15.01 | DOGE | SELL | SL |
 | 30/12, 15.01 | COMP | SELL | SL |
@@ -148,5 +151,3 @@ Lanjut sampai TP2: **11** sinyal.
 | 30/12, 02.01 | GIGGLE | SELL | SL |
 | 30/12, 01.01 | MANTA | SELL | SL |
 | 30/12, 01.01 | ZEN | SELL | SL |
-| 30/12, 00.01 | ASTER | SELL | SL |
-| 29/12, 12.01 | AR | SELL | SL |
