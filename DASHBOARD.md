@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 15.0%
+## Keberhasilan: 14.9%
 `███░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 287 | 43 | 244 | 15.0% | -0.43% |
-| BUY | 141 | 18 | 123 | 12.8% | -0.56% |
+| Semua | 289 | 43 | 246 | 14.9% | -0.43% |
+| BUY | 143 | 18 | 125 | 12.6% | -0.56% |
 | SELL | 146 | 25 | 121 | 17.1% | -0.30% |
-| Searah trend H4 | 241 | 26 | 215 | 10.8% | -0.56% |
-| Melawan trend H4 | 46 | 17 | 29 | 37.0% | +0.28% |
+| Searah trend H4 | 242 | 26 | 216 | 10.7% | -0.56% |
+| Melawan trend H4 | 47 | 17 | 30 | 36.2% | +0.27% |
 
 Lanjut sampai TP2: **13** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (99)
+## Sedang dipantau (102)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -115,14 +115,19 @@ Lanjut sampai TP2: **13** sinyal.
 | 30/12, 23.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 30/12, 23.01 | MSTRB | SELL | 64.47 | 65.639 | 62.155 | 59.661 | berjalan |
 | 31/12, 00.01 | WLD | SELL | 0.2522 | 0.25435 | 0.23292 | 0.21278 | berjalan |
-| 31/12, 00.01 | BEB | BUY | 210.58 | 208.11 | 228.16 | 247.01 | berjalan |
-| 31/12, 00.01 | METAB | BUY | 709.67 | 708.12 | 718.48 | 727.73 | berjalan |
 | 31/12, 00.01 | KAVA | SELL | 0.02675 | 0.026987 | 0.026092 | 0.025281 | berjalan |
+| 31/12, 01.01 | ARB | SELL | 0.0959 | 0.097068 | 0.092653 | 0.088673 | berjalan |
+| 31/12, 01.01 | RAY | SELL | 1.2539 | 1.2656 | 1.2194 | 1.1819 | berjalan |
+| 31/12, 01.01 | DOGE | SELL | 0.0463 | 0.046648 | 0.045409 | 0.044304 | berjalan |
+| 31/12, 01.01 | ONDO | SELL | 0.144 | 0.14584 | 0.13931 | 0.13391 | berjalan |
+| 31/12, 01.01 | SHAZB | BUY | 30.2 | 29.241 | 32.328 | 34.364 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 31/12, 00.01 | METAB | BUY | SL |
+| 31/12, 00.01 | BEB | BUY | SL |
 | 30/12, 22.01 | SHAZB | SELL | TP2 |
 | 30/12, 21.01 | VIRTUAL | SELL | SL |
 | 30/12, 21.01 | ASTSB | BUY | SL |
@@ -151,5 +156,3 @@ Lanjut sampai TP2: **13** sinyal.
 | 30/12, 14.01 | BERA | SELL | SL |
 | 29/12, 04.01 | ZK | BUY | TP2 |
 | 30/12, 14.01 | W | SELL | SL |
-| 30/12, 01.01 | FIL | SELL | SL |
-| 29/12, 22.01 | ACT | SELL | SL |
