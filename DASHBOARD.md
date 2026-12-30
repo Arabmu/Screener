@@ -5,17 +5,17 @@
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 280 | 41 | 239 | 14.6% | -0.45% |
+| Semua | 281 | 41 | 240 | 14.6% | -0.45% |
 | BUY | 139 | 18 | 121 | 12.9% | -0.56% |
-| SELL | 141 | 23 | 118 | 16.3% | -0.34% |
-| Searah trend H4 | 236 | 25 | 211 | 10.6% | -0.58% |
+| SELL | 142 | 23 | 119 | 16.2% | -0.35% |
+| Searah trend H4 | 237 | 25 | 212 | 10.5% | -0.58% |
 | Melawan trend H4 | 44 | 16 | 28 | 36.4% | +0.24% |
 
 Lanjut sampai TP2: **12** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (94)
+## Sedang dipantau (98)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -106,18 +106,23 @@ Lanjut sampai TP2: **12** sinyal.
 | 30/12, 12.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 30/12, 12.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 30/12, 13.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
-| 30/12, 14.01 | WLFI | SELL | 0.0063 | 0.00645 | 0.0056004 | 0.0048477 | berjalan |
 | 30/12, 15.01 | AGLD | SELL | 0.1064 | 0.10862 | 0.097278 | 0.086973 | berjalan |
 | 30/12, 17.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 30/12, 17.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 30/12, 18.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 30/12, 19.01 | GPS | SELL | 0.00666 | 0.0066907 | 0.006272 | 0.005872 | berjalan |
 | 30/12, 20.01 | SXT | SELL | 0.0064 | 0.0064418 | 0.0062364 | 0.0060551 | berjalan |
+| 30/12, 21.01 | ASTSB | BUY | 26.53 | 26.374 | 32.464 | 38.455 | berjalan |
+| 30/12, 21.01 | STRAX | SELL | 0.00565 | 0.0057086 | 0.0050301 | 0.004387 | berjalan |
+| 30/12, 21.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
+| 30/12, 21.01 | VIRTUAL | SELL | 0.307 | 0.31026 | 0.29632 | 0.28622 | berjalan |
+| 30/12, 21.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 30/12, 14.01 | WLFI | SELL | SL |
 | 30/12, 19.01 | ONDO | SELL | SL |
 | 30/12, 18.01 | HOME | BUY | SL |
 | 30/12, 18.01 | WLD | SELL | SL |
@@ -147,4 +152,3 @@ Lanjut sampai TP2: **12** sinyal.
 | 30/12, 11.01 | RARE | SELL | SL |
 | 30/12, 11.01 | MET | SELL | SL |
 | 30/12, 10.01 | SAND | SELL | SL |
-| 30/12, 10.01 | XTZ | SELL | SL |
