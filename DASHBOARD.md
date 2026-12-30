@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 15.1%
+## Keberhasilan: 14.8%
 `███░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 259 | 39 | 220 | 15.1% | -0.43% |
+| Semua | 263 | 39 | 224 | 14.8% | -0.44% |
 | BUY | 136 | 16 | 120 | 11.8% | -0.60% |
-| SELL | 123 | 23 | 100 | 18.7% | -0.24% |
-| Searah trend H4 | 217 | 25 | 192 | 11.5% | -0.52% |
+| SELL | 127 | 23 | 104 | 18.1% | -0.27% |
+| Searah trend H4 | 221 | 25 | 196 | 11.3% | -0.53% |
 | Melawan trend H4 | 42 | 14 | 28 | 33.3% | +0.04% |
 
 Lanjut sampai TP2: **9** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (102)
+## Sedang dipantau (103)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -85,21 +85,18 @@ Lanjut sampai TP2: **9** sinyal.
 | 29/12, 14.01 | MINA | SELL | 0.03553 | 0.035906 | 0.034533 | 0.033306 | sudah TP1 |
 | 29/12, 14.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 29/12, 16.01 | XLM | SELL | 0.1105 | 0.1118 | 0.10863 | 0.10616 | sudah TP1 |
-| 29/12, 17.01 | ACT | SELL | 0.00698 | 0.0070244 | 0.0066184 | 0.006226 | berjalan |
 | 29/12, 17.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 29/12, 18.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 29/12, 18.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 29/12, 19.01 | SOPH | SELL | 0.0005442 | 0.00055079 | 0.00050067 | 0.00045349 | berjalan |
 | 29/12, 19.01 | HEMI | SELL | 0.00211 | 0.0021339 | 0.0020083 | 0.001893 | berjalan |
 | 29/12, 20.01 | ONDO | SELL | 0.1477 | 0.14922 | 0.14371 | 0.13861 | sudah TP1 |
-| 29/12, 22.01 | ACT | SELL | 0.00695 | 0.0070069 | 0.0065995 | 0.0062071 | berjalan |
 | 29/12, 22.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 29/12, 23.01 | GTC | BUY | 0.08998 | 0.089171 | 0.094123 | 0.098687 | berjalan |
 | 29/12, 23.01 | QQQB | SELL | 679.07 | 680.01 | 674.77 | 669.91 | sudah TP1 |
 | 29/12, 23.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 29/12, 23.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 29/12, 23.01 | ASTR | SELL | 0.003579 | 0.0037464 | 0.0034694 | 0.0033271 | berjalan |
-| 30/12, 01.01 | FIL | SELL | 0.4349 | 0.44342 | 0.41164 | 0.38652 | berjalan |
 | 30/12, 02.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 30/12, 02.01 | OP | SELL | 0.0613 | 0.062229 | 0.059582 | 0.057409 | berjalan |
 | 30/12, 04.01 | MSTRB | BUY | 61.5 | 61.189 | 64.056 | 66.759 | berjalan |
@@ -120,12 +117,20 @@ Lanjut sampai TP2: **9** sinyal.
 | 30/12, 14.01 | BERA | SELL | 0.0679 | 0.068482 | 0.06507 | 0.062185 | berjalan |
 | 30/12, 14.01 | WLFI | SELL | 0.0063 | 0.00645 | 0.0056004 | 0.0048477 | berjalan |
 | 30/12, 14.01 | AXS | SELL | 0.526 | 0.52921 | 0.51052 | 0.49514 | berjalan |
-| 30/12, 14.01 | W | SELL | 0.00605 | 0.00612 | 0.0058057 | 0.0055255 | berjalan |
+| 30/12, 15.01 | PORTAL | SELL | 0.01484 | 0.015001 | 0.014057 | 0.013161 | berjalan |
+| 30/12, 15.01 | LINEA | SELL | 0.001665 | 0.0016902 | 0.0015562 | 0.0014387 | berjalan |
+| 30/12, 15.01 | AGLD | SELL | 0.1064 | 0.10862 | 0.097278 | 0.086973 | berjalan |
+| 30/12, 15.01 | COMP | SELL | 10 | 10.126 | 9.7581 | 9.4724 | berjalan |
+| 30/12, 15.01 | DOGE | SELL | 0.0465 | 0.046972 | 0.045672 | 0.044666 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 30/12, 14.01 | W | SELL | SL |
+| 30/12, 01.01 | FIL | SELL | SL |
+| 29/12, 22.01 | ACT | SELL | SL |
+| 29/12, 17.01 | ACT | SELL | SL |
 | 30/12, 13.01 | TREE | SELL | SL |
 | 30/12, 12.01 | XLM | SELL | SL |
 | 30/12, 12.01 | ORDI | SELL | SL |
@@ -152,7 +157,3 @@ Lanjut sampai TP2: **9** sinyal.
 | 30/12, 00.01 | ROBO | SELL | SL |
 | 29/12, 16.01 | BONK | SELL | SL |
 | 27/12, 21.46 | SAHARA | SELL | TP2 |
-| 30/12, 08.01 | AVA | SELL | SL |
-| 30/12, 08.01 | KAIA | SELL | SL |
-| 30/12, 08.01 | SHELL | SELL | SL |
-| 30/12, 05.01 | HOLO | BUY | SL |
