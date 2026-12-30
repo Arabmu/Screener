@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 14.7%
+## Keberhasilan: 14.6%
 `███░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 278 | 41 | 237 | 14.7% | -0.43% |
-| BUY | 138 | 18 | 120 | 13.0% | -0.52% |
-| SELL | 140 | 23 | 117 | 16.4% | -0.34% |
-| Searah trend H4 | 234 | 25 | 209 | 10.7% | -0.55% |
+| Semua | 280 | 41 | 239 | 14.6% | -0.45% |
+| BUY | 139 | 18 | 121 | 12.9% | -0.56% |
+| SELL | 141 | 23 | 118 | 16.3% | -0.34% |
+| Searah trend H4 | 236 | 25 | 211 | 10.6% | -0.58% |
 | Melawan trend H4 | 44 | 16 | 28 | 36.4% | +0.24% |
 
 Lanjut sampai TP2: **12** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (95)
+## Sedang dipantau (94)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -110,15 +110,16 @@ Lanjut sampai TP2: **12** sinyal.
 | 30/12, 15.01 | AGLD | SELL | 0.1064 | 0.10862 | 0.097278 | 0.086973 | berjalan |
 | 30/12, 17.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 30/12, 17.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
-| 30/12, 18.01 | HOME | BUY | 0.01524 | 0.014381 | 0.018086 | 0.02101 | berjalan |
 | 30/12, 18.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 30/12, 19.01 | GPS | SELL | 0.00666 | 0.0066907 | 0.006272 | 0.005872 | berjalan |
-| 30/12, 19.01 | ONDO | SELL | 0.1458 | 0.1463 | 0.14032 | 0.13492 | berjalan |
+| 30/12, 20.01 | SXT | SELL | 0.0064 | 0.0064418 | 0.0062364 | 0.0060551 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 30/12, 19.01 | ONDO | SELL | SL |
+| 30/12, 18.01 | HOME | BUY | SL |
 | 30/12, 18.01 | WLD | SELL | SL |
 | 30/12, 16.01 | KAVA | SELL | SL |
 | 30/12, 05.01 | ENA | BUY | TP2 |
@@ -147,5 +148,3 @@ Lanjut sampai TP2: **12** sinyal.
 | 30/12, 11.01 | MET | SELL | SL |
 | 30/12, 10.01 | SAND | SELL | SL |
 | 30/12, 10.01 | XTZ | SELL | SL |
-| 30/12, 09.01 | XPL | SELL | SL |
-| 30/12, 07.01 | ASTER | SELL | SL |
