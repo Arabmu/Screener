@@ -5,10 +5,10 @@
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 329 | 52 | 277 | 15.8% | -0.31% |
-| BUY | 147 | 19 | 128 | 12.9% | -0.53% |
+| Semua | 330 | 52 | 278 | 15.8% | -0.31% |
+| BUY | 148 | 19 | 129 | 12.8% | -0.53% |
 | SELL | 182 | 33 | 149 | 18.1% | -0.13% |
-| Searah trend H4 | 277 | 33 | 244 | 11.9% | -0.46% |
+| Searah trend H4 | 278 | 33 | 245 | 11.9% | -0.46% |
 | Melawan trend H4 | 52 | 19 | 33 | 36.5% | +0.51% |
 
 Lanjut sampai TP2: **20** sinyal.
@@ -117,14 +117,15 @@ Lanjut sampai TP2: **20** sinyal.
 | 31/12, 17.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 31/12, 17.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 31/12, 17.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
-| 31/12, 18.01 | BOME | BUY | 0.0004483 | 0.00044554 | 0.0004655 | 0.0004842 | berjalan |
 | 31/12, 19.01 | RKLBB | SELL | 53.63 | 53.75 | 49.765 | 45.876 | berjalan |
 | 31/12, 19.01 | CRCLB | SELL | 45.14 | 45.382 | 43.768 | 42.322 | berjalan |
+| 31/12, 20.01 | INIT | SELL | 0.2223 | 0.22549 | 0.19842 | 0.17324 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 31/12, 18.01 | BOME | BUY | SL |
 | 31/12, 00.01 | KAVA | SELL | TP2 |
 | 31/12, 17.01 | RESOLV | SELL | SL |
 | 31/12, 15.01 | FET | SELL | SL |
@@ -154,4 +155,3 @@ Lanjut sampai TP2: **20** sinyal.
 | 30/12, 20.01 | SXT | SELL | TP1 lalu SL |
 | 30/12, 15.01 | AGLD | SELL | SL |
 | 30/12, 04.01 | MSTRB | BUY | TP2 |
-| 29/12, 13.01 | RENDER | SELL | TP1 lalu SL |
