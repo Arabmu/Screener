@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 16.0%
+## Keberhasilan: 15.9%
 `███░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 319 | 51 | 268 | 16.0% | -0.34% |
+| Semua | 320 | 51 | 269 | 15.9% | -0.34% |
 | BUY | 147 | 19 | 128 | 12.9% | -0.53% |
-| SELL | 172 | 32 | 140 | 18.6% | -0.17% |
-| Searah trend H4 | 269 | 33 | 236 | 12.3% | -0.45% |
+| SELL | 173 | 32 | 141 | 18.5% | -0.17% |
+| Searah trend H4 | 270 | 33 | 237 | 12.2% | -0.45% |
 | Melawan trend H4 | 50 | 18 | 32 | 36.0% | +0.29% |
 
 Lanjut sampai TP2: **18** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (93)
+## Sedang dipantau (94)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -107,16 +107,18 @@ Lanjut sampai TP2: **18** sinyal.
 | 31/12, 07.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 31/12, 08.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 31/12, 10.01 | TKO | SELL | 0.0291 | 0.029718 | 0.027951 | 0.026464 | berjalan |
-| 31/12, 12.01 | GPS | SELL | 0.00658 | 0.00663 | 0.0061686 | 0.0057686 | berjalan |
 | 31/12, 12.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 31/12, 12.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 31/12, 13.01 | ROSE | SELL | 0.00324 | 0.0032968 | 0.0030544 | 0.0028378 | berjalan |
 | 31/12, 13.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
+| 31/12, 14.01 | ZKP | SELL | 0.0232 | 0.023293 | 0.020985 | 0.018767 | berjalan |
+| 31/12, 14.01 | ZEN | SELL | 3.891 | 3.9436 | 3.5834 | 3.2559 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 31/12, 12.01 | GPS | SELL | SL |
 | 31/12, 10.01 | LISTA | SELL | SL |
 | 29/12, 14.01 | GMX | SELL | SL |
 | 31/12, 11.01 | HYPE | SELL | SL |
@@ -146,4 +148,3 @@ Lanjut sampai TP2: **18** sinyal.
 | 31/12, 01.01 | ARB | SELL | SL |
 | 31/12, 00.01 | WLD | SELL | SL |
 | 31/12, 01.01 | ONDO | SELL | TP1 lalu SL |
-| 29/12, 12.01 | POL | SELL | TP1 lalu SL |
