@@ -1,15 +1,15 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 16.2%
+## Keberhasilan: 16.4%
 `███░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 352 | 57 | 295 | 16.2% | -0.27% |
+| Semua | 353 | 58 | 295 | 16.4% | -0.26% |
 | BUY | 158 | 20 | 138 | 12.7% | -0.51% |
-| SELL | 194 | 37 | 157 | 19.1% | -0.07% |
+| SELL | 195 | 38 | 157 | 19.5% | -0.06% |
 | Searah trend H4 | 294 | 37 | 257 | 12.6% | -0.42% |
-| Melawan trend H4 | 58 | 20 | 38 | 34.5% | +0.46% |
+| Melawan trend H4 | 59 | 21 | 38 | 35.6% | +0.51% |
 
 Lanjut sampai TP2: **21** sinyal.
 
@@ -118,7 +118,7 @@ Lanjut sampai TP2: **21** sinyal.
 | 01/01, 01.01 | EGLD | BUY | 2.407 | 2.3913 | 2.5696 | 2.7311 | berjalan |
 | 01/01, 02.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 01/01, 02.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
-| 01/01, 02.01 | GLM | SELL | 0.0788 | 0.080421 | 0.076096 | 0.072534 | berjalan |
+| 01/01, 02.01 | GLM | SELL | 0.0788 | 0.080421 | 0.076096 | 0.072534 | sudah TP1 |
 | 01/01, 02.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 01/01, 03.01 | MIRA | BUY | 0.02547 | 0.025262 | 0.0262 | 0.027069 | berjalan |
 | 01/01, 04.01 | FLOKI | BUY | 0.00001445 | 0.000014376 | 0.000017452 | 0.000020459 | berjalan |
