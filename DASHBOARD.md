@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 15.6%
+## Keberhasilan: 15.5%
 `███░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 326 | 51 | 275 | 15.6% | -0.35% |
+| Semua | 328 | 51 | 277 | 15.5% | -0.35% |
 | BUY | 147 | 19 | 128 | 12.9% | -0.53% |
-| SELL | 179 | 32 | 147 | 17.9% | -0.20% |
-| Searah trend H4 | 275 | 33 | 242 | 12.0% | -0.46% |
+| SELL | 181 | 32 | 149 | 17.7% | -0.21% |
+| Searah trend H4 | 277 | 33 | 244 | 11.9% | -0.46% |
 | Melawan trend H4 | 51 | 18 | 33 | 35.3% | +0.26% |
 
 Lanjut sampai TP2: **19** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (101)
+## Sedang dipantau (100)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -108,23 +108,24 @@ Lanjut sampai TP2: **19** sinyal.
 | 31/12, 13.01 | ROSE | SELL | 0.00324 | 0.0032968 | 0.0030544 | 0.0028378 | berjalan |
 | 31/12, 13.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 31/12, 15.01 | SKY | SELL | 0.04446 | 0.044783 | 0.041414 | 0.038226 | berjalan |
-| 31/12, 15.01 | FET | SELL | 0.074 | 0.074729 | 0.068855 | 0.063275 | berjalan |
 | 31/12, 15.01 | CRCLB | SELL | 45.21 | 45.501 | 43.918 | 42.472 | berjalan |
 | 31/12, 15.01 | THETA | BUY | 0.0991 | 0.096279 | 0.10163 | 0.10478 | berjalan |
 | 31/12, 16.01 | COINB | SELL | 97.45 | 97.772 | 94.487 | 91.338 | berjalan |
 | 31/12, 16.01 | PORTO | SELL | 0.301 | 0.30921 | 0.26277 | 0.22148 | berjalan |
 | 31/12, 16.01 | INIT | SELL | 0.2266 | 0.23379 | 0.20272 | 0.17754 | berjalan |
 | 31/12, 16.01 | MINA | SELL | 0.05047 | 0.054948 | 0.04377 | 0.034525 | berjalan |
-| 31/12, 17.01 | RESOLV | SELL | 0.00673 | 0.00677 | 0.0062646 | 0.0057965 | berjalan |
 | 31/12, 17.01 | HOODB | SELL | 71.79 | 72.006 | 70.28 | 68.647 | berjalan |
 | 31/12, 17.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 31/12, 17.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 31/12, 17.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
+| 31/12, 18.01 | BOME | BUY | 0.0004483 | 0.00044554 | 0.0004655 | 0.0004842 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 31/12, 17.01 | RESOLV | SELL | SL |
+| 31/12, 15.01 | FET | SELL | SL |
 | 31/12, 15.01 | ZRO | SELL | SL |
 | 31/12, 14.01 | ZEN | SELL | SL |
 | 30/12, 19.01 | GPS | SELL | SL |
@@ -153,5 +154,3 @@ Lanjut sampai TP2: **19** sinyal.
 | 30/12, 04.01 | MSTRB | BUY | TP2 |
 | 29/12, 13.01 | RENDER | SELL | TP1 lalu SL |
 | 29/12, 01.01 | LUNA | BUY | TP2 |
-| 31/12, 06.01 | BEB | BUY | SL |
-| 31/12, 06.01 | DOGE | SELL | SL |
