@@ -15,7 +15,7 @@ Lanjut sampai TP2: **18** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (93)
+## Sedang dipantau (94)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Lanjut sampai TP2: **18** sinyal.
 | 31/12, 08.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 31/12, 10.01 | LISTA | SELL | 0.0795 | 0.080346 | 0.077608 | 0.075408 | berjalan |
 | 31/12, 10.01 | TKO | SELL | 0.0291 | 0.029718 | 0.027951 | 0.026464 | berjalan |
+| 31/12, 11.01 | HYPE | SELL | 68.71 | 69.246 | 65.835 | 62.985 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
