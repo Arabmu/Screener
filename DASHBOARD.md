@@ -15,7 +15,7 @@ Lanjut sampai TP2: **21** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (102)
+## Sedang dipantau (105)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -121,6 +121,9 @@ Lanjut sampai TP2: **21** sinyal.
 | 01/01, 02.01 | GLM | SELL | 0.0788 | 0.080421 | 0.076096 | 0.072534 | berjalan |
 | 01/01, 02.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 01/01, 03.01 | MIRA | BUY | 0.02547 | 0.025262 | 0.0262 | 0.027069 | berjalan |
+| 01/01, 04.01 | FLOKI | BUY | 0.00001445 | 0.000014376 | 0.000017452 | 0.000020459 | berjalan |
+| 01/01, 04.01 | CATI | SELL | 0.0397 | 0.040066 | 0.030555 | 0.021428 | berjalan |
+| 01/01, 04.01 | PORTO | BUY | 0.275 | 0.26998 | 0.29186 | 0.31195 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
