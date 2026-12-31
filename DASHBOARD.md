@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 15.4%
+## Keberhasilan: 15.5%
 `███░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 338 | 52 | 286 | 15.4% | -0.32% |
-| BUY | 150 | 19 | 131 | 12.7% | -0.53% |
-| SELL | 188 | 33 | 155 | 17.6% | -0.14% |
-| Searah trend H4 | 286 | 33 | 253 | 11.5% | -0.47% |
-| Melawan trend H4 | 52 | 19 | 33 | 36.5% | +0.51% |
+| Semua | 342 | 53 | 289 | 15.5% | -0.31% |
+| BUY | 152 | 19 | 133 | 12.5% | -0.55% |
+| SELL | 190 | 34 | 156 | 17.9% | -0.13% |
+| Searah trend H4 | 289 | 34 | 255 | 11.8% | -0.45% |
+| Melawan trend H4 | 53 | 19 | 34 | 35.8% | +0.44% |
 
-Lanjut sampai TP2: **20** sinyal.
+Lanjut sampai TP2: **21** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (101)
+## Sedang dipantau (100)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -41,7 +41,6 @@ Lanjut sampai TP2: **20** sinyal.
 | 28/12, 02.46 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 28/12, 02.46 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 28/12, 04.31 | TKO | SELL | 0.0297 | 0.030089 | 0.028428 | 0.027013 | sudah TP1 |
-| 28/12, 04.31 | BEAMX | SELL | 0.003455 | 0.0035398 | 0.0033491 | 0.0032068 | sudah TP1 |
 | 28/12, 06.46 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 28/12, 06.46 | MLN | BUY | 1.67 | 1.5825 | 1.9375 | 2.2275 | berjalan |
 | 28/12, 06.46 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
@@ -96,18 +95,15 @@ Lanjut sampai TP2: **20** sinyal.
 | 31/12, 02.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 31/12, 02.01 | ROSE | BUY | 0.00295 | 0.0028246 | 0.0031355 | 0.0033268 | sudah TP1 |
 | 31/12, 04.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
-| 31/12, 06.01 | AEVO | BUY | 0.01445 | 0.014376 | 0.016666 | 0.018894 | berjalan |
 | 31/12, 07.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 31/12, 07.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 31/12, 08.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 31/12, 10.01 | TKO | SELL | 0.0291 | 0.029718 | 0.027951 | 0.026464 | berjalan |
 | 31/12, 12.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 31/12, 12.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
-| 31/12, 13.01 | ROSE | SELL | 0.00324 | 0.0032968 | 0.0030544 | 0.0028378 | berjalan |
+| 31/12, 13.01 | ROSE | SELL | 0.00324 | 0.0032968 | 0.0030544 | 0.0028378 | sudah TP1 |
 | 31/12, 13.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 31/12, 15.01 | SKY | SELL | 0.04446 | 0.044783 | 0.041414 | 0.038226 | berjalan |
-| 31/12, 15.01 | THETA | BUY | 0.0991 | 0.096279 | 0.10163 | 0.10478 | berjalan |
-| 31/12, 16.01 | PORTO | SELL | 0.301 | 0.30921 | 0.26277 | 0.22148 | berjalan |
 | 31/12, 16.01 | INIT | SELL | 0.2266 | 0.23379 | 0.20272 | 0.17754 | berjalan |
 | 31/12, 16.01 | MINA | SELL | 0.05047 | 0.054948 | 0.04377 | 0.034525 | sudah TP1 |
 | 31/12, 17.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
@@ -120,11 +116,18 @@ Lanjut sampai TP2: **20** sinyal.
 | 31/12, 23.01 | FET | SELL | 0.0734 | 0.074793 | 0.067534 | 0.061296 | berjalan |
 | 31/12, 23.01 | TSMB | BUY | 341.18 | 339.18 | 345.61 | 350.91 | berjalan |
 | 31/12, 23.01 | COINB | SELL | 97.14 | 98.979 | 94.176 | 91.027 | berjalan |
+| 01/01, 00.01 | TQQQB | BUY | 50.03 | 49.693 | 51.835 | 53.793 | berjalan |
+| 01/01, 00.01 | QQQB | BUY | 662.91 | 661.3 | 670.36 | 678.59 | berjalan |
+| 01/01, 00.01 | ANTB | BUY | 145.16 | 143.21 | 150.46 | 157.03 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 31/12, 16.01 | PORTO | SELL | SL |
+| 31/12, 15.01 | THETA | BUY | SL |
+| 31/12, 06.01 | AEVO | BUY | SL |
+| 28/12, 04.31 | BEAMX | SELL | TP2 |
 | 31/12, 22.01 | BOME | BUY | SL |
 | 31/12, 21.01 | KORUB | SELL | SL |
 | 31/12, 19.01 | CRCLB | SELL | SL |
@@ -151,7 +154,3 @@ Lanjut sampai TP2: **20** sinyal.
 | 30/12, 09.01 | BARD | SELL | SL |
 | 28/12, 10.31 | CKB | SELL | TP1 lalu SL |
 | 28/12, 06.31 | CKB | SELL | TP1 lalu SL |
-| 31/12, 09.01 | HBAR | SELL | SL |
-| 31/12, 09.01 | COINB | SELL | SL |
-| 31/12, 07.01 | NEAR | SELL | SL |
-| 31/12, 08.01 | XLM | SELL | SL |
