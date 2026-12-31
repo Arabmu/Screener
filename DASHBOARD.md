@@ -5,17 +5,17 @@
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 305 | 51 | 254 | 16.7% | -0.30% |
-| BUY | 146 | 19 | 127 | 13.0% | -0.53% |
+| Semua | 306 | 51 | 255 | 16.7% | -0.30% |
+| BUY | 147 | 19 | 128 | 12.9% | -0.53% |
 | SELL | 159 | 32 | 127 | 20.1% | -0.09% |
-| Searah trend H4 | 257 | 33 | 224 | 12.8% | -0.43% |
+| Searah trend H4 | 258 | 33 | 225 | 12.8% | -0.43% |
 | Melawan trend H4 | 48 | 18 | 30 | 37.5% | +0.39% |
 
 Lanjut sampai TP2: **16** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (101)
+## Sedang dipantau (103)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -113,18 +113,21 @@ Lanjut sampai TP2: **16** sinyal.
 | 31/12, 02.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 31/12, 02.01 | ROSE | BUY | 0.00295 | 0.0028246 | 0.0031355 | 0.0033268 | sudah TP1 |
 | 31/12, 04.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
-| 31/12, 06.01 | BEB | BUY | 209.83 | 209.34 | 228.75 | 247.6 | berjalan |
 | 31/12, 06.01 | AEVO | BUY | 0.01445 | 0.014376 | 0.016666 | 0.018894 | berjalan |
 | 31/12, 07.01 | DYM | SELL | 0.00817 | 0.0082479 | 0.0055263 | 0.0028578 | berjalan |
 | 31/12, 07.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 31/12, 07.01 | NEAR | SELL | 2.558 | 2.6131 | 2.4274 | 2.2808 | berjalan |
 | 31/12, 07.01 | MSTRB | SELL | 64.25 | 65.139 | 62.635 | 60.385 | berjalan |
 | 31/12, 07.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
+| 31/12, 08.01 | WAL | SELL | 0.01837 | 0.018533 | 0.01744 | 0.016411 | berjalan |
+| 31/12, 08.01 | XLM | SELL | 0.1084 | 0.10907 | 0.10598 | 0.10322 | berjalan |
+| 31/12, 08.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 31/12, 06.01 | BEB | BUY | SL |
 | 31/12, 06.01 | DOGE | SELL | SL |
 | 31/12, 06.01 | XRP | SELL | SL |
 | 31/12, 06.01 | DIA | SELL | SL |
@@ -154,4 +157,3 @@ Lanjut sampai TP2: **16** sinyal.
 | 30/12, 19.01 | ONDO | SELL | SL |
 | 30/12, 18.01 | HOME | BUY | SL |
 | 30/12, 18.01 | WLD | SELL | SL |
-| 30/12, 16.01 | KAVA | SELL | SL |
