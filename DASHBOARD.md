@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 16.3%
+## Keberhasilan: 16.2%
 `███░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 312 | 51 | 261 | 16.3% | -0.32% |
+| Semua | 315 | 51 | 264 | 16.2% | -0.33% |
 | BUY | 147 | 19 | 128 | 12.9% | -0.53% |
-| SELL | 165 | 32 | 133 | 19.4% | -0.13% |
-| Searah trend H4 | 264 | 33 | 231 | 12.5% | -0.45% |
-| Melawan trend H4 | 48 | 18 | 30 | 37.5% | +0.39% |
+| SELL | 168 | 32 | 136 | 19.0% | -0.15% |
+| Searah trend H4 | 266 | 33 | 233 | 12.4% | -0.45% |
+| Melawan trend H4 | 49 | 18 | 31 | 36.7% | +0.34% |
 
 Lanjut sampai TP2: **18** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (94)
+## Sedang dipantau (93)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -108,16 +108,18 @@ Lanjut sampai TP2: **18** sinyal.
 | 31/12, 04.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 31/12, 06.01 | AEVO | BUY | 0.01445 | 0.014376 | 0.016666 | 0.018894 | berjalan |
 | 31/12, 07.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
-| 31/12, 07.01 | NEAR | SELL | 2.558 | 2.6131 | 2.4274 | 2.2808 | berjalan |
 | 31/12, 07.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 31/12, 08.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
-| 31/12, 09.01 | COINB | SELL | 96.82 | 97.369 | 93.87 | 90.764 | berjalan |
-| 31/12, 09.01 | HBAR | SELL | 0.04604 | 0.046341 | 0.044698 | 0.043354 | berjalan |
+| 31/12, 10.01 | LISTA | SELL | 0.0795 | 0.080346 | 0.077608 | 0.075408 | berjalan |
+| 31/12, 10.01 | TKO | SELL | 0.0291 | 0.029718 | 0.027951 | 0.026464 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 31/12, 09.01 | HBAR | SELL | SL |
+| 31/12, 09.01 | COINB | SELL | SL |
+| 31/12, 07.01 | NEAR | SELL | SL |
 | 31/12, 08.01 | XLM | SELL | SL |
 | 31/12, 08.01 | WAL | SELL | SL |
 | 31/12, 07.01 | MSTRB | SELL | SL |
@@ -145,6 +147,3 @@ Lanjut sampai TP2: **18** sinyal.
 | 29/12, 14.01 | ONDO | SELL | TP2 |
 | 31/12, 01.01 | SHAZB | BUY | SL |
 | 29/12, 23.01 | QQQB | SELL | TP2 |
-| 29/12, 02.01 | CKB | BUY | TP1 lalu SL |
-| 31/12, 00.01 | METAB | BUY | SL |
-| 31/12, 00.01 | BEB | BUY | SL |
