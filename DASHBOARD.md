@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 15.7%
+## Keberhasilan: 16.2%
 `███░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 350 | 55 | 295 | 15.7% | -0.30% |
-| BUY | 157 | 19 | 138 | 12.1% | -0.55% |
-| SELL | 193 | 36 | 157 | 18.7% | -0.09% |
-| Searah trend H4 | 293 | 36 | 257 | 12.3% | -0.43% |
-| Melawan trend H4 | 57 | 19 | 38 | 33.3% | +0.36% |
+| Semua | 352 | 57 | 295 | 16.2% | -0.27% |
+| BUY | 158 | 20 | 138 | 12.7% | -0.51% |
+| SELL | 194 | 37 | 157 | 19.1% | -0.07% |
+| Searah trend H4 | 294 | 37 | 257 | 12.6% | -0.42% |
+| Melawan trend H4 | 58 | 20 | 38 | 34.5% | +0.46% |
 
 Lanjut sampai TP2: **21** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (105)
+## Sedang dipantau (110)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -98,7 +98,7 @@ Lanjut sampai TP2: **21** sinyal.
 | 31/12, 07.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 31/12, 07.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 31/12, 08.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
-| 31/12, 10.01 | TKO | SELL | 0.0291 | 0.029718 | 0.027951 | 0.026464 | berjalan |
+| 31/12, 10.01 | TKO | SELL | 0.0291 | 0.029718 | 0.027951 | 0.026464 | sudah TP1 |
 | 31/12, 12.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 31/12, 12.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 31/12, 13.01 | ROSE | SELL | 0.00324 | 0.0032968 | 0.0030544 | 0.0028378 | sudah TP1 |
@@ -123,7 +123,12 @@ Lanjut sampai TP2: **21** sinyal.
 | 01/01, 03.01 | MIRA | BUY | 0.02547 | 0.025262 | 0.0262 | 0.027069 | berjalan |
 | 01/01, 04.01 | FLOKI | BUY | 0.00001445 | 0.000014376 | 0.000017452 | 0.000020459 | berjalan |
 | 01/01, 04.01 | CATI | SELL | 0.0397 | 0.040066 | 0.030555 | 0.021428 | berjalan |
-| 01/01, 04.01 | PORTO | BUY | 0.275 | 0.26998 | 0.29186 | 0.31195 | berjalan |
+| 01/01, 04.01 | PORTO | BUY | 0.275 | 0.26998 | 0.29186 | 0.31195 | sudah TP1 |
+| 01/01, 05.01 | STRAX | BUY | 0.00554 | 0.0054921 | 0.0062154 | 0.0068801 | berjalan |
+| 01/01, 05.01 | BANANA | BUY | 4.166 | 3.9746 | 6.235 | 8.3671 | berjalan |
+| 01/01, 05.01 | JUP | BUY | 0.1873 | 0.1861 | 0.19982 | 0.21253 | berjalan |
+| 01/01, 05.01 | KORUB | SELL | 5.73 | 5.7814 | 5.4526 | 5.1497 | berjalan |
+| 01/01, 05.01 | MEME | SELL | 0.000386 | 0.00039104 | 0.00036551 | 0.00034201 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
