@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 16.2%
+## Keberhasilan: 16.1%
 `███░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 315 | 51 | 264 | 16.2% | -0.33% |
+| Semua | 317 | 51 | 266 | 16.1% | -0.33% |
 | BUY | 147 | 19 | 128 | 12.9% | -0.53% |
-| SELL | 168 | 32 | 136 | 19.0% | -0.15% |
-| Searah trend H4 | 266 | 33 | 233 | 12.4% | -0.45% |
-| Melawan trend H4 | 49 | 18 | 31 | 36.7% | +0.34% |
+| SELL | 170 | 32 | 138 | 18.8% | -0.16% |
+| Searah trend H4 | 267 | 33 | 234 | 12.4% | -0.45% |
+| Melawan trend H4 | 50 | 18 | 32 | 36.0% | +0.29% |
 
 Lanjut sampai TP2: **18** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (94)
+## Sedang dipantau (93)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -45,12 +45,10 @@ Lanjut sampai TP2: **18** sinyal.
 | 28/12, 02.46 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 28/12, 04.31 | TKO | SELL | 0.0297 | 0.030089 | 0.028428 | 0.027013 | sudah TP1 |
 | 28/12, 04.31 | BEAMX | SELL | 0.003455 | 0.0035398 | 0.0033491 | 0.0032068 | sudah TP1 |
-| 28/12, 06.31 | CKB | SELL | 0.00126 | 0.0012739 | 0.0011251 | 0.00098457 | sudah TP1 |
 | 28/12, 06.46 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 28/12, 06.46 | MLN | BUY | 1.67 | 1.5825 | 1.9375 | 2.2275 | berjalan |
 | 28/12, 06.46 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 28/12, 06.46 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
-| 28/12, 10.31 | CKB | SELL | 0.001252 | 0.0012644 | 0.001119 | 0.00097849 | sudah TP1 |
 | 28/12, 10.46 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 28/12, 10.46 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 28/12, 10.46 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
@@ -88,7 +86,6 @@ Lanjut sampai TP2: **18** sinyal.
 | 30/12, 05.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 30/12, 06.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 30/12, 07.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
-| 30/12, 09.01 | BARD | SELL | 0.1053 | 0.10754 | 0.093558 | 0.081984 | berjalan |
 | 30/12, 09.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 30/12, 12.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 30/12, 12.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
@@ -112,12 +109,18 @@ Lanjut sampai TP2: **18** sinyal.
 | 31/12, 08.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 31/12, 10.01 | LISTA | SELL | 0.0795 | 0.080346 | 0.077608 | 0.075408 | berjalan |
 | 31/12, 10.01 | TKO | SELL | 0.0291 | 0.029718 | 0.027951 | 0.026464 | berjalan |
-| 31/12, 11.01 | HYPE | SELL | 68.71 | 69.246 | 65.835 | 62.985 | berjalan |
+| 31/12, 12.01 | GPS | SELL | 0.00658 | 0.00663 | 0.0061686 | 0.0057686 | berjalan |
+| 31/12, 12.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
+| 31/12, 12.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 31/12, 11.01 | HYPE | SELL | SL |
+| 30/12, 09.01 | BARD | SELL | SL |
+| 28/12, 10.31 | CKB | SELL | TP1 lalu SL |
+| 28/12, 06.31 | CKB | SELL | TP1 lalu SL |
 | 31/12, 09.01 | HBAR | SELL | SL |
 | 31/12, 09.01 | COINB | SELL | SL |
 | 31/12, 07.01 | NEAR | SELL | SL |
@@ -144,7 +147,3 @@ Lanjut sampai TP2: **18** sinyal.
 | 29/12, 12.01 | POL | SELL | TP1 lalu SL |
 | 29/12, 16.01 | XLM | SELL | TP2 |
 | 31/12, 03.01 | DODO | BUY | SL |
-| 28/12, 17.01 | APT | BUY | TP1 lalu SL |
-| 29/12, 14.01 | ONDO | SELL | TP2 |
-| 31/12, 01.01 | SHAZB | BUY | SL |
-| 29/12, 23.01 | QQQB | SELL | TP2 |
