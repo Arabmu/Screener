@@ -15,7 +15,7 @@ Lanjut sampai TP2: **19** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (96)
+## Sedang dipantau (101)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -115,6 +115,11 @@ Lanjut sampai TP2: **19** sinyal.
 | 31/12, 16.01 | PORTO | SELL | 0.301 | 0.30921 | 0.26277 | 0.22148 | berjalan |
 | 31/12, 16.01 | INIT | SELL | 0.2266 | 0.23379 | 0.20272 | 0.17754 | berjalan |
 | 31/12, 16.01 | MINA | SELL | 0.05047 | 0.054948 | 0.04377 | 0.034525 | berjalan |
+| 31/12, 17.01 | RESOLV | SELL | 0.00673 | 0.00677 | 0.0062646 | 0.0057965 | berjalan |
+| 31/12, 17.01 | HOODB | SELL | 71.79 | 72.006 | 70.28 | 68.647 | berjalan |
+| 31/12, 17.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
+| 31/12, 17.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
+| 31/12, 17.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
