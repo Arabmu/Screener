@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 15.8%
+## Keberhasilan: 15.7%
 `███░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 348 | 55 | 293 | 15.8% | -0.30% |
-| BUY | 156 | 19 | 137 | 12.2% | -0.55% |
-| SELL | 192 | 36 | 156 | 18.8% | -0.09% |
-| Searah trend H4 | 291 | 36 | 255 | 12.4% | -0.43% |
+| Semua | 350 | 55 | 295 | 15.7% | -0.30% |
+| BUY | 157 | 19 | 138 | 12.1% | -0.55% |
+| SELL | 193 | 36 | 157 | 18.7% | -0.09% |
+| Searah trend H4 | 293 | 36 | 257 | 12.3% | -0.43% |
 | Melawan trend H4 | 57 | 19 | 38 | 33.3% | +0.36% |
 
 Lanjut sampai TP2: **21** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (103)
+## Sedang dipantau (102)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -116,17 +116,18 @@ Lanjut sampai TP2: **21** sinyal.
 | 31/12, 23.01 | FET | SELL | 0.0734 | 0.074793 | 0.067534 | 0.061296 | berjalan |
 | 31/12, 23.01 | COINB | SELL | 97.14 | 98.979 | 94.176 | 91.027 | sudah TP1 |
 | 01/01, 01.01 | EGLD | BUY | 2.407 | 2.3913 | 2.5696 | 2.7311 | berjalan |
-| 01/01, 01.01 | AGLD | BUY | 0.1044 | 0.10372 | 0.1088 | 0.1132 | berjalan |
-| 01/01, 01.01 | LISTA | SELL | 0.0783 | 0.078775 | 0.076108 | 0.073908 | berjalan |
 | 01/01, 02.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 01/01, 02.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 01/01, 02.01 | GLM | SELL | 0.0788 | 0.080421 | 0.076096 | 0.072534 | berjalan |
 | 01/01, 02.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
+| 01/01, 03.01 | MIRA | BUY | 0.02547 | 0.025262 | 0.0262 | 0.027069 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 01/01, 01.01 | LISTA | SELL | SL |
+| 01/01, 01.01 | AGLD | BUY | SL |
 | 01/01, 00.01 | ANTB | BUY | SL |
 | 01/01, 00.01 | QQQB | BUY | SL |
 | 01/01, 00.01 | TQQQB | BUY | SL |
@@ -155,5 +156,3 @@ Lanjut sampai TP2: **21** sinyal.
 | 27/12, 21.31 | AXL | SELL | SL |
 | 27/12, 16.16 | AXL | SELL | SL |
 | 31/12, 12.01 | GPS | SELL | SL |
-| 31/12, 10.01 | LISTA | SELL | SL |
-| 29/12, 14.01 | GMX | SELL | SL |
