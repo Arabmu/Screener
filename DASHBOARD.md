@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 16.4%
+## Keberhasilan: 16.3%
 `███░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 366 | 60 | 306 | 16.4% | -0.25% |
+| Semua | 367 | 60 | 307 | 16.3% | -0.25% |
 | BUY | 165 | 21 | 144 | 12.7% | -0.50% |
-| SELL | 201 | 39 | 162 | 19.4% | -0.05% |
-| Searah trend H4 | 306 | 38 | 268 | 12.4% | -0.41% |
+| SELL | 202 | 39 | 163 | 19.3% | -0.05% |
+| Searah trend H4 | 307 | 38 | 269 | 12.4% | -0.41% |
 | Melawan trend H4 | 60 | 22 | 38 | 36.7% | +0.58% |
 
 Lanjut sampai TP2: **22** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (123)
+## Sedang dipantau (124)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -140,13 +140,15 @@ Lanjut sampai TP2: **22** sinyal.
 | 01/01, 18.01 | ROBO | BUY | 0.00268 | 0.0026525 | 0.0029436 | 0.0032203 | berjalan |
 | 01/01, 18.01 | PENGU | BUY | 0.003543 | 0.0035073 | 0.0037937 | 0.0040436 | berjalan |
 | 01/01, 19.01 | TST | BUY | 0.00963 | 0.0095496 | 0.01094 | 0.012266 | berjalan |
-| 01/01, 19.01 | SKY | SELL | 0.04416 | 0.044383 | 0.041075 | 0.037865 | berjalan |
 | 01/01, 19.01 | PUMP | BUY | 0.003634 | 0.0036096 | 0.0039114 | 0.0041945 | berjalan |
+| 01/01, 20.01 | USUAL | SELL | 0.00967 | 0.0097211 | 0.0086738 | 0.0076428 | berjalan |
+| 01/01, 20.01 | BICO | SELL | 0.01131 | 0.012106 | 0.0092153 | 0.0066306 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 01/01, 19.01 | SKY | SELL | SL |
 | 01/01, 18.01 | BROCCOLI714 | BUY | SL |
 | 01/01, 18.01 | SAPIEN | SELL | SL |
 | 01/01, 02.01 | GLM | SELL | TP1 lalu SL |
@@ -176,4 +178,3 @@ Lanjut sampai TP2: **22** sinyal.
 | 31/12, 19.01 | RKLBB | SELL | SL |
 | 31/12, 17.01 | HOODB | SELL | SL |
 | 31/12, 16.01 | COINB | SELL | SL |
-| 31/12, 15.01 | CRCLB | SELL | SL |
