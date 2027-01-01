@@ -15,7 +15,7 @@ Lanjut sampai TP2: **22** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (130)
+## Sedang dipantau (132)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -149,6 +149,8 @@ Lanjut sampai TP2: **22** sinyal.
 | 01/01, 23.01 | BNB | BUY | 461.9 | 459.32 | 477.91 | 494.98 | berjalan |
 | 01/01, 23.01 | MUBARAK | BUY | 0.02665 | 0.026294 | 0.028347 | 0.030156 | berjalan |
 | 01/01, 23.01 | ZK | BUY | 0.00668 | 0.0065846 | 0.0069772 | 0.007291 | berjalan |
+| 02/01, 00.01 | SYN | SELL | 0.07092 | 0.071421 | 0.064728 | 0.058211 | berjalan |
+| 02/01, 00.01 | SKY | SELL | 0.04404 | 0.044313 | 0.040996 | 0.037786 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
