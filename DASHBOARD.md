@@ -5,17 +5,17 @@
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 355 | 59 | 296 | 16.6% | -0.25% |
+| Semua | 356 | 59 | 297 | 16.6% | -0.25% |
 | BUY | 160 | 21 | 139 | 13.1% | -0.49% |
-| SELL | 195 | 38 | 157 | 19.5% | -0.06% |
-| Searah trend H4 | 296 | 38 | 258 | 12.8% | -0.40% |
+| SELL | 196 | 38 | 158 | 19.4% | -0.06% |
+| Searah trend H4 | 297 | 38 | 259 | 12.8% | -0.40% |
 | Melawan trend H4 | 59 | 21 | 38 | 35.6% | +0.51% |
 
 Lanjut sampai TP2: **22** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (113)
+## Sedang dipantau (112)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -126,7 +126,6 @@ Lanjut sampai TP2: **22** sinyal.
 | 01/01, 05.01 | STRAX | BUY | 0.00554 | 0.0054921 | 0.0062154 | 0.0068801 | berjalan |
 | 01/01, 05.01 | BANANA | BUY | 4.166 | 3.9746 | 6.235 | 8.3671 | berjalan |
 | 01/01, 05.01 | JUP | BUY | 0.1873 | 0.1861 | 0.19982 | 0.21253 | berjalan |
-| 01/01, 05.01 | KORUB | SELL | 5.73 | 5.7814 | 5.4526 | 5.1497 | berjalan |
 | 01/01, 05.01 | MEME | SELL | 0.000386 | 0.00039104 | 0.00036551 | 0.00034201 | berjalan |
 | 01/01, 07.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 01/01, 07.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
@@ -137,6 +136,7 @@ Lanjut sampai TP2: **22** sinyal.
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 01/01, 05.01 | KORUB | SELL | SL |
 | 01/01, 09.01 | FLOKI | BUY | SL |
 | 01/01, 03.01 | MIRA | BUY | TP2 |
 | 01/01, 01.01 | LISTA | SELL | SL |
@@ -166,4 +166,3 @@ Lanjut sampai TP2: **22** sinyal.
 | 30/12, 19.01 | GPS | SELL | SL |
 | 28/12, 00.16 | LUNC | SELL | TP2 |
 | 31/12, 14.01 | ZKP | SELL | SL |
-| 27/12, 21.31 | AXL | SELL | SL |
