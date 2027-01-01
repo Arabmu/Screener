@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 16.3%
+## Keberhasilan: 16.6%
 `███░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 367 | 60 | 307 | 16.3% | -0.25% |
-| BUY | 165 | 21 | 144 | 12.7% | -0.50% |
+| Semua | 368 | 61 | 307 | 16.6% | -0.23% |
+| BUY | 166 | 22 | 144 | 13.3% | -0.45% |
 | SELL | 202 | 39 | 163 | 19.3% | -0.05% |
-| Searah trend H4 | 307 | 38 | 269 | 12.4% | -0.41% |
+| Searah trend H4 | 308 | 39 | 269 | 12.7% | -0.39% |
 | Melawan trend H4 | 60 | 22 | 38 | 36.7% | +0.58% |
 
 Lanjut sampai TP2: **22** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (124)
+## Sedang dipantau (127)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -123,7 +123,7 @@ Lanjut sampai TP2: **22** sinyal.
 | 01/01, 04.01 | PORTO | BUY | 0.275 | 0.26998 | 0.29186 | 0.31195 | sudah TP1 |
 | 01/01, 05.01 | STRAX | BUY | 0.00554 | 0.0054921 | 0.0062154 | 0.0068801 | berjalan |
 | 01/01, 05.01 | BANANA | BUY | 4.166 | 3.9746 | 6.235 | 8.3671 | berjalan |
-| 01/01, 05.01 | JUP | BUY | 0.1873 | 0.1861 | 0.19982 | 0.21253 | berjalan |
+| 01/01, 05.01 | JUP | BUY | 0.1873 | 0.1861 | 0.19982 | 0.21253 | sudah TP1 |
 | 01/01, 05.01 | MEME | SELL | 0.000386 | 0.00039104 | 0.00036551 | 0.00034201 | berjalan |
 | 01/01, 07.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 01/01, 07.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
@@ -143,6 +143,9 @@ Lanjut sampai TP2: **22** sinyal.
 | 01/01, 19.01 | PUMP | BUY | 0.003634 | 0.0036096 | 0.0039114 | 0.0041945 | berjalan |
 | 01/01, 20.01 | USUAL | SELL | 0.00967 | 0.0097211 | 0.0086738 | 0.0076428 | berjalan |
 | 01/01, 20.01 | BICO | SELL | 0.01131 | 0.012106 | 0.0092153 | 0.0066306 | berjalan |
+| 01/01, 21.01 | EDEN | BUY | 0.04658 | 0.046147 | 0.052915 | 0.059566 | berjalan |
+| 01/01, 21.01 | TIA | SELL | 0.2675 | 0.27074 | 0.25503 | 0.24226 | berjalan |
+| 01/01, 21.01 | UNI | BUY | 4.89 | 4.8376 | 5.075 | 5.278 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
