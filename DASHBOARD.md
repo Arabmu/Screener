@@ -1,14 +1,14 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 16.6%
+## Keberhasilan: 16.5%
 `███░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 356 | 59 | 297 | 16.6% | -0.25% |
+| Semua | 357 | 59 | 298 | 16.5% | -0.25% |
 | BUY | 160 | 21 | 139 | 13.1% | -0.49% |
-| SELL | 196 | 38 | 158 | 19.4% | -0.06% |
-| Searah trend H4 | 297 | 38 | 259 | 12.8% | -0.40% |
+| SELL | 197 | 38 | 159 | 19.3% | -0.06% |
+| Searah trend H4 | 298 | 38 | 260 | 12.8% | -0.40% |
 | Melawan trend H4 | 59 | 21 | 38 | 35.6% | +0.51% |
 
 Lanjut sampai TP2: **22** sinyal.
@@ -131,16 +131,17 @@ Lanjut sampai TP2: **22** sinyal.
 | 01/01, 07.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 01/01, 07.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 01/01, 08.01 | GIGGLE | BUY | 17.7 | 17.549 | 19.213 | 20.829 | berjalan |
-| 01/01, 12.01 | GOOGLB | SELL | 281.52 | 281.65 | 278.76 | 275.94 | berjalan |
 | 01/01, 12.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 01/01, 12.01 | YGG | SELL | 0.02025 | 0.020573 | 0.01937 | 0.018261 | berjalan |
 | 01/01, 12.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 01/01, 12.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
+| 01/01, 13.01 | SFP | BUY | 0.1638 | 0.16253 | 0.17368 | 0.18405 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 01/01, 12.01 | GOOGLB | SELL | SL |
 | 01/01, 05.01 | KORUB | SELL | SL |
 | 01/01, 09.01 | FLOKI | BUY | SL |
 | 01/01, 03.01 | MIRA | BUY | TP2 |
@@ -170,4 +171,3 @@ Lanjut sampai TP2: **22** sinyal.
 | 31/12, 14.01 | ZEN | SELL | SL |
 | 30/12, 19.01 | GPS | SELL | SL |
 | 28/12, 00.16 | LUNC | SELL | TP2 |
-| 31/12, 14.01 | ZKP | SELL | SL |
