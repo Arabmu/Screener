@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 17.1%
+## Keberhasilan: 17.0%
 `███░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 381 | 65 | 316 | 17.1% | -0.14% |
-| BUY | 173 | 24 | 149 | 13.9% | -0.37% |
+| Semua | 383 | 65 | 318 | 17.0% | -0.15% |
+| BUY | 175 | 24 | 151 | 13.7% | -0.38% |
 | SELL | 208 | 41 | 167 | 19.7% | +0.05% |
-| Searah trend H4 | 319 | 41 | 278 | 12.9% | -0.35% |
+| Searah trend H4 | 321 | 41 | 280 | 12.8% | -0.35% |
 | Melawan trend H4 | 62 | 24 | 38 | 38.7% | +0.93% |
 
 Lanjut sampai TP2: **22** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (140)
+## Sedang dipantau (143)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -155,15 +155,20 @@ Lanjut sampai TP2: **22** sinyal.
 | 02/01, 02.01 | COTI | SELL | 0.00566 | 0.0057618 | 0.0053782 | 0.0050722 | berjalan |
 | 02/01, 02.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 02/01, 02.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
-| 02/01, 03.01 | ETHFI | BUY | 0.3232 | 0.32132 | 0.33836 | 0.35444 | berjalan |
 | 02/01, 03.01 | HYPE | SELL | 72.9 | 73.602 | 69.093 | 64.874 | berjalan |
 | 02/01, 04.01 | ALLO | BUY | 0.1654 | 0.16326 | 0.19022 | 0.21609 | berjalan |
-| 02/01, 04.01 | MUBARAK | BUY | 0.02691 | 0.026637 | 0.028537 | 0.030345 | berjalan |
+| 02/01, 05.01 | JTO | BUY | 0.1708 | 0.16991 | 0.19097 | 0.21115 | berjalan |
+| 02/01, 05.01 | NEO | BUY | 1.303 | 1.2971 | 1.3983 | 1.4961 | berjalan |
+| 02/01, 05.01 | BNB | BUY | 462.7 | 460.86 | 478.48 | 495.56 | berjalan |
+| 02/01, 05.01 | MLN | BUY | 1.67 | 1.5825 | 1.9375 | 2.2275 | berjalan |
+| 02/01, 05.01 | QNT | SELL | 130.06 | 134.01 | 121.87 | 112.01 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 02/01, 04.01 | MUBARAK | BUY | SL |
+| 02/01, 03.01 | ETHFI | BUY | SL |
 | 02/01, 03.01 | ME | BUY | SL |
 | 01/01, 13.01 | SFP | BUY | SL |
 | 29/12, 14.01 | QNT | SELL | SL |
@@ -192,5 +197,3 @@ Lanjut sampai TP2: **22** sinyal.
 | 01/01, 00.01 | ANTB | BUY | SL |
 | 01/01, 00.01 | QQQB | BUY | SL |
 | 01/01, 00.01 | TQQQB | BUY | SL |
-| 31/12, 23.01 | TSMB | BUY | SL |
-| 31/12, 16.01 | PORTO | SELL | SL |
