@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 16.5%
+## Keberhasilan: 16.4%
 `███░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 358 | 59 | 299 | 16.5% | -0.25% |
-| BUY | 161 | 21 | 140 | 13.0% | -0.49% |
-| SELL | 197 | 38 | 159 | 19.3% | -0.06% |
-| Searah trend H4 | 299 | 38 | 261 | 12.7% | -0.41% |
+| Semua | 360 | 59 | 301 | 16.4% | -0.26% |
+| BUY | 162 | 21 | 141 | 13.0% | -0.49% |
+| SELL | 198 | 38 | 160 | 19.2% | -0.06% |
+| Searah trend H4 | 301 | 38 | 263 | 12.6% | -0.41% |
 | Melawan trend H4 | 59 | 21 | 38 | 35.6% | +0.51% |
 
 Lanjut sampai TP2: **22** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (119)
+## Sedang dipantau (118)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -135,14 +135,15 @@ Lanjut sampai TP2: **22** sinyal.
 | 01/01, 12.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 01/01, 12.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 01/01, 13.01 | SFP | BUY | 0.1638 | 0.16253 | 0.17368 | 0.18405 | berjalan |
-| 01/01, 14.01 | CFG | BUY | 0.0595 | 0.058975 | 0.075577 | 0.092027 | berjalan |
-| 01/01, 14.01 | SAPIEN | SELL | 0.03711 | 0.037333 | 0.034746 | 0.032317 | berjalan |
 | 01/01, 15.01 | FIL | BUY | 0.456 | 0.45266 | 0.47177 | 0.48942 | berjalan |
+| 01/01, 16.01 | ORCA | BUY | 1.015 | 1.0117 | 1.1118 | 1.2087 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 01/01, 14.01 | SAPIEN | SELL | SL |
+| 01/01, 14.01 | CFG | BUY | SL |
 | 01/01, 08.01 | GIGGLE | BUY | SL |
 | 01/01, 12.01 | GOOGLB | SELL | SL |
 | 01/01, 05.01 | KORUB | SELL | SL |
@@ -171,5 +172,3 @@ Lanjut sampai TP2: **22** sinyal.
 | 31/12, 17.01 | RESOLV | SELL | SL |
 | 31/12, 15.01 | FET | SELL | SL |
 | 31/12, 15.01 | ZRO | SELL | SL |
-| 31/12, 14.01 | ZEN | SELL | SL |
-| 30/12, 19.01 | GPS | SELL | SL |
