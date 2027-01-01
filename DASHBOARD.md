@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 16.7%
+## Keberhasilan: 16.6%
 `███░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 354 | 59 | 295 | 16.7% | -0.25% |
-| BUY | 159 | 21 | 138 | 13.2% | -0.49% |
+| Semua | 355 | 59 | 296 | 16.6% | -0.25% |
+| BUY | 160 | 21 | 139 | 13.1% | -0.49% |
 | SELL | 195 | 38 | 157 | 19.5% | -0.06% |
-| Searah trend H4 | 295 | 38 | 257 | 12.9% | -0.40% |
+| Searah trend H4 | 296 | 38 | 258 | 12.8% | -0.40% |
 | Melawan trend H4 | 59 | 21 | 38 | 35.6% | +0.51% |
 
-Lanjut sampai TP2: **21** sinyal.
+Lanjut sampai TP2: **22** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (115)
+## Sedang dipantau (113)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -120,7 +120,6 @@ Lanjut sampai TP2: **21** sinyal.
 | 01/01, 02.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 01/01, 02.01 | GLM | SELL | 0.0788 | 0.080421 | 0.076096 | 0.072534 | sudah TP1 |
 | 01/01, 02.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
-| 01/01, 03.01 | MIRA | BUY | 0.02547 | 0.025262 | 0.0262 | 0.027069 | sudah TP1 |
 | 01/01, 04.01 | FLOKI | BUY | 0.00001445 | 0.000014376 | 0.000017452 | 0.000020459 | berjalan |
 | 01/01, 04.01 | CATI | SELL | 0.0397 | 0.040066 | 0.030555 | 0.021428 | berjalan |
 | 01/01, 04.01 | PORTO | BUY | 0.275 | 0.26998 | 0.29186 | 0.31195 | sudah TP1 |
@@ -133,12 +132,13 @@ Lanjut sampai TP2: **21** sinyal.
 | 01/01, 07.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 01/01, 07.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 01/01, 08.01 | GIGGLE | BUY | 17.7 | 17.549 | 19.213 | 20.829 | berjalan |
-| 01/01, 09.01 | FLOKI | BUY | 0.00001446 | 0.000014433 | 0.000017465 | 0.000020472 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 01/01, 09.01 | FLOKI | BUY | SL |
+| 01/01, 03.01 | MIRA | BUY | TP2 |
 | 01/01, 01.01 | LISTA | SELL | SL |
 | 01/01, 01.01 | AGLD | BUY | SL |
 | 01/01, 00.01 | ANTB | BUY | SL |
@@ -167,5 +167,3 @@ Lanjut sampai TP2: **21** sinyal.
 | 28/12, 00.16 | LUNC | SELL | TP2 |
 | 31/12, 14.01 | ZKP | SELL | SL |
 | 27/12, 21.31 | AXL | SELL | SL |
-| 27/12, 16.16 | AXL | SELL | SL |
-| 31/12, 12.01 | GPS | SELL | SL |
