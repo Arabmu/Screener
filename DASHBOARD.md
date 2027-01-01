@@ -15,7 +15,7 @@ Lanjut sampai TP2: **22** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (119)
+## Sedang dipantau (124)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -138,6 +138,11 @@ Lanjut sampai TP2: **22** sinyal.
 | 01/01, 17.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 01/01, 17.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 01/01, 17.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
+| 01/01, 18.01 | ZIL | BUY | 0.000981 | 0.00097454 | 0.0012775 | 0.0015757 | berjalan |
+| 01/01, 18.01 | SAPIEN | SELL | 0.03691 | 0.037019 | 0.034477 | 0.032048 | berjalan |
+| 01/01, 18.01 | ROBO | BUY | 0.00268 | 0.0026525 | 0.0029436 | 0.0032203 | berjalan |
+| 01/01, 18.01 | BROCCOLI714 | BUY | 0.01329 | 0.013151 | 0.014387 | 0.015587 | berjalan |
+| 01/01, 18.01 | PENGU | BUY | 0.003543 | 0.0035073 | 0.0037937 | 0.0040436 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
