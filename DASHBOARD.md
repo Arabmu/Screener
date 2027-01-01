@@ -5,17 +5,17 @@
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 380 | 65 | 315 | 17.1% | -0.14% |
-| BUY | 172 | 24 | 148 | 14.0% | -0.37% |
+| Semua | 381 | 65 | 316 | 17.1% | -0.14% |
+| BUY | 173 | 24 | 149 | 13.9% | -0.37% |
 | SELL | 208 | 41 | 167 | 19.7% | +0.05% |
-| Searah trend H4 | 318 | 41 | 277 | 12.9% | -0.35% |
+| Searah trend H4 | 319 | 41 | 278 | 12.9% | -0.35% |
 | Melawan trend H4 | 62 | 24 | 38 | 38.7% | +0.93% |
 
 Lanjut sampai TP2: **22** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (139)
+## Sedang dipantau (140)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -155,14 +155,16 @@ Lanjut sampai TP2: **22** sinyal.
 | 02/01, 02.01 | COTI | SELL | 0.00566 | 0.0057618 | 0.0053782 | 0.0050722 | berjalan |
 | 02/01, 02.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 02/01, 02.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
-| 02/01, 03.01 | ME | BUY | 0.02776 | 0.027705 | 0.028398 | 0.029053 | berjalan |
 | 02/01, 03.01 | ETHFI | BUY | 0.3232 | 0.32132 | 0.33836 | 0.35444 | berjalan |
 | 02/01, 03.01 | HYPE | SELL | 72.9 | 73.602 | 69.093 | 64.874 | berjalan |
+| 02/01, 04.01 | ALLO | BUY | 0.1654 | 0.16326 | 0.19022 | 0.21609 | berjalan |
+| 02/01, 04.01 | MUBARAK | BUY | 0.02691 | 0.026637 | 0.028537 | 0.030345 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 02/01, 03.01 | ME | BUY | SL |
 | 01/01, 13.01 | SFP | BUY | SL |
 | 29/12, 14.01 | QNT | SELL | SL |
 | 01/01, 22.01 | OPG | SELL | SL |
@@ -192,4 +194,3 @@ Lanjut sampai TP2: **22** sinyal.
 | 01/01, 00.01 | TQQQB | BUY | SL |
 | 31/12, 23.01 | TSMB | BUY | SL |
 | 31/12, 16.01 | PORTO | SELL | SL |
-| 31/12, 15.01 | THETA | BUY | SL |
