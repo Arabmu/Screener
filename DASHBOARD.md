@@ -15,7 +15,7 @@ Lanjut sampai TP2: **22** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (118)
+## Sedang dipantau (119)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -137,6 +137,7 @@ Lanjut sampai TP2: **22** sinyal.
 | 01/01, 13.01 | SFP | BUY | 0.1638 | 0.16253 | 0.17368 | 0.18405 | berjalan |
 | 01/01, 14.01 | CFG | BUY | 0.0595 | 0.058975 | 0.075577 | 0.092027 | berjalan |
 | 01/01, 14.01 | SAPIEN | SELL | 0.03711 | 0.037333 | 0.034746 | 0.032317 | berjalan |
+| 01/01, 15.01 | FIL | BUY | 0.456 | 0.45266 | 0.47177 | 0.48942 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
