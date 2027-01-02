@@ -5,17 +5,17 @@
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 420 | 71 | 349 | 16.9% | -0.11% |
+| Semua | 421 | 71 | 350 | 16.9% | -0.11% |
 | BUY | 205 | 24 | 181 | 11.7% | -0.49% |
-| SELL | 215 | 47 | 168 | 21.9% | +0.25% |
-| Searah trend H4 | 353 | 45 | 308 | 12.7% | -0.32% |
+| SELL | 216 | 47 | 169 | 21.8% | +0.25% |
+| Searah trend H4 | 354 | 45 | 309 | 12.7% | -0.32% |
 | Melawan trend H4 | 67 | 26 | 41 | 38.8% | +1.01% |
 
 Lanjut sampai TP2: **30** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (127)
+## Sedang dipantau (129)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -94,12 +94,10 @@ Lanjut sampai TP2: **30** sinyal.
 | 31/12, 12.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 31/12, 13.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 31/12, 15.01 | SKY | SELL | 0.04446 | 0.044783 | 0.041414 | 0.038226 | berjalan |
-| 31/12, 16.01 | INIT | SELL | 0.2266 | 0.23379 | 0.20272 | 0.17754 | sudah TP1 |
 | 31/12, 16.01 | MINA | SELL | 0.05047 | 0.054948 | 0.04377 | 0.034525 | sudah TP1 |
 | 31/12, 17.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 31/12, 17.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 31/12, 17.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
-| 31/12, 20.01 | INIT | SELL | 0.2223 | 0.22549 | 0.19842 | 0.17324 | sudah TP1 |
 | 31/12, 21.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 31/12, 21.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 31/12, 21.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
@@ -141,16 +139,23 @@ Lanjut sampai TP2: **30** sinyal.
 | 02/01, 12.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 02/01, 14.01 | FF | SELL | 0.02166 | 0.021935 | 0.018686 | 0.015552 | berjalan |
 | 02/01, 14.01 | BMNRB | BUY | 12.07 | 11.961 | 12.685 | 13.353 | berjalan |
-| 02/01, 16.01 | AT | SELL | 0.0429 | 0.043432 | 0.037075 | 0.031125 | berjalan |
 | 02/01, 16.01 | TSLAB | BUY | 386.04 | 385.4 | 391.45 | 396.87 | berjalan |
 | 02/01, 16.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 02/01, 16.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 02/01, 16.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
+| 02/01, 17.01 | CELO | BUY | 0.04639 | 0.04613 | 0.048834 | 0.051369 | berjalan |
+| 02/01, 17.01 | JUP | BUY | 0.1793 | 0.17804 | 0.19032 | 0.202 | berjalan |
+| 02/01, 17.01 | APE | BUY | 0.0441 | 0.043675 | 0.04591 | 0.048018 | berjalan |
+| 02/01, 17.01 | KORUB | BUY | 5.32 | 5.2743 | 5.4963 | 5.7013 | berjalan |
+| 02/01, 17.01 | DEXE | BUY | 0.772 | 0.76171 | 0.80641 | 0.84828 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 02/01, 16.01 | AT | SELL | SL |
+| 31/12, 20.01 | INIT | SELL | TP1 lalu SL |
+| 31/12, 16.01 | INIT | SELL | TP1 lalu SL |
 | 02/01, 13.01 | ANTB | BUY | SL |
 | 02/01, 11.01 | ACH | SELL | SL |
 | 02/01, 09.01 | INTCB | BUY | SL |
@@ -178,6 +183,3 @@ Lanjut sampai TP2: **30** sinyal.
 | 01/01, 18.01 | ROBO | BUY | SL |
 | 01/01, 12.01 | YGG | SELL | TP2 |
 | 01/01, 05.01 | JUP | BUY | TP1 lalu SL |
-| 29/12, 23.01 | GTC | BUY | TP1 lalu SL |
-| 02/01, 05.01 | BNB | BUY | SL |
-| 02/01, 05.01 | NEO | BUY | SL |
