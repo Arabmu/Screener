@@ -5,10 +5,10 @@
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 422 | 71 | 351 | 16.8% | -0.11% |
-| BUY | 206 | 24 | 182 | 11.7% | -0.49% |
+| Semua | 423 | 71 | 352 | 16.8% | -0.11% |
+| BUY | 207 | 24 | 183 | 11.6% | -0.49% |
 | SELL | 216 | 47 | 169 | 21.8% | +0.25% |
-| Searah trend H4 | 354 | 45 | 309 | 12.7% | -0.32% |
+| Searah trend H4 | 355 | 45 | 310 | 12.7% | -0.32% |
 | Melawan trend H4 | 68 | 26 | 42 | 38.2% | +0.99% |
 
 Lanjut sampai TP2: **30** sinyal.
@@ -147,12 +147,13 @@ Lanjut sampai TP2: **30** sinyal.
 | 02/01, 17.01 | APE | BUY | 0.0441 | 0.043675 | 0.04591 | 0.048018 | berjalan |
 | 02/01, 17.01 | KORUB | BUY | 5.32 | 5.2743 | 5.4963 | 5.7013 | berjalan |
 | 02/01, 17.01 | DEXE | BUY | 0.772 | 0.76171 | 0.80641 | 0.84828 | berjalan |
-| 02/01, 19.01 | JST | BUY | 0.17221 | 0.17137 | 0.18561 | 0.19925 | berjalan |
+| 02/01, 20.01 | UVXYB | SELL | 18.47 | 18.606 | 17.121 | 15.696 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 02/01, 19.01 | JST | BUY | SL |
 | 02/01, 17.01 | CELO | BUY | SL |
 | 02/01, 16.01 | AT | SELL | SL |
 | 31/12, 20.01 | INIT | SELL | TP1 lalu SL |
@@ -182,4 +183,3 @@ Lanjut sampai TP2: **30** sinyal.
 | 01/01, 21.01 | TIA | SELL | TP2 |
 | 01/01, 19.01 | TST | BUY | SL |
 | 01/01, 18.01 | ROBO | BUY | SL |
-| 01/01, 12.01 | YGG | SELL | TP2 |
