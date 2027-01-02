@@ -15,7 +15,7 @@ Lanjut sampai TP2: **30** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (122)
+## Sedang dipantau (127)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -141,6 +141,11 @@ Lanjut sampai TP2: **30** sinyal.
 | 02/01, 12.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 02/01, 14.01 | FF | SELL | 0.02166 | 0.021935 | 0.018686 | 0.015552 | berjalan |
 | 02/01, 14.01 | BMNRB | BUY | 12.07 | 11.961 | 12.685 | 13.353 | berjalan |
+| 02/01, 16.01 | AT | SELL | 0.0429 | 0.043432 | 0.037075 | 0.031125 | berjalan |
+| 02/01, 16.01 | TSLAB | BUY | 386.04 | 385.4 | 391.45 | 396.87 | berjalan |
+| 02/01, 16.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
+| 02/01, 16.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
+| 02/01, 16.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
