@@ -15,7 +15,7 @@ Lanjut sampai TP2: **30** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (133)
+## Sedang dipantau (135)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -152,6 +152,8 @@ Lanjut sampai TP2: **30** sinyal.
 | 02/01, 21.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 02/01, 21.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 02/01, 21.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
+| 02/01, 22.01 | VANA | SELL | 0.543 | 0.54575 | 0.44145 | 0.33845 | berjalan |
+| 02/01, 22.01 | BANANA | BUY | 5.006 | 4.7981 | 7.053 | 9.2215 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
