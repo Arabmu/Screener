@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 17.0%
+## Keberhasilan: 16.9%
 `███░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 417 | 71 | 346 | 17.0% | -0.11% |
-| BUY | 203 | 24 | 179 | 11.8% | -0.49% |
-| SELL | 214 | 47 | 167 | 22.0% | +0.26% |
-| Searah trend H4 | 352 | 45 | 307 | 12.8% | -0.32% |
-| Melawan trend H4 | 65 | 26 | 39 | 40.0% | +1.05% |
+| Semua | 419 | 71 | 348 | 16.9% | -0.11% |
+| BUY | 204 | 24 | 180 | 11.8% | -0.49% |
+| SELL | 215 | 47 | 168 | 21.9% | +0.25% |
+| Searah trend H4 | 353 | 45 | 308 | 12.7% | -0.32% |
+| Melawan trend H4 | 66 | 26 | 40 | 39.4% | +1.03% |
 
-Lanjut sampai TP2: **29** sinyal.
+Lanjut sampai TP2: **30** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (125)
+## Sedang dipantau (123)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -60,7 +60,6 @@ Lanjut sampai TP2: **29** sinyal.
 | 29/12, 07.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 29/12, 08.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 29/12, 09.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
-| 29/12, 12.01 | MUB | SELL | 751.16 | 755.43 | 708.48 | 662.93 | sudah TP1 |
 | 29/12, 12.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 29/12, 13.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 29/12, 14.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
@@ -86,7 +85,6 @@ Lanjut sampai TP2: **29** sinyal.
 | 30/12, 23.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 31/12, 02.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 31/12, 02.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
-| 31/12, 02.01 | ROSE | BUY | 0.00295 | 0.0028246 | 0.0031355 | 0.0033268 | sudah TP1 |
 | 31/12, 04.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 31/12, 07.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 31/12, 07.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
@@ -137,18 +135,22 @@ Lanjut sampai TP2: **29** sinyal.
 | 02/01, 07.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 02/01, 07.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 02/01, 07.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
-| 02/01, 09.01 | INTCB | BUY | 54.36 | 54.046 | 56.05 | 57.968 | berjalan |
 | 02/01, 09.01 | FF | SELL | 0.02204 | 0.02258 | 0.019234 | 0.0161 | berjalan |
-| 02/01, 11.01 | ACH | SELL | 0.00205 | 0.0020804 | 0.0018316 | 0.0016016 | berjalan |
 | 02/01, 12.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 02/01, 12.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 02/01, 12.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 02/01, 13.01 | ANTB | BUY | 140.4 | 140.24 | 148.67 | 156.96 | berjalan |
+| 02/01, 14.01 | FF | SELL | 0.02166 | 0.021935 | 0.018686 | 0.015552 | berjalan |
+| 02/01, 14.01 | BMNRB | BUY | 12.07 | 11.961 | 12.685 | 13.353 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 02/01, 11.01 | ACH | SELL | SL |
+| 02/01, 09.01 | INTCB | BUY | SL |
+| 31/12, 02.01 | ROSE | BUY | TP1 lalu SL |
+| 29/12, 12.01 | MUB | SELL | TP2 |
 | 02/01, 09.01 | PROVE | BUY | SL |
 | 02/01, 09.01 | LAYER | BUY | SL |
 | 29/12, 23.01 | ASTR | SELL | TP2 |
@@ -175,7 +177,3 @@ Lanjut sampai TP2: **29** sinyal.
 | 02/01, 05.01 | BNB | BUY | SL |
 | 02/01, 05.01 | NEO | BUY | SL |
 | 02/01, 05.01 | JTO | BUY | SL |
-| 02/01, 04.01 | ALLO | BUY | SL |
-| 02/01, 02.01 | EDEN | BUY | SL |
-| 02/01, 01.01 | GNO | BUY | SL |
-| 01/01, 23.01 | ZK | BUY | SL |
