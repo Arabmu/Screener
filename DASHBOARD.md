@@ -11,7 +11,7 @@
 | Searah trend H4 | 350 | 45 | 305 | 12.9% | -0.30% |
 | Melawan trend H4 | 65 | 26 | 39 | 40.0% | +1.05% |
 
-Lanjut sampai TP2: **28** sinyal.
+Lanjut sampai TP2: **29** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
@@ -70,7 +70,6 @@ Lanjut sampai TP2: **28** sinyal.
 | 29/12, 22.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 29/12, 23.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 29/12, 23.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
-| 29/12, 23.01 | ASTR | SELL | 0.003579 | 0.0037464 | 0.0034694 | 0.0033271 | sudah TP1 |
 | 30/12, 02.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 30/12, 05.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 30/12, 06.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
@@ -142,11 +141,13 @@ Lanjut sampai TP2: **28** sinyal.
 | 02/01, 09.01 | LAYER | BUY | 0.0338 | 0.032846 | 0.040835 | 0.048511 | berjalan |
 | 02/01, 09.01 | INTCB | BUY | 54.36 | 54.046 | 56.05 | 57.968 | berjalan |
 | 02/01, 09.01 | FF | SELL | 0.02204 | 0.02258 | 0.019234 | 0.0161 | berjalan |
+| 02/01, 11.01 | ACH | SELL | 0.00205 | 0.0020804 | 0.0018316 | 0.0016016 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 29/12, 23.01 | ASTR | SELL | TP2 |
 | 02/01, 07.01 | 牛来 | BUY | SL |
 | 02/01, 08.01 | BMNRB | BUY | SL |
 | 02/01, 08.01 | ATOM | BUY | SL |
@@ -176,4 +177,3 @@ Lanjut sampai TP2: **28** sinyal.
 | 01/01, 23.01 | ZK | BUY | SL |
 | 01/01, 23.01 | MUBARAK | BUY | SL |
 | 01/01, 23.01 | BNB | BUY | SL |
-| 01/01, 23.01 | COINB | BUY | SL |
