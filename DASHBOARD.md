@@ -1,21 +1,21 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 16.8%
+## Keberhasilan: 16.7%
 `███░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 423 | 71 | 352 | 16.8% | -0.11% |
+| Semua | 424 | 71 | 353 | 16.7% | -0.12% |
 | BUY | 207 | 24 | 183 | 11.6% | -0.49% |
-| SELL | 216 | 47 | 169 | 21.8% | +0.25% |
-| Searah trend H4 | 355 | 45 | 310 | 12.7% | -0.32% |
+| SELL | 217 | 47 | 170 | 21.7% | +0.24% |
+| Searah trend H4 | 356 | 45 | 311 | 12.6% | -0.33% |
 | Melawan trend H4 | 68 | 26 | 42 | 38.2% | +0.99% |
 
 Lanjut sampai TP2: **30** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (129)
+## Sedang dipantau (133)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -137,7 +137,6 @@ Lanjut sampai TP2: **30** sinyal.
 | 02/01, 12.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 02/01, 12.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 02/01, 12.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
-| 02/01, 14.01 | FF | SELL | 0.02166 | 0.021935 | 0.018686 | 0.015552 | berjalan |
 | 02/01, 14.01 | BMNRB | BUY | 12.07 | 11.961 | 12.685 | 13.353 | berjalan |
 | 02/01, 16.01 | TSLAB | BUY | 386.04 | 385.4 | 391.45 | 396.87 | berjalan |
 | 02/01, 16.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
@@ -148,11 +147,17 @@ Lanjut sampai TP2: **30** sinyal.
 | 02/01, 17.01 | KORUB | BUY | 5.32 | 5.2743 | 5.4963 | 5.7013 | berjalan |
 | 02/01, 17.01 | DEXE | BUY | 0.772 | 0.76171 | 0.80641 | 0.84828 | berjalan |
 | 02/01, 20.01 | UVXYB | SELL | 18.47 | 18.606 | 17.121 | 15.696 | berjalan |
+| 02/01, 21.01 | DIA | SELL | 0.1328 | 0.13506 | 0.092962 | 0.052515 | berjalan |
+| 02/01, 21.01 | TSLAB | BUY | 386.48 | 385.81 | 391.7 | 397.11 | berjalan |
+| 02/01, 21.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
+| 02/01, 21.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
+| 02/01, 21.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 02/01, 14.01 | FF | SELL | SL |
 | 02/01, 19.01 | JST | BUY | SL |
 | 02/01, 17.01 | CELO | BUY | SL |
 | 02/01, 16.01 | AT | SELL | SL |
@@ -182,4 +187,3 @@ Lanjut sampai TP2: **30** sinyal.
 | 01/01, 22.01 | LISTA | BUY | SL |
 | 01/01, 21.01 | TIA | SELL | TP2 |
 | 01/01, 19.01 | TST | BUY | SL |
-| 01/01, 18.01 | ROBO | BUY | SL |
