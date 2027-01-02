@@ -5,17 +5,17 @@
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 419 | 71 | 348 | 16.9% | -0.11% |
-| BUY | 204 | 24 | 180 | 11.8% | -0.49% |
+| Semua | 420 | 71 | 349 | 16.9% | -0.11% |
+| BUY | 205 | 24 | 181 | 11.7% | -0.49% |
 | SELL | 215 | 47 | 168 | 21.9% | +0.25% |
 | Searah trend H4 | 353 | 45 | 308 | 12.7% | -0.32% |
-| Melawan trend H4 | 66 | 26 | 40 | 39.4% | +1.03% |
+| Melawan trend H4 | 67 | 26 | 41 | 38.8% | +1.01% |
 
 Lanjut sampai TP2: **30** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (123)
+## Sedang dipantau (122)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -139,7 +139,6 @@ Lanjut sampai TP2: **30** sinyal.
 | 02/01, 12.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 02/01, 12.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 02/01, 12.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
-| 02/01, 13.01 | ANTB | BUY | 140.4 | 140.24 | 148.67 | 156.96 | berjalan |
 | 02/01, 14.01 | FF | SELL | 0.02166 | 0.021935 | 0.018686 | 0.015552 | berjalan |
 | 02/01, 14.01 | BMNRB | BUY | 12.07 | 11.961 | 12.685 | 13.353 | berjalan |
 
@@ -147,6 +146,7 @@ Lanjut sampai TP2: **30** sinyal.
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 02/01, 13.01 | ANTB | BUY | SL |
 | 02/01, 11.01 | ACH | SELL | SL |
 | 02/01, 09.01 | INTCB | BUY | SL |
 | 31/12, 02.01 | ROSE | BUY | TP1 lalu SL |
@@ -176,4 +176,3 @@ Lanjut sampai TP2: **30** sinyal.
 | 29/12, 23.01 | GTC | BUY | TP1 lalu SL |
 | 02/01, 05.01 | BNB | BUY | SL |
 | 02/01, 05.01 | NEO | BUY | SL |
-| 02/01, 05.01 | JTO | BUY | SL |
