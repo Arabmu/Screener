@@ -1,15 +1,15 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 16.6%
+## Keberhasilan: 16.5%
 `███░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 429 | 71 | 358 | 16.6% | -0.13% |
+| Semua | 430 | 71 | 359 | 16.5% | -0.13% |
 | BUY | 212 | 24 | 188 | 11.3% | -0.50% |
-| SELL | 217 | 47 | 170 | 21.7% | +0.24% |
+| SELL | 218 | 47 | 171 | 21.6% | +0.23% |
 | Searah trend H4 | 356 | 45 | 311 | 12.6% | -0.33% |
-| Melawan trend H4 | 73 | 26 | 47 | 35.6% | +0.85% |
+| Melawan trend H4 | 74 | 26 | 48 | 35.1% | +0.83% |
 
 Lanjut sampai TP2: **31** sinyal.
 
@@ -140,7 +140,6 @@ Lanjut sampai TP2: **31** sinyal.
 | 02/01, 16.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 02/01, 16.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 02/01, 16.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
-| 02/01, 20.01 | UVXYB | SELL | 18.47 | 18.606 | 17.121 | 15.696 | berjalan |
 | 02/01, 21.01 | DIA | SELL | 0.1328 | 0.13506 | 0.092962 | 0.052515 | berjalan |
 | 02/01, 21.01 | TSLAB | BUY | 386.48 | 385.81 | 391.7 | 397.11 | berjalan |
 | 02/01, 21.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
@@ -148,11 +147,13 @@ Lanjut sampai TP2: **31** sinyal.
 | 02/01, 21.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
 | 02/01, 22.01 | VANA | SELL | 0.543 | 0.54575 | 0.44145 | 0.33845 | berjalan |
 | 02/01, 22.01 | BANANA | BUY | 5.006 | 4.7981 | 7.053 | 9.2215 | berjalan |
+| 03/01, 00.01 | HEMI | BUY | 0.00207 | 0.0020271 | 0.0023761 | 0.0026955 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 02/01, 20.01 | UVXYB | SELL | SL |
 | 02/01, 17.01 | DEXE | BUY | SL |
 | 02/01, 17.01 | KORUB | BUY | SL |
 | 02/01, 17.01 | APE | BUY | SL |
@@ -182,4 +183,3 @@ Lanjut sampai TP2: **31** sinyal.
 | 01/01, 05.01 | STRAX | BUY | SL |
 | 31/12, 23.01 | COINB | SELL | TP2 |
 | 02/01, 06.01 | YGG | BUY | SL |
-| 02/01, 06.01 | ORDI | BUY | SL |
