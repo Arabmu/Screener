@@ -1,14 +1,14 @@
 # Dashboard Sinyal Screener
 
-## Keberhasilan: 17.1%
+## Keberhasilan: 17.0%
 `███░░░░░░░░░░░░░░░░░`
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 416 | 71 | 345 | 17.1% | -0.10% |
-| BUY | 202 | 24 | 178 | 11.9% | -0.48% |
+| Semua | 417 | 71 | 346 | 17.0% | -0.11% |
+| BUY | 203 | 24 | 179 | 11.8% | -0.49% |
 | SELL | 214 | 47 | 167 | 22.0% | +0.26% |
-| Searah trend H4 | 351 | 45 | 306 | 12.8% | -0.31% |
+| Searah trend H4 | 352 | 45 | 307 | 12.8% | -0.32% |
 | Melawan trend H4 | 65 | 26 | 39 | 40.0% | +1.05% |
 
 Lanjut sampai TP2: **29** sinyal.
@@ -137,18 +137,19 @@ Lanjut sampai TP2: **29** sinyal.
 | 02/01, 07.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 02/01, 07.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 02/01, 07.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
-| 02/01, 09.01 | PROVE | BUY | 0.0966 | 0.093771 | 0.12714 | 0.15832 | berjalan |
 | 02/01, 09.01 | INTCB | BUY | 54.36 | 54.046 | 56.05 | 57.968 | berjalan |
 | 02/01, 09.01 | FF | SELL | 0.02204 | 0.02258 | 0.019234 | 0.0161 | berjalan |
 | 02/01, 11.01 | ACH | SELL | 0.00205 | 0.0020804 | 0.0018316 | 0.0016016 | berjalan |
 | 02/01, 12.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 02/01, 12.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 02/01, 12.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
+| 02/01, 13.01 | ANTB | BUY | 140.4 | 140.24 | 148.67 | 156.96 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 02/01, 09.01 | PROVE | BUY | SL |
 | 02/01, 09.01 | LAYER | BUY | SL |
 | 29/12, 23.01 | ASTR | SELL | TP2 |
 | 02/01, 07.01 | 牛来 | BUY | SL |
@@ -178,4 +179,3 @@ Lanjut sampai TP2: **29** sinyal.
 | 02/01, 02.01 | EDEN | BUY | SL |
 | 02/01, 01.01 | GNO | BUY | SL |
 | 01/01, 23.01 | ZK | BUY | SL |
-| 01/01, 23.01 | MUBARAK | BUY | SL |
