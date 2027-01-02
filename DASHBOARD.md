@@ -15,7 +15,7 @@ Lanjut sampai TP2: **30** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (128)
+## Sedang dipantau (129)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -147,6 +147,7 @@ Lanjut sampai TP2: **30** sinyal.
 | 02/01, 17.01 | APE | BUY | 0.0441 | 0.043675 | 0.04591 | 0.048018 | berjalan |
 | 02/01, 17.01 | KORUB | BUY | 5.32 | 5.2743 | 5.4963 | 5.7013 | berjalan |
 | 02/01, 17.01 | DEXE | BUY | 0.772 | 0.76171 | 0.80641 | 0.84828 | berjalan |
+| 02/01, 19.01 | JST | BUY | 0.17221 | 0.17137 | 0.18561 | 0.19925 | berjalan |
 
 ## 30 sinyal terakhir yang selesai
 
