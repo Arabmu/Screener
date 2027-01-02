@@ -5,17 +5,17 @@
 
 | Kelompok | Sinyal selesai | Berhasil (TP1) | Gagal (SL) | Keberhasilan | Rata-rata hasil* |
 |---|---|---|---|---|---|
-| Semua | 414 | 71 | 343 | 17.1% | -0.09% |
-| BUY | 200 | 24 | 176 | 12.0% | -0.46% |
+| Semua | 415 | 71 | 344 | 17.1% | -0.09% |
+| BUY | 201 | 24 | 177 | 11.9% | -0.47% |
 | SELL | 214 | 47 | 167 | 22.0% | +0.26% |
-| Searah trend H4 | 349 | 45 | 304 | 12.9% | -0.30% |
+| Searah trend H4 | 350 | 45 | 305 | 12.9% | -0.30% |
 | Melawan trend H4 | 65 | 26 | 39 | 40.0% | +1.05% |
 
 Lanjut sampai TP2: **28** sinyal.
 
 \* Rata-rata perubahan harga per sinyal jika seluruh posisi ditutup di TP1 atau SL, belum dipotong biaya dan slippage.
 
-## Sedang dipantau (124)
+## Sedang dipantau (123)
 
 | Waktu (WITA) | Coin | Arah | Entry | SL | TP1 | TP2 | Status |
 |---|---|---|---|---|---|---|---|
@@ -135,7 +135,6 @@ Lanjut sampai TP2: **28** sinyal.
 | 02/01, 03.01 | HYPE | SELL | 72.9 | 73.602 | 69.093 | 64.874 | sudah TP1 |
 | 02/01, 05.01 | MLN | BUY | 1.67 | 1.5825 | 1.9375 | 2.2275 | berjalan |
 | 02/01, 05.01 | QNT | SELL | 130.06 | 134.01 | 121.87 | 112.01 | sudah TP1 |
-| 02/01, 07.01 | 牛来 | BUY | 0.0335 | 0.032768 | 0.038068 | 0.043025 | berjalan |
 | 02/01, 07.01 | VOXEL | BUY | 0.0137 | 0.012729 | 0.018808 | 0.024162 | berjalan |
 | 02/01, 07.01 | COS | BUY | 0.000246 | 0.00018959 | 0.0003458 | 0.00048337 | berjalan |
 | 02/01, 07.01 | POND | BUY | 0.00079 | 0.00073542 | 0.00087292 | 0.00099292 | berjalan |
@@ -148,6 +147,7 @@ Lanjut sampai TP2: **28** sinyal.
 
 | Sinyal (WITA) | Coin | Arah | Hasil |
 |---|---|---|---|
+| 02/01, 07.01 | 牛来 | BUY | SL |
 | 02/01, 08.01 | BMNRB | BUY | SL |
 | 02/01, 08.01 | ATOM | BUY | SL |
 | 02/01, 07.01 | MARSCOIN | BUY | SL |
@@ -177,4 +177,3 @@ Lanjut sampai TP2: **28** sinyal.
 | 01/01, 23.01 | MUBARAK | BUY | SL |
 | 01/01, 23.01 | BNB | BUY | SL |
 | 01/01, 23.01 | COINB | BUY | SL |
-| 01/01, 19.01 | PUMP | BUY | TP1 lalu SL |
